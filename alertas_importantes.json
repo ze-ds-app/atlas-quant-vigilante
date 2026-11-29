@@ -1,5 +1,12 @@
 [
   {
+    "titulo": "[CORPORATE] Jobs Report, Huang’s Testimony, Salesforce Earnings, and More to Watch This Week",
+    "titulo_original": "Jobs Report, Huang’s Testimony, Salesforce Earnings, and More to Watch This Week",
+    "resumo": "Nvidia’s CEO is expected to testify publicly on Thursday before a congressional committee regarding U.S. export controls on advanced AI chips to China.",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "29/11 19:00"
+  },
+  {
     "titulo": "[CORPORATE] SpaceX’s AI Unit Brought In More Revenue Than Starlink Last Quarter",
     "titulo_original": "SpaceX’s AI Unit Brought In More Revenue Than Starlink Last Quarter",
     "resumo": "Space Exploration Technologies' most important business line doesn't involve rockets.",
@@ -201,12 +208,5 @@
     "resumo": "Nvidia's accelerating earnings growth and historically cheap valuation could help investors double their money by the end of 2027.",
     "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
     "hora": "28/11 01:11"
-  },
-  {
-    "titulo": "[CORPORATE] Meta’s (META) Muse Could Unlock a New Revenue Stream",
-    "titulo_original": "Meta’s (META) Muse Could Unlock a New Revenue Stream",
-    "resumo": "Meta Platforms, Inc. (META) could unlock a new revenue stream through Muse, its personal artificial intelligence (AI) agent. The social media platform operator has historically monetized its massive user base, which reached 3.64 billion daily active people (DAP) in September, primarily through advertising. Now, after investing $220 billion in capital expenditures between Q1 2023 and Q3 2026 and projecting $135 billion to $145 billion in full-year 2026 capex, Meta is looking to turn its AI invest",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "27/11 23:23"
   }
 ]
