@@ -1,5 +1,26 @@
 [
   {
+    "titulo": "[CORPORATE] Allied Critical Metals Inc. GAAP EPS of -C$0.03",
+    "titulo_original": "Allied Critical Metals Inc. GAAP EPS of -C$0.03",
+    "resumo": "Allied Critical Metals Inc. GAAP EPS of -C$0.03",
+    "fonte": "ALERTA TELEGRAM • Breaking News on Seeking Alpha",
+    "hora": "30/11 09:50"
+  },
+  {
+    "titulo": "[MACRO] The S&P 500 is in a correction. Bear markets and recessions don't always follow",
+    "titulo_original": "The S&P 500 is in a correction. Bear markets and recessions don't always follow",
+    "resumo": "The November sell-off has so far pushed the S&amp;P 500 into a correction. History shows that a correction doesn't always lead to a bear market, or a recession.",
+    "fonte": "ALERTA TELEGRAM • Finance",
+    "hora": "27/11 13:21"
+  },
+  {
+    "titulo": "[CORPORATE] Market Chatter: SpaceX, Tesla Nearing Potential All-Stock Merger Deal",
+    "titulo_original": "Market Chatter: SpaceX, Tesla Nearing Potential All-Stock Merger Deal",
+    "resumo": "SpaceX (SPCX) and Tesla (TSLA) are nearing a potential all-stock merger agreement that could be reac",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "30/11 09:09"
+  },
+  {
     "titulo": "[CORPORATE] Should You Buy Anthropic Below Its IPO Price? Here’s What History Says.",
     "titulo_original": "Should You Buy Anthropic Below Its IPO Price? Here’s What History Says.",
     "resumo": "The price of Anthropic shares has gone down since its IPO.",
@@ -187,26 +208,5 @@
     "resumo": "What’s the GDP impact of the UK-EU reset deal?",
     "fonte": "ALERTA TELEGRAM • Stock Market News",
     "hora": "29/11 08:30"
-  },
-  {
-    "titulo": "[MACRO] Arthur Hayes Sees Trump's Nvidia Move As Bailout Signal, Says It Could Unlock A 'Ridiculously Amazing' Crypto Bull Market",
-    "titulo_original": "Arthur Hayes Sees Trump's Nvidia Move As Bailout Signal, Says It Could Unlock A 'Ridiculously Amazing' Crypto Bull Market",
-    "resumo": "Hayes said that it was just a question of how much market pain investors would have to experience before the Federal Reserve starts printing money again.",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "29/11 08:10"
-  },
-  {
-    "titulo": "[CORPORATE] Prediction: This Will Be Anthropic Stock's Price in 1 Year",
-    "titulo_original": "Prediction: This Will Be Anthropic Stock's Price in 1 Year",
-    "resumo": "The hot IPO stock is already dropping.",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "28/11 18:50"
-  },
-  {
-    "titulo": "[CORPORATE] Billionaire Rob Citrone’s Discovery Capital More Than Doubled Its Amazon Stake to $114 Million",
-    "titulo_original": "Billionaire Rob Citrone’s Discovery Capital More Than Doubled Its Amazon Stake to $114 Million",
-    "resumo": "Discovery Capital churned through dozens of positions in one quarter, yet a few names never moved. Behind the Amazon bet sit a booming cloud unit and a staggering spending bill, and two numbers in the next earnings report will test the thesis.",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "28/11 16:29"
   }
 ]
