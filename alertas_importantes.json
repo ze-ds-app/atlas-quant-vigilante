@@ -1,5 +1,33 @@
 [
   {
+    "titulo": "[CORPORATE] Rockwool profit warning puts earnings recovery in doubt, analysts say",
+    "titulo_original": "Rockwool profit warning puts earnings recovery in doubt, analysts say",
+    "resumo": "Rockwool profit warning puts earnings recovery in doubt, analysts say",
+    "fonte": "ALERTA TELEGRAM • Stock Market News",
+    "hora": "30/11 11:44"
+  },
+  {
+    "titulo": "[MACRO] Stocks just had their best Thanksgiving week since 2008. Back then, the S&P 500 plunged on Cyber Monday.",
+    "titulo_original": "Stocks just had their best Thanksgiving week since 2008. Back then, the S&P 500 plunged on Cyber Monday.",
+    "resumo": "Jensen Huang heads to Capitol Hill, Salesforce reports earnings and Friday’s jobs report lands ahead of the Fed’s December decision. Plus, why holiday shoppers shouldn’t count on a 10% credit-card interest rate.",
+    "fonte": "ALERTA TELEGRAM • MarketWatch.com - Top Stories",
+    "hora": "30/11 12:26"
+  },
+  {
+    "titulo": "[CORPORATE] Tesla, SpaceX Near $3.4 Trillion All-Stock Merger Deal",
+    "titulo_original": "Tesla, SpaceX Near $3.4 Trillion All-Stock Merger Deal",
+    "resumo": "The two Elon Musk-led companies could reach an agreement before the end of 2026 or shortly afterward.",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "30/11 11:58"
+  },
+  {
+    "titulo": "[CORPORATE] Nebius Projects $13B in 2027 Revenue at a $26B Market Cap—Here’s What Unlocks a Rebound",
+    "titulo_original": "Nebius Projects $13B in 2027 Revenue at a $26B Market Cap—Here’s What Unlocks a Rebound",
+    "resumo": "Nebius lost half its value in a month after data center delays pushed revenue into next year, yet Wall Street still sees a huge payoff ahead. Five forces could decide whether the stock claws back to its old highs.",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "30/11 12:15"
+  },
+  {
     "titulo": "[CORPORATE] Five things to watch in markets in the week ahead",
     "titulo_original": "Five things to watch in markets in the week ahead",
     "resumo": "Investing.com - Traders will be busy as they return from a holiday-truncated week. Nvidia CEO Jensen Huang will meet with lawmakers, while a flood of data will lead up to the release of the all-important U.S. jobs report. Earnings from Marvell Technologies and Salesforce could also provide new insight into the artificial intelligence industry.",
@@ -180,33 +208,5 @@
     "resumo": "NVIDIA (NasdaqGS: NVDA) is set to supply chips to SpaceX’s newly approved satellite based AI data center project, backed by US$44b from Apollo and Goldman Sachs. The FCC granted conditional approval for SpaceX to deploy up to 1 million AI focused satellites, with specific oversight of communications control and safety protocols. Regulators required complex legal protections, including escrowed control codes to enable asset recovery and management in a potential bankruptcy process. SpaceX’s...",
     "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
     "hora": "29/11 14:05"
-  },
-  {
-    "titulo": "[CORPORATE] Salesforce earnings will give a status check on how software stocks are coping with AI turmoil",
-    "titulo_original": "Salesforce earnings will give a status check on how software stocks are coping with AI turmoil",
-    "resumo": "A good quarter from Adobe and Salesforce could show investors that the tech sector is about more than just artificial intelligence, analyst says.",
-    "fonte": "ALERTA TELEGRAM • MarketWatch.com - Top Stories",
-    "hora": "29/11 12:26"
-  },
-  {
-    "titulo": "[CORPORATE] Big Short’s Steve Eisman: 70% of Microsoft, Amazon and Google’s AI Revenue Is From “Just Anthropic and OpenAI”",
-    "titulo_original": "Big Short’s Steve Eisman: 70% of Microsoft, Amazon and Google’s AI Revenue Is From “Just Anthropic and OpenAI”",
-    "resumo": "Key TakeawaysSteve Eisman says 70% of Microsoft, Amazon and Alphabet’s AI revenue comes from Anthropic and OpenAI. That makes the hyperscalers’ AI growth a concentrated bet on whether two customers can keep raising money.",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "29/11 11:05"
-  },
-  {
-    "titulo": "[CORPORATE] Trump says SEC will mandate use of term 'super intelligence'",
-    "titulo_original": "Trump says SEC will mandate use of term 'super intelligence'",
-    "resumo": "Trump says SEC will mandate use of term 'super intelligence'",
-    "fonte": "ALERTA TELEGRAM • Breaking News on Seeking Alpha",
-    "hora": "29/11 10:34"
-  },
-  {
-    "titulo": "[CORPORATE] Amazon’s Anthropic Gains Topped Its Operating Income. The Dec. 15 Unlock Puts Them at Risk",
-    "titulo_original": "Amazon’s Anthropic Gains Topped Its Operating Income. The Dec. 15 Unlock Puts Them at Risk",
-    "resumo": "Key TakeawaysAnthropic jumped 11% on Friday and closed back above its $83 IPO price. Markups on Amazon’s Anthropic stake added $62.",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "29/11 10:05"
   }
 ]
