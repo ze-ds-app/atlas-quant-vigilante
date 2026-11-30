@@ -1,5 +1,47 @@
 [
   {
+    "titulo": "[CORPORATE] Calian Group Q4 non-GAAP EPS of $0.69, revenue of $201.23M beats by $48.95M",
+    "titulo_original": "Calian Group Q4 non-GAAP EPS of $0.69, revenue of $201.23M beats by $48.95M",
+    "resumo": "Calian Group Q4 non-GAAP EPS of $0.69, revenue of $201.23M beats by $48.95M",
+    "fonte": "ALERTA TELEGRAM • Breaking News on Seeking Alpha",
+    "hora": "30/11 15:02"
+  },
+  {
+    "titulo": "[CORPORATE] Cannara Biotech Q4 GAAP EPS of -$0.01, revenue of $32.90M beats by $8.68M",
+    "titulo_original": "Cannara Biotech Q4 GAAP EPS of -$0.01, revenue of $32.90M beats by $8.68M",
+    "resumo": "Cannara Biotech Q4 GAAP EPS of -$0.01, revenue of $32.90M beats by $8.68M",
+    "fonte": "ALERTA TELEGRAM • Breaking News on Seeking Alpha",
+    "hora": "30/11 15:10"
+  },
+  {
+    "titulo": "[CORPORATE] Broadcom Has 49 Buy Ratings and Not One Sell. Here’s What It Means",
+    "titulo_original": "Broadcom Has 49 Buy Ratings and Not One Sell. Here’s What It Means",
+    "resumo": "Record revenue, a wall of analyst praise, and a share price that keeps sinking anyway. Something in this picture does not add up, and the gap between Wall Street's confidence and the market's fear may be the real story.",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "30/11 15:04"
+  },
+  {
+    "titulo": "[CORPORATE] Elon Musk Is Barred From The Negotiations As SpaceX And Tesla Are Reportedly Nearing A $3.4 Trillion Merger. Here’s What A 20% Premium Would Mean For A 67-Year-Old With $400,000 In Tesla Stock",
+    "titulo_original": "Elon Musk Is Barred From The Negotiations As SpaceX And Tesla Are Reportedly Nearing A $3.4 Trillion Merger. Here’s What A 20% Premium Would Mean For A 67-Year-Old With $400,000 In Tesla Stock",
+    "resumo": "A possible SpaceX and Tesla merger could hand long-time shareholders a windfall, but the headline number is not money yet. One retiree's concentrated stake shows what could vanish before the deal closes, and what to do before the Dec. 3 meeting.",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "30/11 14:46"
+  },
+  {
+    "titulo": "[CORPORATE] NVIDIA Is Down 28% in a Month Despite Cathie Wood’s 25% Return Forecast as Jensen Huang Heads to Congress: Is NVDA Stock a Buy or Sell Now?",
+    "titulo_original": "NVIDIA Is Down 28% in a Month Despite Cathie Wood’s 25% Return Forecast as Jensen Huang Heads to Congress: Is NVDA Stock a Buy or Sell Now?",
+    "resumo": "Bullish forecasts keep pouring in, yet NVIDIA keeps sliding while AMD and Intel climb. With Jensen Huang facing two congressional appearances over a suspected spy, one analyst says peak fear could be the moment to pounce.",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "30/11 14:57"
+  },
+  {
+    "titulo": "[CORPORATE] Tesla–SpaceX merger could happen before the end of the year: WSJ",
+    "titulo_original": "Tesla–SpaceX merger could happen before the end of the year: WSJ",
+    "resumo": "\"The 8:30\" hosts Julie Hyman, Pras Subramanian, and Jake Conley outline the latest developments on a potential merger between Elon Musk's SpaceX (SPCX) and Tesla (TSLA).",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "30/11 15:03"
+  },
+  {
     "titulo": "[CORPORATE] Tesla Upgraded For 'Speeding Toward A Merger' With SpaceX",
     "titulo_original": "Tesla Upgraded For 'Speeding Toward A Merger' With SpaceX",
     "resumo": "Tesla stock rose about 3.5% on Monday morning. SpaceX fell roughly 2%.",
@@ -166,47 +208,5 @@
     "resumo": "Regulators are suddenly asking hard questions about Nvidia, export controls and who really keeps corporate risk in check, and that spotlight does not stop at one semiconductor giant. Heightened scrutiny can mean higher costs and headline swings for some businesses; it can also create fresh work for firms built around legal, audit and compliance services. This article examines three stocks connected to that story and explains why their governance role may matter to your portfolio thinking. The...",
     "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
     "hora": "29/11 21:09"
-  },
-  {
-    "titulo": "[CORPORATE] Jobs Report, Huang’s Testimony, Salesforce Earnings, and More to Watch This Week",
-    "titulo_original": "Jobs Report, Huang’s Testimony, Salesforce Earnings, and More to Watch This Week",
-    "resumo": "Nvidia’s CEO is expected to testify publicly on Thursday before a congressional committee regarding U.S. export controls on advanced AI chips to China.",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "29/11 19:00"
-  },
-  {
-    "titulo": "[CORPORATE] SpaceX’s AI Unit Brought In More Revenue Than Starlink Last Quarter",
-    "titulo_original": "SpaceX’s AI Unit Brought In More Revenue Than Starlink Last Quarter",
-    "resumo": "Space Exploration Technologies' most important business line doesn't involve rockets.",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "29/11 19:20"
-  },
-  {
-    "titulo": "[MACRO] OPEC+ delays capacity review as oil quota dispute clouds 2027 outlook",
-    "titulo_original": "OPEC+ delays capacity review as oil quota dispute clouds 2027 outlook",
-    "resumo": "OPEC+ delays capacity review as oil quota dispute clouds 2027 outlook",
-    "fonte": "ALERTA TELEGRAM • Breaking News on Seeking Alpha",
-    "hora": "29/11 17:01"
-  },
-  {
-    "titulo": "[CORPORATE] Nvidia’s Board Said It “Does Not Intend to Reinstate Jensen” Days Before It Did. Here’s the Lawsuit Risk",
-    "titulo_original": "Nvidia’s Board Said It “Does Not Intend to Reinstate Jensen” Days Before It Did. Here’s the Lawsuit Risk",
-    "resumo": "Key TakeawaysOn its earnings call, NVIDIA’s board said it “does not intend to reinstate Jensen” as CEO. On Nov.",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "29/11 17:03"
-  },
-  {
-    "titulo": "[CORPORATE] Steve Eisman: A Slowdown Could Return Hyperscalers “to Positive Cash Flow by the End of 2027.” Good News for Meta",
-    "titulo_original": "Steve Eisman: A Slowdown Could Return Hyperscalers “to Positive Cash Flow by the End of 2027.” Good News for Meta",
-    "resumo": "Key TakeawaysSteve Eisman expects AI data center construction to slow 10% to 30%, which he says could return the hyperscalers to positive cash flow by the end of 2027. Meta could gain the most, since capex growth has outrun its fast-growing revenue and pushed quarterly free cash flow negative.",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "29/11 17:08"
-  },
-  {
-    "titulo": "[CORPORATE] Stock Prices and Earnings Estimates Are Moving in Opposite Directions. Here’s What That Means for Investors.",
-    "titulo_original": "Stock Prices and Earnings Estimates Are Moving in Opposite Directions. Here’s What That Means for Investors.",
-    "resumo": "The S&amp;P 500 P/E ratio is starting to look attractive.",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "29/11 15:15"
   }
 ]
