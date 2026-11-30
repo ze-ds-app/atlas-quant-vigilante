@@ -1,5 +1,12 @@
 [
   {
+    "titulo": "[CORPORATE] SpaceX and Tesla near all-stock merger deal, WSJ reports",
+    "titulo_original": "SpaceX and Tesla near all-stock merger deal, WSJ reports",
+    "resumo": "SpaceX and Tesla near all-stock merger deal, WSJ reports",
+    "fonte": "ALERTA TELEGRAM • Stock Market News",
+    "hora": "30/11 03:02"
+  },
+  {
     "titulo": "[CORPORATE] Tesla-SpaceX Merger Could Reportedly Cost $320B More — Why Starcloud CEO Thinks Elon Musk Should Wait Before Agreeing On Terms",
     "titulo_original": "Tesla-SpaceX Merger Could Reportedly Cost $320B More — Why Starcloud CEO Thinks Elon Musk Should Wait Before Agreeing On Terms",
     "resumo": "A 20% premium would add $320 billion to Tesla’s market value, putting its implied price at $1.92 trillion, above SpaceX’s $1.8 trillion valuation.",
@@ -201,12 +208,5 @@
     "resumo": "India’s SEBI weighs exchange platform for pre-IPO shares",
     "fonte": "ALERTA TELEGRAM • Stock Market News",
     "hora": "28/11 13:29"
-  },
-  {
-    "titulo": "[CORPORATE] Apple’s COO Has Now Filed to Sell $39 Million of Stock in 3 Days",
-    "titulo_original": "Apple’s COO Has Now Filed to Sell $39 Million of Stock in 3 Days",
-    "resumo": "Apple's supply chain chief just sent a second sale notice to the SEC while the stock sits at a record high. Only one of the two trades is confirmed, and the fine print shows where the shares came from and what could happen next.",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "28/11 12:18"
   }
 ]
