@@ -1,5 +1,33 @@
 [
   {
+    "titulo": "[CORPORATE] Tesla Upgraded For 'Speeding Toward A Merger' With SpaceX",
+    "titulo_original": "Tesla Upgraded For 'Speeding Toward A Merger' With SpaceX",
+    "resumo": "Tesla stock rose about 3.5% on Monday morning. SpaceX fell roughly 2%.",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "30/11 13:39"
+  },
+  {
+    "titulo": "[CORPORATE] Forget Alphabet and Amazon: Broadcom Has More Riding on Anthropic’s Post-IPO Slide",
+    "titulo_original": "Forget Alphabet and Amazon: Broadcom Has More Riding on Anthropic’s Post-IPO Slide",
+    "resumo": "Key TakeawaysAnthropic (ANT:NASDAQ) fell below its $83 IPO price within a week of its Nov. 19 debut, and most coverage has focused on Amazon’s (AMZN:NASDAQ) and Alphabet’s (GOOGL:NASDAQ) stakes.",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "30/11 13:41"
+  },
+  {
+    "titulo": "[CORPORATE] Vera Rubin Already Hit $20B in One Quarter—Here’s How It Unlocks Nvidia in 2027",
+    "titulo_original": "Vera Rubin Already Hit $20B in One Quarter—Here’s How It Unlocks Nvidia in 2027",
+    "resumo": "Nvidia's newest chip is shipping faster than any before it, yet the stock keeps sliding amid a leadership shake-up and a board probe. Behind the gloom sits a surprisingly cheap valuation and a rare historical pattern that could set up a monster 2027.",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "30/11 13:45"
+  },
+  {
+    "titulo": "[CORPORATE] Tesla stock rises, SpaceX shares slip as merger talks advance",
+    "titulo_original": "Tesla stock rises, SpaceX shares slip as merger talks advance",
+    "resumo": "Tesla stock rose in premarket trading Monday, while SpaceX slipped, after the Wall Street Journal reported that merger talks between Elon Musk's two companies were advancing toward a possible agreement by year-end.",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "30/11 13:59"
+  },
+  {
     "titulo": "[CORPORATE] Rockwool profit warning puts earnings recovery in doubt, analysts say",
     "titulo_original": "Rockwool profit warning puts earnings recovery in doubt, analysts say",
     "resumo": "Rockwool profit warning puts earnings recovery in doubt, analysts say",
@@ -180,33 +208,5 @@
     "resumo": "The S&amp;P 500 P/E ratio is starting to look attractive.",
     "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
     "hora": "29/11 15:15"
-  },
-  {
-    "titulo": "[CORPORATE] Nebius Just Dropped 47% in a Month. Is It Time to Sell, or Load Up?",
-    "titulo_original": "Nebius Just Dropped 47% in a Month. Is It Time to Sell, or Load Up?",
-    "resumo": "Key TakeawaysNebius stock fell 47% in the past month as neocloud stocks sold off on AI-funding fears and turmoil at Nvidia, and CoreWeave and IREN fell with it. Nebius’s own third-quarter report gave investors more reasons to sell: delays pushed 2026 revenue to the low end of guidance, and it plans $40 billion to $45 billion of capex in 2027.",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "29/11 15:46"
-  },
-  {
-    "titulo": "[CORPORATE] Not Nvidia. Not AMD. This Is the Artificial Intelligence (AI) Chip Stock I'd Buy Before 2027.",
-    "titulo_original": "Not Nvidia. Not AMD. This Is the Artificial Intelligence (AI) Chip Stock I'd Buy Before 2027.",
-    "resumo": "This chipmaker is expecting AI revenue to double in both 2027 and 2028.",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "29/11 14:32"
-  },
-  {
-    "titulo": "[MACRO] A stock-market bottom could be forming — but the Fed remains a wild card",
-    "titulo_original": "A stock-market bottom could be forming — but the Fed remains a wild card",
-    "resumo": "Stock-market rebounds tend to give way to lower lows if they happen while the Fed is raising interest rates.",
-    "fonte": "ALERTA TELEGRAM • MarketWatch.com - Top Stories",
-    "hora": "29/11 14:00"
-  },
-  {
-    "titulo": "[CORPORATE] Why Is Nvidia (NVDA) Tied To A $44 Billion Space AI Build?",
-    "titulo_original": "Why Is Nvidia (NVDA) Tied To A $44 Billion Space AI Build?",
-    "resumo": "NVIDIA (NasdaqGS: NVDA) is set to supply chips to SpaceX’s newly approved satellite based AI data center project, backed by US$44b from Apollo and Goldman Sachs. The FCC granted conditional approval for SpaceX to deploy up to 1 million AI focused satellites, with specific oversight of communications control and safety protocols. Regulators required complex legal protections, including escrowed control codes to enable asset recovery and management in a potential bankruptcy process. SpaceX’s...",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "29/11 14:05"
   }
 ]
