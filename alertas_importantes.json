@@ -1,5 +1,33 @@
 [
   {
+    "titulo": "[CORPORATE] Anthropic’s stock keeps rising — and this analyst says it’s time to ‘own the leader’",
+    "titulo_original": "Anthropic’s stock keeps rising — and this analyst says it’s time to ‘own the leader’",
+    "resumo": "There is increasing optimism on Wall Street about the prospects of the AI lab.",
+    "fonte": "ALERTA TELEGRAM • MarketWatch.com - Top Stories",
+    "hora": "01/12 17:54"
+  },
+  {
+    "titulo": "[CORPORATE] Tesla-SpaceX merger as potential upside for shareholders, says Bank of America",
+    "titulo_original": "Tesla-SpaceX merger as potential upside for shareholders, says Bank of America",
+    "resumo": "Bank of America has reiterated its 'buy' rating on Tesla Inc (NASDAQ:TSLA), arguing a potential merger with SpaceX Corp (NASDAQ:SPCX) could offer additional upside as the companies move closer to an all-stock deal. The Wall Street Journal reported that an agreement could be reached before the...",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "01/12 18:55"
+  },
+  {
+    "titulo": "[CORPORATE] Morgan Stanley benches Nvidia for Broadcom before earnings",
+    "titulo_original": "Morgan Stanley benches Nvidia for Broadcom before earnings",
+    "resumo": "Broadcom has lagged the chip trade this year. Morgan Stanley sees that slump as the opening, and it named the one threat it thinks investors overrate.",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "01/12 19:03"
+  },
+  {
+    "titulo": "[CORPORATE] Robotaxi Fleet 'Key Reason' Tesla Will Command Premium In SpaceX Merger: BofA",
+    "titulo_original": "Robotaxi Fleet 'Key Reason' Tesla Will Command Premium In SpaceX Merger: BofA",
+    "resumo": "Tesla's robotaxi fleet in Texas is now bigger than Waymo's, according to Bank of America.",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "01/12 19:05"
+  },
+  {
     "titulo": "[CORPORATE] Tesla Is Still Down 6% This Year, but Cathie Wood Is Defending It. Can TSLA Stock Hit $500 by 2027?",
     "titulo_original": "Tesla Is Still Down 6% This Year, but Cathie Wood Is Defending It. Can TSLA Stock Hit $500 by 2027?",
     "resumo": "Tesla is lagging its own starting line, yet Cathie Wood keeps backing it ahead of a pivotal shareholder vote. A rumored SpaceX deal could decide whether the bulls or the bears get the last word in 2027.",
@@ -180,33 +208,5 @@
     "resumo": "Elon Musk doesn’t have majority voting control of Tesla, but he likely would gain control over a combined entity, analysts say.",
     "fonte": "ALERTA TELEGRAM • MarketWatch.com - Top Stories",
     "hora": "30/11 19:47"
-  },
-  {
-    "titulo": "[MACRO] Bond traders are betting on more Fed rate hikes beyond December",
-    "titulo_original": "Bond traders are betting on more Fed rate hikes beyond December",
-    "resumo": "Friday’s jobs report for November and a more stable backdrop for stocks could open the door to more Fed rate hikes",
-    "fonte": "ALERTA TELEGRAM • MarketWatch.com - Top Stories",
-    "hora": "30/11 20:03"
-  },
-  {
-    "titulo": "[CORPORATE] 3 AI Stocks Retail Investors May Watch If SpaceX And Tesla Merge",
-    "titulo_original": "3 AI Stocks Retail Investors May Watch If SpaceX And Tesla Merge",
-    "resumo": "A potential all stock merger between SpaceX and Tesla, creating a roughly $3.5t AI focused giant, has suddenly pulled the AI trade into a much bigger story about power, control and index concentration. This kind of shake up can reward investors who position early and punish those who ignore it. This article walks through three stocks that our screener flags as positively exposed to that news and explains why they may warrant a closer look. The three stocks covered below are just a sample, and...",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "30/11 20:09"
-  },
-  {
-    "titulo": "[CORPORATE] Copart Q1 2027 Earnings Preview",
-    "titulo_original": "Copart Q1 2027 Earnings Preview",
-    "resumo": "Copart Q1 2027 Earnings Preview",
-    "fonte": "ALERTA TELEGRAM • Breaking News on Seeking Alpha",
-    "hora": "30/11 18:55"
-  },
-  {
-    "titulo": "[CORPORATE] Citi Trends Q3 2027 Earnings Preview",
-    "titulo_original": "Citi Trends Q3 2027 Earnings Preview",
-    "resumo": "Citi Trends Q3 2027 Earnings Preview",
-    "fonte": "ALERTA TELEGRAM • Breaking News on Seeking Alpha",
-    "hora": "30/11 19:06"
   }
 ]
