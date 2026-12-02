@@ -1,5 +1,33 @@
 [
   {
+    "titulo": "[CORPORATE] National Health Investors acquires six properties for $144.6M",
+    "titulo_original": "National Health Investors acquires six properties for $144.6M",
+    "resumo": "National Health Investors acquires six properties for $144.6M",
+    "fonte": "ALERTA TELEGRAM • Breaking News on Seeking Alpha",
+    "hora": "02/12 11:44"
+  },
+  {
+    "titulo": "[CORPORATE] VinFast posts record quarterly revenue as EV deliveries double",
+    "titulo_original": "VinFast posts record quarterly revenue as EV deliveries double",
+    "resumo": "VinFast posts record quarterly revenue as EV deliveries double",
+    "fonte": "ALERTA TELEGRAM • Stock Market News",
+    "hora": "02/12 11:42"
+  },
+  {
+    "titulo": "[CORPORATE] Microsoft executive delivers a $500 million warning",
+    "titulo_original": "Microsoft executive delivers a $500 million warning",
+    "resumo": "The November service disruption is expected to reduce Microsoft 365 Commercial Cloud revenue growth by up to 2 percentage points.",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "02/12 11:26"
+  },
+  {
+    "titulo": "[CORPORATE] Dow Jones Futures Rise, Techs Fall As Lawmakers Rip Nvidia CEO Jensen Huang; Warren Buffett Dies At 96",
+    "titulo_original": "Dow Jones Futures Rise, Techs Fall As Lawmakers Rip Nvidia CEO Jensen Huang; Warren Buffett Dies At 96",
+    "resumo": "The market rally cleared a hurdle, with more to come. GitLab, Okta lead key overnight earnings. Warren Buffett has died at age 96.",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "02/12 11:37"
+  },
+  {
     "titulo": "[MACRO] European shares pause near 2-week highs as Nvidia scrutiny, ECB speeches temper",
     "titulo_original": "European shares pause near 2-week highs as Nvidia scrutiny, ECB speeches temper",
     "resumo": "Investing.com - European equities paused for breath on Wednesday, hovering near a two-week peak as institutional dealing rooms balanced a steadier start to December against fresh Capitol Hill scrutiny of Nvidia and red-hot U.S. economic data that reignited whispers of a supersized Federal Reserve interest rate hike.",
@@ -180,33 +208,5 @@
     "resumo": "Bank of America has reiterated its 'buy' rating on Tesla Inc (NASDAQ:TSLA), arguing a potential merger with SpaceX Corp (NASDAQ:SPCX) could offer additional upside as the companies move closer to an all-stock deal. The Wall Street Journal reported that an agreement could be reached before the...",
     "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
     "hora": "01/12 18:55"
-  },
-  {
-    "titulo": "[CORPORATE] Morgan Stanley benches Nvidia for Broadcom before earnings",
-    "titulo_original": "Morgan Stanley benches Nvidia for Broadcom before earnings",
-    "resumo": "Broadcom has lagged the chip trade this year. Morgan Stanley sees that slump as the opening, and it named the one threat it thinks investors overrate.",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "01/12 19:03"
-  },
-  {
-    "titulo": "[CORPORATE] Robotaxi Fleet 'Key Reason' Tesla Will Command Premium In SpaceX Merger: BofA",
-    "titulo_original": "Robotaxi Fleet 'Key Reason' Tesla Will Command Premium In SpaceX Merger: BofA",
-    "resumo": "Tesla's robotaxi fleet in Texas is now bigger than Waymo's, according to Bank of America.",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "01/12 19:05"
-  },
-  {
-    "titulo": "[CORPORATE] Tesla Is Still Down 6% This Year, but Cathie Wood Is Defending It. Can TSLA Stock Hit $500 by 2027?",
-    "titulo_original": "Tesla Is Still Down 6% This Year, but Cathie Wood Is Defending It. Can TSLA Stock Hit $500 by 2027?",
-    "resumo": "Tesla is lagging its own starting line, yet Cathie Wood keeps backing it ahead of a pivotal shareholder vote. A rumored SpaceX deal could decide whether the bulls or the bears get the last word in 2027.",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "01/12 17:03"
-  },
-  {
-    "titulo": "[MACRO] Stock Market Midday, Dec. 1: Markets Edge Higher as Stocks Attempt Recovery From Worst November Since 2008",
-    "titulo_original": "Stock Market Midday, Dec. 1: Markets Edge Higher as Stocks Attempt Recovery From Worst November Since 2008",
-    "resumo": "Wall Street is starting December on a positive note, with AI-related stocks leading gains, although rising Treasury yields and uncertainty around interest rates remain key concerns for investors.",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "01/12 17:15"
   }
 ]
