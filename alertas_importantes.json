@@ -1,5 +1,33 @@
 [
   {
+    "titulo": "[CORPORATE] MDxHealth announces 1-for-20 reverse stock split amid Nasdaq listing deficiency; shares down",
+    "titulo_original": "MDxHealth announces 1-for-20 reverse stock split amid Nasdaq listing deficiency; shares down",
+    "resumo": "MDxHealth announces 1-for-20 reverse stock split amid Nasdaq listing deficiency; shares down",
+    "fonte": "ALERTA TELEGRAM • Breaking News on Seeking Alpha",
+    "hora": "02/12 13:38"
+  },
+  {
+    "titulo": "[CORPORATE] GitLab stock: Time for profit-taking after a 27% post-earnings rally?",
+    "titulo_original": "GitLab stock: Time for profit-taking after a 27% post-earnings rally?",
+    "resumo": "GitLab stock: Time for profit-taking after a 27% post-earnings rally?",
+    "fonte": "ALERTA TELEGRAM • Stock Market News",
+    "hora": "02/12 13:17"
+  },
+  {
+    "titulo": "[CORPORATE] Weir Group shares jump 4% on takeover speculation",
+    "titulo_original": "Weir Group shares jump 4% on takeover speculation",
+    "resumo": "Weir Group shares jump 4% on takeover speculation",
+    "fonte": "ALERTA TELEGRAM • Stock Market News",
+    "hora": "02/12 13:22"
+  },
+  {
+    "titulo": "[CORPORATE] Stock Market Today: Dow Jones Rises, Nasdaq Falls As Lawmakers Criticize Nvidia CEO Huang (Live Coverage)",
+    "titulo_original": "Stock Market Today: Dow Jones Rises, Nasdaq Falls As Lawmakers Criticize Nvidia CEO Huang (Live Coverage)",
+    "resumo": "The Dow Jones keeps rising on the stock market today, but the Nasdaq is down on tech earnings and lawmakers ripping Nvidia CEO Jensen Huang.",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "02/12 13:35"
+  },
+  {
     "titulo": "[CORPORATE] National Health Investors acquires six properties for $144.6M",
     "titulo_original": "National Health Investors acquires six properties for $144.6M",
     "resumo": "National Health Investors acquires six properties for $144.6M",
@@ -180,33 +208,5 @@
     "resumo": "Okta Q3 non-GAAP EPS of $1.04 beats by $0.11, and revenue of $834M beats by $17.83M",
     "fonte": "ALERTA TELEGRAM • Breaking News on Seeking Alpha",
     "hora": "01/12 21:05"
-  },
-  {
-    "titulo": "[CORPORATE] NetApp beats Q2 street views, raises guidance",
-    "titulo_original": "NetApp beats Q2 street views, raises guidance",
-    "resumo": "NetApp beats Q2 street views, raises guidance",
-    "fonte": "ALERTA TELEGRAM • Breaking News on Seeking Alpha",
-    "hora": "01/12 21:05"
-  },
-  {
-    "titulo": "[CORPORATE] Bernstein Names Its Top Chip Stocks After 37% Semiconductor Sell-Off",
-    "titulo_original": "Bernstein Names Its Top Chip Stocks After 37% Semiconductor Sell-Off",
-    "resumo": "Semiconductor stocks have pulled back sharply since June, even as underlying earnings estimates continue to climb. In a new note, Bernstein analyst Stacy Rasgon pointed to Nvidia (NVDA), Broadcom (AVGO), NXP Semiconductors (NXPI), Applied Materials (AMAT), and Lam Research (LRCX) as names that still look attractive under a downside scenario. On the surface, the broader sector still shows healthy gains for the year. The Philadelphia Semiconductor Index (SOX) remains up about 30% in 2026, well ahe",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "01/12 20:49"
-  },
-  {
-    "titulo": "[CORPORATE] Anthropic’s stock keeps rising — and this analyst says it’s time to ‘own the leader’",
-    "titulo_original": "Anthropic’s stock keeps rising — and this analyst says it’s time to ‘own the leader’",
-    "resumo": "There is increasing optimism on Wall Street about the prospects of the AI lab.",
-    "fonte": "ALERTA TELEGRAM • MarketWatch.com - Top Stories",
-    "hora": "01/12 17:54"
-  },
-  {
-    "titulo": "[CORPORATE] Tesla-SpaceX merger as potential upside for shareholders, says Bank of America",
-    "titulo_original": "Tesla-SpaceX merger as potential upside for shareholders, says Bank of America",
-    "resumo": "Bank of America has reiterated its 'buy' rating on Tesla Inc (NASDAQ:TSLA), arguing a potential merger with SpaceX Corp (NASDAQ:SPCX) could offer additional upside as the companies move closer to an all-stock deal. The Wall Street Journal reported that an agreement could be reached before the...",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "01/12 18:55"
   }
 ]
