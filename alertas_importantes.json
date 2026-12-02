@@ -1,5 +1,33 @@
 [
   {
+    "titulo": "[CORPORATE] Salesforce shares slide on weaker-than-expected revenue forecast",
+    "titulo_original": "Salesforce shares slide on weaker-than-expected revenue forecast",
+    "resumo": "Salesforce shares slide on weaker-than-expected revenue forecast",
+    "fonte": "ALERTA TELEGRAM • Stock Market News",
+    "hora": "02/12 23:00"
+  },
+  {
+    "titulo": "[CORPORATE] Snowflake Stock Surges After Revenue Beat and Fresh Microsoft Bet",
+    "titulo_original": "Snowflake Stock Surges After Revenue Beat and Fresh Microsoft Bet",
+    "resumo": "The data software company’s quarterly sales topped estimates, but adjusted earnings fell short.",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "02/12 22:54"
+  },
+  {
+    "titulo": "[CORPORATE] SpaceX and Tesla Could Announce a Merger Soon. Here’s What I’m Doing With SpaceX's Stock.",
+    "titulo_original": "SpaceX and Tesla Could Announce a Merger Soon. Here’s What I’m Doing With SpaceX's Stock.",
+    "resumo": "Investors should stay patient and see what happens before making a decision about either of these stocks.",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "02/12 23:06"
+  },
+  {
+    "titulo": "[CORPORATE] Dow Jones Futures Fall As Salesforce Leads Earnings Movers; Nvidia's Huang Faces Senate Hearing",
+    "titulo_original": "Dow Jones Futures Fall As Salesforce Leads Earnings Movers; Nvidia's Huang Faces Senate Hearing",
+    "resumo": "Stocks were mixed but ended off lows. Salesforce led earnings movers late. Nvidia CEO Huang faces a Senate panel Thursday.",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "02/12 23:17"
+  },
+  {
     "titulo": "[CORPORATE] Zeta Global to acquire Tealium, raises Q4 revenue guidance",
     "titulo_original": "Zeta Global to acquire Tealium, raises Q4 revenue guidance",
     "resumo": "Zeta Global to acquire Tealium, raises Q4 revenue guidance",
@@ -180,33 +208,5 @@
     "resumo": "US DOJ sends subpoenas to Nvidia for help in chip smuggling probes, Bloomberg News reports",
     "fonte": "ALERTA TELEGRAM • Stock Market News",
     "hora": "02/12 02:42"
-  },
-  {
-    "titulo": "[CORPORATE] Marvell lifts full-year revenue outlook, shares slip on Lumentum deal worries",
-    "titulo_original": "Marvell lifts full-year revenue outlook, shares slip on Lumentum deal worries",
-    "resumo": "Marvell lifts full-year revenue outlook, shares slip on Lumentum deal worries",
-    "fonte": "ALERTA TELEGRAM • Stock Market News",
-    "hora": "01/12 23:24"
-  },
-  {
-    "titulo": "[CORPORATE] Dow Jones Futures: Market Clears Key Level As Nvidia, Bloom Energy Lead AI Rebound; Warren Buffett Dies",
-    "titulo_original": "Dow Jones Futures: Market Clears Key Level As Nvidia, Bloom Energy Lead AI Rebound; Warren Buffett Dies",
-    "resumo": "The market rally cleared a hurdle, with more to come. Nvidia and Bloom Energy led AI stocks. Okta led earnings movers. Warren Buffett has died at age 96.",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "02/12 00:14"
-  },
-  {
-    "titulo": "[CORPORATE] Netskope, Inc. Q3 2027 Earnings Preview",
-    "titulo_original": "Netskope, Inc. Q3 2027 Earnings Preview",
-    "resumo": "Netskope, Inc. Q3 2027 Earnings Preview",
-    "fonte": "ALERTA TELEGRAM • Breaking News on Seeking Alpha",
-    "hora": "01/12 22:35"
-  },
-  {
-    "titulo": "[CORPORATE] Phreesia Q3 2027 Earnings Preview",
-    "titulo_original": "Phreesia Q3 2027 Earnings Preview",
-    "resumo": "Phreesia Q3 2027 Earnings Preview",
-    "fonte": "ALERTA TELEGRAM • Breaking News on Seeking Alpha",
-    "hora": "01/12 22:35"
   }
 ]
