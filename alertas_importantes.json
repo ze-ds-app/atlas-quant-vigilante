@@ -1,5 +1,54 @@
 [
   {
+    "titulo": "[CORPORATE] Ocean Power Technologies announces 1-for-6.6 reverse stock split",
+    "titulo_original": "Ocean Power Technologies announces 1-for-6.6 reverse stock split",
+    "resumo": "Ocean Power Technologies announces 1-for-6.6 reverse stock split",
+    "fonte": "ALERTA TELEGRAM • Breaking News on Seeking Alpha",
+    "hora": "03/12 22:01"
+  },
+  {
+    "titulo": "[CORPORATE] Tesla, SpaceX yet to reach agreement on mega merger",
+    "titulo_original": "Tesla, SpaceX yet to reach agreement on mega merger",
+    "resumo": "Tesla, SpaceX yet to reach agreement on mega merger",
+    "fonte": "ALERTA TELEGRAM • Stock Market News",
+    "hora": "03/12 21:30"
+  },
+  {
+    "titulo": "[CORPORATE] Lands' End, Inc. Q3 2026 Earnings Call Summary",
+    "titulo_original": "Lands' End, Inc. Q3 2026 Earnings Call Summary",
+    "resumo": "Moby summary of Lands' End, Inc.'s Q3 2026 earnings call",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "03/12 21:50"
+  },
+  {
+    "titulo": "[CORPORATE] Caleres, Inc. Q3 2026 Earnings Call Summary",
+    "titulo_original": "Caleres, Inc. Q3 2026 Earnings Call Summary",
+    "resumo": "Moby summary of Caleres, Inc.'s Q3 2026 earnings call",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "03/12 21:50"
+  },
+  {
+    "titulo": "[CORPORATE] PVH Corp. Q3 2026 Earnings Call Summary",
+    "titulo_original": "PVH Corp. Q3 2026 Earnings Call Summary",
+    "resumo": "Moby summary of PVH Corp.'s Q3 2026 earnings call",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "03/12 21:55"
+  },
+  {
+    "titulo": "[CORPORATE] Dollar General Corporation Q3 2026 Earnings Call Summary",
+    "titulo_original": "Dollar General Corporation Q3 2026 Earnings Call Summary",
+    "resumo": "Moby summary of Dollar General Corporation's Q3 2026 earnings call",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "03/12 21:55"
+  },
+  {
+    "titulo": "[CORPORATE] TSLA-SPCX Merger Talks: No Agreement Yet, Says Tesla Board Chair",
+    "titulo_original": "TSLA-SPCX Merger Talks: No Agreement Yet, Says Tesla Board Chair",
+    "resumo": "“While we are making progress, we have not yet reached agreement, and we cannot guarantee that we will,” Tesla chair Robyn Denholm said.",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "03/12 22:04"
+  },
+  {
     "titulo": "[CORPORATE] Hershey to expand protein bar market share with $2.8 billion Built Brands acquisition",
     "titulo_original": "Hershey to expand protein bar market share with $2.8 billion Built Brands acquisition",
     "resumo": "Hershey to expand protein bar market share with $2.8 billion Built Brands acquisition",
@@ -159,54 +208,5 @@
     "resumo": "Commerce Sec Lutnick says ’nothing to hide’ amid Nvidia-China scandal",
     "fonte": "ALERTA TELEGRAM • Stock Market News",
     "hora": "02/12 23:49"
-  },
-  {
-    "titulo": "[MACRO] U.S. stock futures fall as Nvidia faces more scrutiny, rate hike jitters grow",
-    "titulo_original": "U.S. stock futures fall as Nvidia faces more scrutiny, rate hike jitters grow",
-    "resumo": "Investing.com-- U.S. stock index futures fell on Wednesday evening as investors fretted over an ongoing probe into Nvidia over illegal chip sales to China, while bets on an interest rate hike next week also pressured sentiment.",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "03/12 00:59"
-  },
-  {
-    "titulo": "[CORPORATE] Salesforce shares slide on weaker-than-expected revenue forecast",
-    "titulo_original": "Salesforce shares slide on weaker-than-expected revenue forecast",
-    "resumo": "Salesforce shares slide on weaker-than-expected revenue forecast",
-    "fonte": "ALERTA TELEGRAM • Stock Market News",
-    "hora": "02/12 23:00"
-  },
-  {
-    "titulo": "[CORPORATE] Snowflake Stock Surges After Revenue Beat and Fresh Microsoft Bet",
-    "titulo_original": "Snowflake Stock Surges After Revenue Beat and Fresh Microsoft Bet",
-    "resumo": "The data software company’s quarterly sales topped estimates, but adjusted earnings fell short.",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "02/12 22:54"
-  },
-  {
-    "titulo": "[CORPORATE] SpaceX and Tesla Could Announce a Merger Soon. Here’s What I’m Doing With SpaceX's Stock.",
-    "titulo_original": "SpaceX and Tesla Could Announce a Merger Soon. Here’s What I’m Doing With SpaceX's Stock.",
-    "resumo": "Investors should stay patient and see what happens before making a decision about either of these stocks.",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "02/12 23:06"
-  },
-  {
-    "titulo": "[CORPORATE] Dow Jones Futures Fall As Salesforce Leads Earnings Movers; Nvidia's Huang Faces Senate Hearing",
-    "titulo_original": "Dow Jones Futures Fall As Salesforce Leads Earnings Movers; Nvidia's Huang Faces Senate Hearing",
-    "resumo": "Stocks were mixed but ended off lows. Salesforce led earnings movers late. Nvidia CEO Huang faces a Senate panel Thursday.",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "02/12 23:17"
-  },
-  {
-    "titulo": "[CORPORATE] Zeta Global to acquire Tealium, raises Q4 revenue guidance",
-    "titulo_original": "Zeta Global to acquire Tealium, raises Q4 revenue guidance",
-    "resumo": "Zeta Global to acquire Tealium, raises Q4 revenue guidance",
-    "fonte": "ALERTA TELEGRAM • Breaking News on Seeking Alpha",
-    "hora": "02/12 21:31"
-  },
-  {
-    "titulo": "[CORPORATE] Snowflake surges as Q3 revenue jumps 43%",
-    "titulo_original": "Snowflake surges as Q3 revenue jumps 43%",
-    "resumo": "Snowflake surges as Q3 revenue jumps 43%",
-    "fonte": "ALERTA TELEGRAM • Breaking News on Seeking Alpha",
-    "hora": "02/12 21:33"
   }
 ]
