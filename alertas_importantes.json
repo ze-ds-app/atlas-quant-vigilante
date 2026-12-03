@@ -1,5 +1,40 @@
 [
   {
+    "titulo": "[CORPORATE] Hershey to expand protein bar market share with $2.8 billion Built Brands acquisition",
+    "titulo_original": "Hershey to expand protein bar market share with $2.8 billion Built Brands acquisition",
+    "resumo": "Hershey to expand protein bar market share with $2.8 billion Built Brands acquisition",
+    "fonte": "ALERTA TELEGRAM • Stock Market News",
+    "hora": "03/12 17:54"
+  },
+  {
+    "titulo": "[MACRO] Aviation groups call lawmakers to avoid third US partial government shutdown",
+    "titulo_original": "Aviation groups call lawmakers to avoid third US partial government shutdown",
+    "resumo": "Aviation groups call lawmakers to avoid third US partial government shutdown",
+    "fonte": "ALERTA TELEGRAM • Stock Market News",
+    "hora": "03/12 18:00"
+  },
+  {
+    "titulo": "[MACRO] Why Schwab’s Liz Ann Sonders says the pace of Fed rate hikes could shape stock returns in 2027",
+    "titulo_original": "Why Schwab’s Liz Ann Sonders says the pace of Fed rate hikes could shape stock returns in 2027",
+    "resumo": "Schwab’s chief investment strategist explains why the economy is vulnerable if AI spending slows, why the S&amp;P 500 hides much deeper losses in the average stock and how to rebalance.",
+    "fonte": "ALERTA TELEGRAM • MarketWatch.com - Top Stories",
+    "hora": "03/12 17:36"
+  },
+  {
+    "titulo": "[CORPORATE] Thrive Security Advisory: Emerging Threats to Cryptographic Security",
+    "titulo_original": "Thrive Security Advisory: Emerging Threats to Cryptographic Security",
+    "resumo": "BOSTON, Dec. 03, 2026 (GLOBE NEWSWIRE) -- On December 2, eight leading technology companies—Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle—issued a joint statement supporting U.S. government guidance to accelerate the adoption of post-quantum cryptography (PQC). This announcement follows a joint statement from the Office of the National Cyber Director (ONCD), the National Security Agency (NSA), and the Cybersecurity and Infrastructure Security Agency (CISA) acknowled",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "03/12 17:59"
+  },
+  {
+    "titulo": "[CORPORATE] Why SpaceX Stockholders Won’t Like a Tesla Merger",
+    "titulo_original": "Why SpaceX Stockholders Won’t Like a Tesla Merger",
+    "resumo": "SpaceX stock is down since CEO Elon Musk told investors that its board had formed a committee to evaluate a Tesla merger.",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "03/12 17:59"
+  },
+  {
     "titulo": "[MACRO] November's nonfarm payrolls may surprise to the upside as labor demand strengthens",
     "titulo_original": "November's nonfarm payrolls may surprise to the upside as labor demand strengthens",
     "resumo": "November's nonfarm payrolls may surprise to the upside as labor demand strengthens",
@@ -173,40 +208,5 @@
     "resumo": "Snowflake surges as Q3 revenue jumps 43%",
     "fonte": "ALERTA TELEGRAM • Breaking News on Seeking Alpha",
     "hora": "02/12 21:33"
-  },
-  {
-    "titulo": "[CORPORATE] Diodes launches additional $100M stock buyback plan",
-    "titulo_original": "Diodes launches additional $100M stock buyback plan",
-    "resumo": "Diodes launches additional $100M stock buyback plan",
-    "fonte": "ALERTA TELEGRAM • Breaking News on Seeking Alpha",
-    "hora": "02/12 21:35"
-  },
-  {
-    "titulo": "[CORPORATE] Snowflake’s stock pops as blowout sales forecast outweighs earnings miss",
-    "titulo_original": "Snowflake’s stock pops as blowout sales forecast outweighs earnings miss",
-    "resumo": "Snowflake accelerated product-revenue growth for a fourth straight quarter, though less profitable AI workloads weighed on earnings.",
-    "fonte": "ALERTA TELEGRAM • MarketWatch.com - Top Stories",
-    "hora": "02/12 21:10"
-  },
-  {
-    "titulo": "[CORPORATE] Salesforce’s stock sinks as earnings stoke Wall Street’s fears about AI growth",
-    "titulo_original": "Salesforce’s stock sinks as earnings stoke Wall Street’s fears about AI growth",
-    "resumo": "Salesforce beat earnings and revenue estimates but projected a fourth-quarter slowdown as acquisition tailwinds fade.",
-    "fonte": "ALERTA TELEGRAM • MarketWatch.com - Top Stories",
-    "hora": "02/12 21:17"
-  },
-  {
-    "titulo": "[CORPORATE] Sandisk’s stock may be ‘underestimated’ even after this year’s big rally",
-    "titulo_original": "Sandisk’s stock may be ‘underestimated’ even after this year’s big rally",
-    "resumo": "A Rosenblatt analyst says investors underappreciate the durability of Sandisk’s demand and earnings.",
-    "fonte": "ALERTA TELEGRAM • MarketWatch.com - Top Stories",
-    "hora": "02/12 18:44"
-  },
-  {
-    "titulo": "[CORPORATE] Credo's earnings overshadowed by customer concentration and margins, analysts say",
-    "titulo_original": "Credo's earnings overshadowed by customer concentration and margins, analysts say",
-    "resumo": "Credo's earnings overshadowed by customer concentration and margins, analysts say",
-    "fonte": "ALERTA TELEGRAM • Breaking News on Seeking Alpha",
-    "hora": "02/12 17:15"
   }
 ]
