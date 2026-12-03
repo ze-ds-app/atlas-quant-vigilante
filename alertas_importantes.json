@@ -1,5 +1,40 @@
 [
   {
+    "titulo": "[CORPORATE] Salesforce shares fall after earnings, company files shelf registration",
+    "titulo_original": "Salesforce shares fall after earnings, company files shelf registration",
+    "resumo": "Salesforce shares fall after earnings, company files shelf registration",
+    "fonte": "ALERTA TELEGRAM • Breaking News on Seeking Alpha",
+    "hora": "03/12 11:25"
+  },
+  {
+    "titulo": "[CORPORATE] CIBC Q4 earnings beat, helped by lower credit loss provision, robust commercial banking growth",
+    "titulo_original": "CIBC Q4 earnings beat, helped by lower credit loss provision, robust commercial banking growth",
+    "resumo": "CIBC Q4 earnings beat, helped by lower credit loss provision, robust commercial banking growth",
+    "fonte": "ALERTA TELEGRAM • Breaking News on Seeking Alpha",
+    "hora": "03/12 11:35"
+  },
+  {
+    "titulo": "[CORPORATE] Why Salesforce’s stock is falling hard in the wake of earnings",
+    "titulo_original": "Why Salesforce’s stock is falling hard in the wake of earnings",
+    "resumo": "Investors are concerned about slowing growth as sales projections for the current quarter come in light.",
+    "fonte": "ALERTA TELEGRAM • MarketWatch.com - Top Stories",
+    "hora": "03/12 10:38"
+  },
+  {
+    "titulo": "[MACRO] Does A Strong Dollar Hurt Apple Stock?",
+    "titulo_original": "Does A Strong Dollar Hurt Apple Stock?",
+    "resumo": "If you own Apple, the Fed's decision on Wednesday, Dec 9 raises a question most rate talk skips: what a stronger dollar does to your stock. Markets are weighing a possible rate hike, and a fund that tracks the dollar against major currencies has risen nearly 8% over the past six months, to its highest close since December 2024. A stronger dollar shrinks what sales abroad are worth in dollars, so it's fair to ask how Apple did the other times the dollar rose this fast. It rarely fell behind the m",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "03/12 11:23"
+  },
+  {
+    "titulo": "[CORPORATE] Dow Jones Futures Fall As Salesforce Plunges, Bitcoin Dives; Nvidia's Huang Faces Senate Hearing",
+    "titulo_original": "Dow Jones Futures Fall As Salesforce Plunges, Bitcoin Dives; Nvidia's Huang Faces Senate Hearing",
+    "resumo": "Futures fell as Salesforce leads earnings movers. Bitcoin dived on cryptography fears. Nvidia CEO Huang faces a Senate panel Thursday.",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "03/12 11:36"
+  },
+  {
     "titulo": "[CORPORATE] Sandisk’s stock may be ‘underestimated’ even after this year’s big rally",
     "titulo_original": "Sandisk’s stock may be ‘underestimated’ even after this year’s big rally",
     "resumo": "A Rosenblatt analyst says investors underappreciate the durability of Sandisk’s demand and earnings.",
@@ -173,40 +208,5 @@
     "resumo": "The Dow Jones keeps rising on the stock market today, but the Nasdaq is down on tech earnings and lawmakers ripping Nvidia CEO Jensen Huang.",
     "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
     "hora": "02/12 13:35"
-  },
-  {
-    "titulo": "[CORPORATE] National Health Investors acquires six properties for $144.6M",
-    "titulo_original": "National Health Investors acquires six properties for $144.6M",
-    "resumo": "National Health Investors acquires six properties for $144.6M",
-    "fonte": "ALERTA TELEGRAM • Breaking News on Seeking Alpha",
-    "hora": "02/12 11:44"
-  },
-  {
-    "titulo": "[CORPORATE] VinFast posts record quarterly revenue as EV deliveries double",
-    "titulo_original": "VinFast posts record quarterly revenue as EV deliveries double",
-    "resumo": "VinFast posts record quarterly revenue as EV deliveries double",
-    "fonte": "ALERTA TELEGRAM • Stock Market News",
-    "hora": "02/12 11:42"
-  },
-  {
-    "titulo": "[CORPORATE] Microsoft executive delivers a $500 million warning",
-    "titulo_original": "Microsoft executive delivers a $500 million warning",
-    "resumo": "The November service disruption is expected to reduce Microsoft 365 Commercial Cloud revenue growth by up to 2 percentage points.",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "02/12 11:26"
-  },
-  {
-    "titulo": "[CORPORATE] Dow Jones Futures Rise, Techs Fall As Lawmakers Rip Nvidia CEO Jensen Huang; Warren Buffett Dies At 96",
-    "titulo_original": "Dow Jones Futures Rise, Techs Fall As Lawmakers Rip Nvidia CEO Jensen Huang; Warren Buffett Dies At 96",
-    "resumo": "The market rally cleared a hurdle, with more to come. GitLab, Okta lead key overnight earnings. Warren Buffett has died at age 96.",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "02/12 11:37"
-  },
-  {
-    "titulo": "[MACRO] European shares pause near 2-week highs as Nvidia scrutiny, ECB speeches temper",
-    "titulo_original": "European shares pause near 2-week highs as Nvidia scrutiny, ECB speeches temper",
-    "resumo": "Investing.com - European equities paused for breath on Wednesday, hovering near a two-week peak as institutional dealing rooms balanced a steadier start to December against fresh Capitol Hill scrutiny of Nvidia and red-hot U.S. economic data that reignited whispers of a supersized Federal Reserve interest rate hike.",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "02/12 08:58"
   }
 ]
