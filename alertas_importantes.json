@@ -1,5 +1,33 @@
 [
   {
+    "titulo": "[CORPORATE] OpenAI shifts focus to revenue after shortfall rattles AI stocks",
+    "titulo_original": "OpenAI shifts focus to revenue after shortfall rattles AI stocks",
+    "resumo": "OpenAI shifts focus to revenue after shortfall rattles AI stocks",
+    "fonte": "ALERTA TELEGRAM • Stock Market News",
+    "hora": "04/12 19:16"
+  },
+  {
+    "titulo": "[CORPORATE] President Trump Sends Message to Senators on Nvidia CEO Jensen Huang",
+    "titulo_original": "President Trump Sends Message to Senators on Nvidia CEO Jensen Huang",
+    "resumo": "Why Trump Is Standing Behind Nvidia's Jensen Huang While Congress Keeps Digging",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "04/12 19:07"
+  },
+  {
+    "titulo": "[CORPORATE] Meta Stocks Rise 2.11% as Barclays Backs $880 Target on AI Revenue",
+    "titulo_original": "Meta Stocks Rise 2.11% as Barclays Backs $880 Target on AI Revenue",
+    "resumo": "Barclays sees Meta's newer AI businesses topping $116 billion, or 24% of revenue, by 2030, even as AI chip names tumble.",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "04/12 19:09"
+  },
+  {
+    "titulo": "[CORPORATE] Microsoft Stocks Fall 2.9% as OpenAI Revenue Report Clouds Its 27% Stake",
+    "titulo_original": "Microsoft Stocks Fall 2.9% as OpenAI Revenue Report Clouds Its 27% Stake",
+    "resumo": "OpenAI's contracted $250 billion of incremental Azure purchases looks less certain after a report that its revenue run rate has flattened.",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "04/12 19:25"
+  },
+  {
     "titulo": "[CORPORATE] Kazakh billionaire and chess chief hit with SEC fraud charges. His company’s Nasdaq-listed stock is plunging.",
     "titulo_original": "Kazakh billionaire and chess chief hit with SEC fraud charges. His company’s Nasdaq-listed stock is plunging.",
     "resumo": "Freedom Holding Corp.’s stock was falling by 30% and losing more than $3 billion in market cap as SEC alleges fraud against the company and its CEO.",
@@ -180,33 +208,5 @@
     "resumo": "OpenAI's revenue slowdown fuels AI spending concerns.",
     "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
     "hora": "04/12 11:25"
-  },
-  {
-    "titulo": "[CORPORATE] Jiayin Group swings to Q3 loss as revenue plunges 74%",
-    "titulo_original": "Jiayin Group swings to Q3 loss as revenue plunges 74%",
-    "resumo": "Jiayin Group swings to Q3 loss as revenue plunges 74%",
-    "fonte": "ALERTA TELEGRAM • Breaking News on Seeking Alpha",
-    "hora": "04/12 10:04"
-  },
-  {
-    "titulo": "[CORPORATE] OpenAI Revenue Report Revives Artificial Intelligence Fears; AI Stocks Fall",
-    "titulo_original": "OpenAI Revenue Report Revives Artificial Intelligence Fears; AI Stocks Fall",
-    "resumo": "OpenAI revenue reportedly is stalling, below the AI startup's internal targets, reviving concerns about artificial intelligence demand.",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "04/12 09:29"
-  },
-  {
-    "titulo": "[CORPORATE] Is Nvidia Still a Millionaire-Maker Stock?",
-    "titulo_original": "Is Nvidia Still a Millionaire-Maker Stock?",
-    "resumo": "The stock trades at about 9 times next year's earnings after a 36% drop, but it might be asking too much for this $3.7 trillion company to turn a small investment into $1 million.",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "04/12 09:25"
-  },
-  {
-    "titulo": "[CORPORATE] UiPath expects Q4 revenue of $502M-$507M amid $13M incremental FX headwind",
-    "titulo_original": "UiPath expects Q4 revenue of $502M-$507M amid $13M incremental FX headwind",
-    "resumo": "UiPath expects Q4 revenue of $502M-$507M amid $13M incremental FX headwind",
-    "fonte": "ALERTA TELEGRAM • Breaking News on Seeking Alpha",
-    "hora": "04/12 07:32"
   }
 ]
