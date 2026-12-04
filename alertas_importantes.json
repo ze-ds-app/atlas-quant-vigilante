@@ -7,6 +7,41 @@
     "hora": "04/12 16:16"
   },
   {
+    "titulo": "[CORPORATE] Update: Market Chatter: Nvidia May Delay Quarterly Filing With US SEC",
+    "titulo_original": "Update: Market Chatter: Nvidia May Delay Quarterly Filing With US SEC",
+    "resumo": "(Updates with additional details on the delay in the second and third paragraphs, and the latest sto",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "04/12 17:03"
+  },
+  {
+    "titulo": "[CORPORATE] Nvidia's red-hot stock just hit a paperwork snag: Its quarterly filing is reportedly delayed, and the Nasdaq is sinking",
+    "titulo_original": "Nvidia's red-hot stock just hit a paperwork snag: Its quarterly filing is reportedly delayed, and the Nasdaq is sinking",
+    "resumo": "The news piled onto AI worries after a Wall Street Journal report said ChatGPT maker OpenAI is falling behind its fourth-quarter revenue targets.",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "04/12 17:05"
+  },
+  {
+    "titulo": "[CORPORATE] Prediction: Meta Platforms Will Hit $10 Trillion by 2036",
+    "titulo_original": "Prediction: Meta Platforms Will Hit $10 Trillion by 2036",
+    "resumo": "To justify that market cap would require it to generate roughly $1.5 trillion in annual revenue, about 6 times today's level.",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "04/12 17:10"
+  },
+  {
+    "titulo": "[CORPORATE] Amazon cuts hundreds more jobs, hits popular reading platform",
+    "titulo_original": "Amazon cuts hundreds more jobs, hits popular reading platform",
+    "resumo": "The retail giant’s latest layoffs affect Goodreads and Kindle as its corporate restructuring continues ahead of the holidays.",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "04/12 17:17"
+  },
+  {
+    "titulo": "[MACRO] Treasury yields are falling Friday, but don’t blame the ugly jobs report",
+    "titulo_original": "Treasury yields are falling Friday, but don’t blame the ugly jobs report",
+    "resumo": "The recent selloff in the stock market “does some of the Fed’s tightening for it,” one portfolio manager said. “A soft payroll number does not.”",
+    "fonte": "ALERTA TELEGRAM • MarketWatch.com - Top Stories",
+    "hora": "04/12 16:16"
+  },
+  {
     "titulo": "[CORPORATE] Freedom Holding stock tanks after SEC suit alleges fraud over access to US stocks",
     "titulo_original": "Freedom Holding stock tanks after SEC suit alleges fraud over access to US stocks",
     "resumo": "Freedom Holding stock tanks after SEC suit alleges fraud over access to US stocks",
@@ -173,40 +208,5 @@
     "resumo": "South Korean stocks led most Asian markets lower Friday as AI fears resurfaced after a report warned OpenAI was missing its own revenue targets, dealing a blow to a week-long recovery in the sector.The report reinforced long-running fears about the hundreds of billions of dollars companies have pumped into the AI buildout in recent years and when they will see a return on that, if ever.",
     "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
     "hora": "04/12 07:19"
-  },
-  {
-    "titulo": "[CORPORATE] Zero Debt at 15x Earnings: Inside the Payroll Stock Wall Street Missed",
-    "titulo_original": "Zero Debt at 15x Earnings: Inside the Payroll Stock Wall Street Missed",
-    "resumo": "Zero Debt at 15x Earnings: Inside the Payroll Stock Wall Street Missed",
-    "fonte": "ALERTA TELEGRAM • Stock Market News",
-    "hora": "04/12 06:44"
-  },
-  {
-    "titulo": "[MACRO] Stock Market: Will S&P 500 Open Up or Down Today?",
-    "titulo_original": "Stock Market: Will S&P 500 Open Up or Down Today?",
-    "resumo": "U.S. stock futures are sliding sharply early Friday, led by a steep tech selloff, as Wall Street braces for November’s nonfarm payrolls report and digests intensifying political fallout from Nvidia Corp. (NASDAQ:NVDA) CEO Jensen Huang’s Senate testimony. Polymarket traders, a...",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "04/12 05:58"
-  },
-  {
-    "titulo": "[CORPORATE] NVDA, CRWV, ORCL, AMD, AVGO Stocks Plunge After Report Says OpenAI Trails Internal Sales Target",
-    "titulo_original": "NVDA, CRWV, ORCL, AMD, AVGO Stocks Plunge After Report Says OpenAI Trails Internal Sales Target",
-    "resumo": "OpenAI has reportedly struggled to increase its revenue in part due to the lackluster debut of its latest model, GPT-6.2, The Wall Street Journal reported.",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "04/12 06:10"
-  },
-  {
-    "titulo": "[CORPORATE] IDT expects results toward the top of fiscal 2027 guidance of $545M-$555M gross profit and $176M-$180M adjusted EBITDA",
-    "titulo_original": "IDT expects results toward the top of fiscal 2027 guidance of $545M-$555M gross profit and $176M-$180M adjusted EBITDA",
-    "resumo": "IDT expects results toward the top of fiscal 2027 guidance of $545M-$555M gross profit and $176M-$180M adjusted EBITDA",
-    "fonte": "ALERTA TELEGRAM • Breaking News on Seeking Alpha",
-    "hora": "04/12 05:12"
-  },
-  {
-    "titulo": "[CORPORATE] Asia stocks slide on OpenAI revenue concerns; KOSPI plunges 3.5% and Bitcoin hits two-year low",
-    "titulo_original": "Asia stocks slide on OpenAI revenue concerns; KOSPI plunges 3.5% and Bitcoin hits two-year low",
-    "resumo": "Asia stocks slide on OpenAI revenue concerns; KOSPI plunges 3.5% and Bitcoin hits two-year low",
-    "fonte": "ALERTA TELEGRAM • Breaking News on Seeking Alpha",
-    "hora": "04/12 05:20"
   }
 ]
