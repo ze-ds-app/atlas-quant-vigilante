@@ -1,5 +1,33 @@
 [
   {
+    "titulo": "[CORPORATE] Zumiez anticipates Q4 EPS of $0.60-$0.75 as it forecasts sales down 11%-13%",
+    "titulo_original": "Zumiez anticipates Q4 EPS of $0.60-$0.75 as it forecasts sales down 11%-13%",
+    "resumo": "Zumiez anticipates Q4 EPS of $0.60-$0.75 as it forecasts sales down 11%-13%",
+    "fonte": "ALERTA TELEGRAM • Breaking News on Seeking Alpha",
+    "hora": "04/12 04:32"
+  },
+  {
+    "titulo": "[CORPORATE] Asian stocks slide as OpenAI revenue shortfall rekindles AI spending fears",
+    "titulo_original": "Asian stocks slide as OpenAI revenue shortfall rekindles AI spending fears",
+    "resumo": "Asian stocks slide as OpenAI revenue shortfall rekindles AI spending fears",
+    "fonte": "ALERTA TELEGRAM • Stock Market News",
+    "hora": "04/12 04:16"
+  },
+  {
+    "titulo": "[CORPORATE] Tesla-SpaceX Merger: Ross Gerber Says Price Matters, Then Adds ‘It’s All Paper Anyways’",
+    "titulo_original": "Tesla-SpaceX Merger: Ross Gerber Says Price Matters, Then Adds ‘It’s All Paper Anyways’",
+    "resumo": "Investor Ross Gerber said a combined Tesla Inc. (NASDAQ:TSLA) and Space Exploration Technologies Corp. (NASDAQ:SPCX) makes the most sense for investors, but is concerned about the price of the deal. Questions the Price Gerber, co-founder of Gerber Kawasaki Wealth Management, said on X Thursday the merger of Elon Musk‘s companies makes sense and is ultimately better for Tesla, an outcome very different from what was expected five years ago. “A combined company makes the most sense for investors,”",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "04/12 03:08"
+  },
+  {
+    "titulo": "[CORPORATE] ‘Maybe We’d Like to See These Guys Broken Up’: Elizabeth Warren Targets Nvidia as Polymarket Bettors Have Eyes on Jensen Huang",
+    "titulo_original": "‘Maybe We’d Like to See These Guys Broken Up’: Elizabeth Warren Targets Nvidia as Polymarket Bettors Have Eyes on Jensen Huang",
+    "resumo": "Sen. Elizabeth Warren (D-Mass.) on Thursday called for antitrust scrutiny of companies like Nvidia Corp. (NASDAQ:NVDA) that hold vast power over economic, safety, and security decisions.Warren Demands Fair CompetitionIn a CNBC interview, Warren emphasized the need to “put some constraints”...",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "04/12 04:44"
+  },
+  {
     "titulo": "[CORPORATE] EQB expects low double-digit fiscal 2027 EPS growth while targeting 15%+ ROE and 17%+ ROTCE",
     "titulo_original": "EQB expects low double-digit fiscal 2027 EPS growth while targeting 15%+ ROE and 17%+ ROTCE",
     "resumo": "EQB expects low double-digit fiscal 2027 EPS growth while targeting 15%+ ROE and 17%+ ROTCE",
@@ -180,33 +208,5 @@
     "resumo": "Jensen Huang’s Capitol Hill testimony could be the main event for Thursday. Earnings are out from big software names and a question on tax-loss harvesting.",
     "fonte": "ALERTA TELEGRAM • MarketWatch.com - Top Stories",
     "hora": "03/12 12:28"
-  },
-  {
-    "titulo": "[CORPORATE] Cathie Wood Sells $3.4 Million of Tesla and Buys $3.4 Million of SpaceX as Musk’s Two Companies Weigh a Merger",
-    "titulo_original": "Cathie Wood Sells $3.4 Million of Tesla and Buys $3.4 Million of SpaceX as Musk’s Two Companies Weigh a Merger",
-    "resumo": "ARK swapped one Musk company for another on the same day Tesla hit a multi-month high. One analyst thinks a simple 10% weight cap explains it, but the timing raises bigger questions about what is coming for both stocks.",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "03/12 13:26"
-  },
-  {
-    "titulo": "[CORPORATE] AWS CEO: Meta’s Muse Runs on “Tens of Millions of Graviton Cores.” Amazon Wins Either Way",
-    "titulo_original": "AWS CEO: Meta’s Muse Runs on “Tens of Millions of Graviton Cores.” Amazon Wins Either Way",
-    "resumo": "Key TakeawaysAWS CEO Matt Garman said Meta Platforms (META:NASDAQ)‘s Muse shopping agent runs on tens of millions of AWS Graviton cores. Amazon (AMZN:NASDAQ) earns cloud revenue from Muse whether or not it lets the agent shop on its site.",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "03/12 13:28"
-  },
-  {
-    "titulo": "[CORPORATE] Salesforce shares fall after earnings, company files shelf registration",
-    "titulo_original": "Salesforce shares fall after earnings, company files shelf registration",
-    "resumo": "Salesforce shares fall after earnings, company files shelf registration",
-    "fonte": "ALERTA TELEGRAM • Breaking News on Seeking Alpha",
-    "hora": "03/12 11:25"
-  },
-  {
-    "titulo": "[CORPORATE] CIBC Q4 earnings beat, helped by lower credit loss provision, robust commercial banking growth",
-    "titulo_original": "CIBC Q4 earnings beat, helped by lower credit loss provision, robust commercial banking growth",
-    "resumo": "CIBC Q4 earnings beat, helped by lower credit loss provision, robust commercial banking growth",
-    "fonte": "ALERTA TELEGRAM • Breaking News on Seeking Alpha",
-    "hora": "03/12 11:35"
   }
 ]
