@@ -1,5 +1,12 @@
 [
   {
+    "titulo": "[CORPORATE] Stocks Plummet as OpenAI and Nvidia Drag the Market and Bring Renewed Jitters to the AI Trade",
+    "titulo_original": "Stocks Plummet as OpenAI and Nvidia Drag the Market and Bring Renewed Jitters to the AI Trade",
+    "resumo": "A report claimed that OpenAI's annualized revenue was 20% below its internal fourth-quarter target. And Nvidia is missing the deadline to file its quarterly financial report.",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "04/12 21:03"
+  },
+  {
     "titulo": "[CORPORATE] Nvidia Shares Lead Renewed Slide in Tech Shares",
     "titulo_original": "Nvidia Shares Lead Renewed Slide in Tech Shares",
     "resumo": "Tech shares led U.S. stocks lower following Nvidia Chief Executive Jensen Huang’s struggles on Capitol Hill and a Wall Street Journal report that OpenAI is lagging internal revenue targets.",
@@ -201,12 +208,5 @@
     "resumo": "Senator Warren says Jensen Huang lied to Congress and calls it a felony, yet no prosecutor has acted. Nvidia's stock is sliding, but the real danger may sit somewhere other than the Senate hearing room.",
     "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
     "hora": "04/12 12:24"
-  },
-  {
-    "titulo": "[CORPORATE] AI stocks fall on report that OpenAI missed internal revenue targets",
-    "titulo_original": "AI stocks fall on report that OpenAI missed internal revenue targets",
-    "resumo": "AI stocks fall on report that OpenAI missed internal revenue targets",
-    "fonte": "ALERTA TELEGRAM • Breaking News on Seeking Alpha",
-    "hora": "04/12 10:58"
   }
 ]
