@@ -1,5 +1,19 @@
 [
   {
+    "titulo": "[CORPORATE] Kazakh billionaire and chess chief hit with SEC fraud charges. His company’s Nasdaq-listed stock is plunging.",
+    "titulo_original": "Kazakh billionaire and chess chief hit with SEC fraud charges. His company’s Nasdaq-listed stock is plunging.",
+    "resumo": "Freedom Holding Corp.’s stock was falling by 30% and losing more than $3 billion in market cap as SEC alleges fraud against the company and its CEO.",
+    "fonte": "ALERTA TELEGRAM • MarketWatch.com - Top Stories",
+    "hora": "04/12 18:19"
+  },
+  {
+    "titulo": "[CORPORATE] Why SpaceX Stock Is Down Today",
+    "titulo_original": "Why SpaceX Stock Is Down Today",
+    "resumo": "SpaceX stock is sliding with the rest of AI after a report that OpenAI's revenue pace has stalled, and Tesla's chair says there's still no merger deal yet.",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "04/12 18:07"
+  },
+  {
     "titulo": "[MACRO] Treasury yields are falling Friday, but don’t blame the ugly jobs report",
     "titulo_original": "Treasury yields are falling Friday, but don’t blame the ugly jobs report",
     "resumo": "The recent selloff in the stock market “does some of the Fed’s tightening for it,” one portfolio manager said. “A soft payroll number does not.”",
@@ -194,19 +208,5 @@
     "resumo": "UiPath expects Q4 revenue of $502M-$507M amid $13M incremental FX headwind",
     "fonte": "ALERTA TELEGRAM • Breaking News on Seeking Alpha",
     "hora": "04/12 07:32"
-  },
-  {
-    "titulo": "[CORPORATE] Nasdaq futures sink 2.5% as OpenAI revenue concerns weigh on AI trade",
-    "titulo_original": "Nasdaq futures sink 2.5% as OpenAI revenue concerns weigh on AI trade",
-    "resumo": "Nasdaq futures sink 2.5% as OpenAI revenue concerns weigh on AI trade",
-    "fonte": "ALERTA TELEGRAM • Breaking News on Seeking Alpha",
-    "hora": "04/12 07:59"
-  },
-  {
-    "titulo": "[CORPORATE] Asian tech sinks as ChatGPT report sparks fresh AI panic",
-    "titulo_original": "Asian tech sinks as ChatGPT report sparks fresh AI panic",
-    "resumo": "South Korean stocks led most Asian markets lower Friday as AI fears resurfaced after a report warned OpenAI was missing its own revenue targets, dealing a blow to a week-long recovery in the sector.The report reinforced long-running fears about the hundreds of billions of dollars companies have pumped into the AI buildout in recent years and when they will see a return on that, if ever.",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "04/12 07:19"
   }
 ]
