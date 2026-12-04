@@ -1,5 +1,40 @@
 [
   {
+    "titulo": "[CORPORATE] IDT expects results toward the top of fiscal 2027 guidance of $545M-$555M gross profit and $176M-$180M adjusted EBITDA",
+    "titulo_original": "IDT expects results toward the top of fiscal 2027 guidance of $545M-$555M gross profit and $176M-$180M adjusted EBITDA",
+    "resumo": "IDT expects results toward the top of fiscal 2027 guidance of $545M-$555M gross profit and $176M-$180M adjusted EBITDA",
+    "fonte": "ALERTA TELEGRAM • Breaking News on Seeking Alpha",
+    "hora": "04/12 05:12"
+  },
+  {
+    "titulo": "[CORPORATE] Asia stocks slide on OpenAI revenue concerns; KOSPI plunges 3.5% and Bitcoin hits two-year low",
+    "titulo_original": "Asia stocks slide on OpenAI revenue concerns; KOSPI plunges 3.5% and Bitcoin hits two-year low",
+    "resumo": "Asia stocks slide on OpenAI revenue concerns; KOSPI plunges 3.5% and Bitcoin hits two-year low",
+    "fonte": "ALERTA TELEGRAM • Breaking News on Seeking Alpha",
+    "hora": "04/12 05:20"
+  },
+  {
+    "titulo": "[CORPORATE] Asian stocks slide as OpenAI revenue shortfall rekindles AI spending fears",
+    "titulo_original": "Asian stocks slide as OpenAI revenue shortfall rekindles AI spending fears",
+    "resumo": "Asian stocks slide as OpenAI revenue shortfall rekindles AI spending fears",
+    "fonte": "ALERTA TELEGRAM • Stock Market News",
+    "hora": "04/12 04:16"
+  },
+  {
+    "titulo": "[CORPORATE] OpenAI trails internal fourth-quarter revenue targets, WSJ reports",
+    "titulo_original": "OpenAI trails internal fourth-quarter revenue targets, WSJ reports",
+    "resumo": "OpenAI trails internal fourth-quarter revenue targets, WSJ reports",
+    "fonte": "ALERTA TELEGRAM • Stock Market News",
+    "hora": "04/12 05:42"
+  },
+  {
+    "titulo": "[CORPORATE] SpaceX’s Week Brings An Nvidia Orbital Computer And Tesla Merger Talks — But RKLB, FLY And ASTS Leave It In The Dust",
+    "titulo_original": "SpaceX’s Week Brings An Nvidia Orbital Computer And Tesla Merger Talks — But RKLB, FLY And ASTS Leave It In The Dust",
+    "resumo": "Rocket Lab has 16 Neutron flights booked before its debut. Deutsche Bank sees a launch opportunity for RKLB and FLY as SpaceX shifts to Starship.",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "04/12 05:23"
+  },
+  {
     "titulo": "[CORPORATE] Zumiez anticipates Q4 EPS of $0.60-$0.75 as it forecasts sales down 11%-13%",
     "titulo_original": "Zumiez anticipates Q4 EPS of $0.60-$0.75 as it forecasts sales down 11%-13%",
     "resumo": "Zumiez anticipates Q4 EPS of $0.60-$0.75 as it forecasts sales down 11%-13%",
@@ -173,40 +208,5 @@
     "resumo": "Schwab’s chief investment strategist explains why the economy is vulnerable if AI spending slows, why the S&amp;P 500 hides much deeper losses in the average stock and how to rebalance.",
     "fonte": "ALERTA TELEGRAM • MarketWatch.com - Top Stories",
     "hora": "03/12 17:36"
-  },
-  {
-    "titulo": "[CORPORATE] Thrive Security Advisory: Emerging Threats to Cryptographic Security",
-    "titulo_original": "Thrive Security Advisory: Emerging Threats to Cryptographic Security",
-    "resumo": "BOSTON, Dec. 03, 2026 (GLOBE NEWSWIRE) -- On December 2, eight leading technology companies—Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle—issued a joint statement supporting U.S. government guidance to accelerate the adoption of post-quantum cryptography (PQC). This announcement follows a joint statement from the Office of the National Cyber Director (ONCD), the National Security Agency (NSA), and the Cybersecurity and Infrastructure Security Agency (CISA) acknowled",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "03/12 17:59"
-  },
-  {
-    "titulo": "[CORPORATE] Why SpaceX Stockholders Won’t Like a Tesla Merger",
-    "titulo_original": "Why SpaceX Stockholders Won’t Like a Tesla Merger",
-    "resumo": "SpaceX stock is down since CEO Elon Musk told investors that its board had formed a committee to evaluate a Tesla merger.",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "03/12 17:59"
-  },
-  {
-    "titulo": "[MACRO] November's nonfarm payrolls may surprise to the upside as labor demand strengthens",
-    "titulo_original": "November's nonfarm payrolls may surprise to the upside as labor demand strengthens",
-    "resumo": "November's nonfarm payrolls may surprise to the upside as labor demand strengthens",
-    "fonte": "ALERTA TELEGRAM • Breaking News on Seeking Alpha",
-    "hora": "03/12 16:07"
-  },
-  {
-    "titulo": "[CORPORATE] Salesforce selloff 'harsh' as analysts look past dour Q4 guidance to AI upside",
-    "titulo_original": "Salesforce selloff 'harsh' as analysts look past dour Q4 guidance to AI upside",
-    "resumo": "Salesforce selloff 'harsh' as analysts look past dour Q4 guidance to AI upside",
-    "fonte": "ALERTA TELEGRAM • Breaking News on Seeking Alpha",
-    "hora": "03/12 13:37"
-  },
-  {
-    "titulo": "[CORPORATE] Nvidia’s boardroom drama heads to the Senate. This time, the cameras are on.",
-    "titulo_original": "Nvidia’s boardroom drama heads to the Senate. This time, the cameras are on.",
-    "resumo": "Jensen Huang’s Capitol Hill testimony could be the main event for Thursday. Earnings are out from big software names and a question on tax-loss harvesting.",
-    "fonte": "ALERTA TELEGRAM • MarketWatch.com - Top Stories",
-    "hora": "03/12 12:28"
   }
 ]
