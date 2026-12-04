@@ -1,5 +1,12 @@
 [
   {
+    "titulo": "[CORPORATE] Elon Musk says AI and robot companies will be ‘bigger than the US economy’ — and Tesla shares 'will be worth a lot’",
+    "titulo_original": "Elon Musk says AI and robot companies will be ‘bigger than the US economy’ — and Tesla shares 'will be worth a lot’",
+    "resumo": "Elon Musk expects humanoid robots to eventually generate 80% of Tesla’s revenue. He also believes AI and robotics may be the only way out of America’s mounting debt problem.",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "04/12 23:00"
+  },
+  {
     "titulo": "[MACRO] If AI Slows, Trump’s Top Economist Says US Growth “Would Be Slightly Negative.” Nvidia Carries That Weight",
     "titulo_original": "If AI Slows, Trump’s Top Economist Says US Growth “Would Be Slightly Negative.” Nvidia Carries That Weight",
     "resumo": "Key TakeawaysNational Economic Council director Kevin Hassett said Friday that US GDP growth “would be slightly negative” if AI slows, the same day the November jobs report showed a loss of 6,000 jobs. Much of that AI spending comes from Microsoft, Amazon and Meta and goes to Nvidia, so Nvidia’s sales now concern the White House as well as investors.",
@@ -201,12 +208,5 @@
     "resumo": "Chip stocks tumbled along with the rest of the AI trade over worries about OpenAI's revenue.",
     "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
     "hora": "04/12 13:28"
-  },
-  {
-    "titulo": "[CORPORATE] Aprea Therapeutics announces 1-for-8 reverse stock split",
-    "titulo_original": "Aprea Therapeutics announces 1-for-8 reverse stock split",
-    "resumo": "Aprea Therapeutics announces 1-for-8 reverse stock split",
-    "fonte": "ALERTA TELEGRAM • Breaking News on Seeking Alpha",
-    "hora": "04/12 12:25"
   }
 ]
