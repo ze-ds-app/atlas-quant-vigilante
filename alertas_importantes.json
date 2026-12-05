@@ -1,5 +1,12 @@
 [
   {
+    "titulo": "[CORPORATE] Nvidia misses an SEC deadline for a quarterly report as it investigates Jensen Huang's affairs",
+    "titulo_original": "Nvidia misses an SEC deadline for a quarterly report as it investigates Jensen Huang's affairs",
+    "resumo": "Nvidia has delayed filing its quarterly report after identifying weaknesses in its internal controls over financial reporting, the artificial intelligence chip giant said in a regulatory filing on Friday. The disclosure comes amid its investigation into CEO Jensen Huang ’s relationship with Alice Huang, a businesswoman reportedly linked to Chinese intelligence, and whether its artificial intelligence chips have been illegally diverted to China.",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "04/12 23:19"
+  },
+  {
     "titulo": "[CORPORATE] Elon Musk says AI and robot companies will be ‘bigger than the US economy’ — and Tesla shares 'will be worth a lot’",
     "titulo_original": "Elon Musk says AI and robot companies will be ‘bigger than the US economy’ — and Tesla shares 'will be worth a lot’",
     "resumo": "Elon Musk expects humanoid robots to eventually generate 80% of Tesla’s revenue. He also believes AI and robotics may be the only way out of America’s mounting debt problem.",
@@ -201,12 +208,5 @@
     "resumo": "During Tesla's 90-minute annual shareholder meeting on Thursday, Tesla CEO Elon Musk talked about everything except the $3.6 trillion elephant in the room: the potential merger with Musk's other company, SpaceX.",
     "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
     "hora": "04/12 13:39"
-  },
-  {
-    "titulo": "[CORPORATE] OpenAI revenue worries rattle AI trade, chip and neocloud stocks tumble",
-    "titulo_original": "OpenAI revenue worries rattle AI trade, chip and neocloud stocks tumble",
-    "resumo": "Chip stocks tumbled along with the rest of the AI trade over worries about OpenAI's revenue.",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "04/12 13:28"
   }
 ]
