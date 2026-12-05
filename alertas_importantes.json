@@ -1,5 +1,40 @@
 [
   {
+    "titulo": "[CORPORATE] Jensen Huang said ‘I do not recall’ more than 100 times in House testimony — and other new takeaways",
+    "titulo_original": "Jensen Huang said ‘I do not recall’ more than 100 times in House testimony — and other new takeaways",
+    "resumo": "Transcript of closed-door hearing released moments after Nvidia acknowledged delay of a key filing.",
+    "fonte": "ALERTA TELEGRAM • MarketWatch.com - Top Stories",
+    "hora": "05/12 01:27"
+  },
+  {
+    "titulo": "[CORPORATE] Nvidia Says No Issues In Older Earnings Reports, Yet ‘Material Weaknesses’ Hold Up Q3 Filing",
+    "titulo_original": "Nvidia Says No Issues In Older Earnings Reports, Yet ‘Material Weaknesses’ Hold Up Q3 Filing",
+    "resumo": "The company said in a filing with the Securities and Exchange Commission on Friday that it will now be filing its report for the quarter ended October 25 within the five-calendar-day extension period.",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "05/12 00:37"
+  },
+  {
+    "titulo": "[CORPORATE] In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+    "titulo_original": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+    "resumo": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "05/12 01:29"
+  },
+  {
+    "titulo": "[CORPORATE] Nvidia delays SEC quarterly report as it probes Huang's affairs",
+    "titulo_original": "Nvidia delays SEC quarterly report as it probes Huang's affairs",
+    "resumo": "Nvidia said in a filing with the SEC that it is still investigating whether Jensen Huang's affair with Alice Huang violated U.S. laws or company policies.",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "05/12 01:34"
+  },
+  {
+    "titulo": "[CORPORATE] Jensen Huang said 'I do not recall' 138 times in Nvidia spy-probe testimony",
+    "titulo_original": "Jensen Huang said 'I do not recall' 138 times in Nvidia spy-probe testimony",
+    "resumo": "House lawmakers say the Nvidia CEO showed \"willful blindness\" to his role in national security.",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "05/12 00:26"
+  },
+  {
     "titulo": "[CORPORATE] Nvidia misses an SEC deadline for a quarterly report as it investigates Jensen Huang's affairs",
     "titulo_original": "Nvidia misses an SEC deadline for a quarterly report as it investigates Jensen Huang's affairs",
     "resumo": "Nvidia has delayed filing its quarterly report after identifying weaknesses in its internal controls over financial reporting, the artificial intelligence chip giant said in a regulatory filing on Friday. The disclosure comes amid its investigation into CEO Jensen Huang ’s relationship with Alice Huang, a businesswoman reportedly linked to Chinese intelligence, and whether its artificial intelligence chips have been illegally diverted to China.",
@@ -173,40 +208,5 @@
     "resumo": "Welcome to part two of our three-part series on the dividend payers inside Berkshire Hathaway (NYSE:BRK-B). This edition covers financials, a large part of Berkshire's portfolio. Banks, card networks, insurers and ratings firms do what Berkshire itself does best: they collect steady fees and premiums and turn them into cash. The four financial dividend payers […]",
     "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
     "hora": "04/12 15:02"
-  },
-  {
-    "titulo": "[CORPORATE] Tesla shareholders are still waiting for answers about a SpaceX merger",
-    "titulo_original": "Tesla shareholders are still waiting for answers about a SpaceX merger",
-    "resumo": "\"The 8:30\" hosts Julie Hyman, Pras Subramanian, and Jake Conley discuss the latest updates from Tesla's (TSLA) shareholder meeting, especially in relation to a SpaceX (SPCX) merger.",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "04/12 14:50"
-  },
-  {
-    "titulo": "[CORPORATE] Alvotech stock jumps after FDA approves JYELEI as interchangeable biosimilar",
-    "titulo_original": "Alvotech stock jumps after FDA approves JYELEI as interchangeable biosimilar",
-    "resumo": "Alvotech stock jumps after FDA approves JYELEI as interchangeable biosimilar",
-    "fonte": "ALERTA TELEGRAM • Stock Market News",
-    "hora": "04/12 13:35"
-  },
-  {
-    "titulo": "[CORPORATE] Salesforce vs. Nvidia—Why Traders Keep Whiplash-Rotating Between Software and AI Silicon",
-    "titulo_original": "Salesforce vs. Nvidia—Why Traders Keep Whiplash-Rotating Between Software and AI Silicon",
-    "resumo": "Both companies beat earnings estimates, yet one stock is sliding while the other has lost over a quarter of its value in a month. Behind the rotation sit AI agent pricing bets, $118B in guarantees, and a CEO search.",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "04/12 13:45"
-  },
-  {
-    "titulo": "[CORPORATE] Stock Market Today: Dow Rises, Nasdaq Tumbles Amid Jobs Report Stunner; OpenAI News Hits Anthropic, Nvidia (Live Coverage)",
-    "titulo_original": "Stock Market Today: Dow Rises, Nasdaq Tumbles Amid Jobs Report Stunner; OpenAI News Hits Anthropic, Nvidia (Live Coverage)",
-    "resumo": "The Dow Jones rose while the Nasdaq tumbled as AI stocks sold off on an OpenAI revenue report. Employment unexpectedly fell in November.",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "04/12 13:48"
-  },
-  {
-    "titulo": "[CORPORATE] Tesla's Elon Musk on grimy robotaxis, naps behind the wheel, and what kids should study",
-    "titulo_original": "Tesla's Elon Musk on grimy robotaxis, naps behind the wheel, and what kids should study",
-    "resumo": "During Tesla's 90-minute annual shareholder meeting on Thursday, Tesla CEO Elon Musk talked about everything except the $3.6 trillion elephant in the room: the potential merger with Musk's other company, SpaceX.",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "04/12 13:39"
   }
 ]
