@@ -1,5 +1,19 @@
 [
   {
+    "titulo": "[CORPORATE] Better AI Stock: Anthropic vs. Nvidia",
+    "titulo_original": "Better AI Stock: Anthropic vs. Nvidia",
+    "resumo": "Anthropic may be the most exciting AI company on the market, but Nvidia gets paid every time Claude grows, and its shares cost far less for each dollar of expected earnings.",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "05/12 21:30"
+  },
+  {
+    "titulo": "[CORPORATE] Nvidia faces major governance and financial transparency risk",
+    "titulo_original": "Nvidia faces major governance and financial transparency risk",
+    "resumo": "The chipmaker’s SEC notice points to problems inside the boardroom.",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "05/12 21:51"
+  },
+  {
     "titulo": "[CORPORATE] Nvidia Is 42% Off Its All-Time High. What Would Make This Dip Worth Buying?",
     "titulo_original": "Nvidia Is 42% Off Its All-Time High. What Would Make This Dip Worth Buying?",
     "resumo": "A better entry price only helps if the company's earnings power holds up.",
@@ -194,19 +208,5 @@
     "resumo": "OpenAI shifts focus to revenue after shortfall rattles AI stocks",
     "fonte": "ALERTA TELEGRAM • Stock Market News",
     "hora": "04/12 19:16"
-  },
-  {
-    "titulo": "[CORPORATE] President Trump Sends Message to Senators on Nvidia CEO Jensen Huang",
-    "titulo_original": "President Trump Sends Message to Senators on Nvidia CEO Jensen Huang",
-    "resumo": "Why Trump Is Standing Behind Nvidia's Jensen Huang While Congress Keeps Digging",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "04/12 19:07"
-  },
-  {
-    "titulo": "[CORPORATE] Meta Stocks Rise 2.11% as Barclays Backs $880 Target on AI Revenue",
-    "titulo_original": "Meta Stocks Rise 2.11% as Barclays Backs $880 Target on AI Revenue",
-    "resumo": "Barclays sees Meta's newer AI businesses topping $116 billion, or 24% of revenue, by 2030, even as AI chip names tumble.",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "04/12 19:09"
   }
 ]
