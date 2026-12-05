@@ -1,5 +1,12 @@
 [
   {
+    "titulo": "[CORPORATE] Netflix vs. Amazon: Which Stock Holds Up Better If Streaming Growth Keeps Slowing?",
+    "titulo_original": "Netflix vs. Amazon: Which Stock Holds Up Better If Streaming Growth Keeps Slowing?",
+    "resumo": "Streaming is almost all of one company's revenue and a little piece of the other's.",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "05/12 11:37"
+  },
+  {
     "titulo": "[MACRO] Senator Mark Warner Calls Nvidia “the Central Bank of AI Finance.” Here’s What It Has Guaranteed",
     "titulo_original": "Senator Mark Warner Calls Nvidia “the Central Bank of AI Finance.” Here’s What It Has Guaranteed",
     "resumo": "Key TakeawaysA Wall Street Journal report that OpenAI’s annualized revenue has stalled at about $50 billion hit NVIDIA, CoreWeave, Broadcom and AMD on Dec. 4, and NVIDIA then said its quarterly filing will be late.",
@@ -201,12 +208,5 @@
     "resumo": "Nasdaq to pay $8 million to settle US SEC charges over microcap IPOs",
     "fonte": "ALERTA TELEGRAM • Stock Market News",
     "hora": "04/12 14:54"
-  },
-  {
-    "titulo": "[CORPORATE] Nvidia’s stock slides as report says the company may miss its 10-Q filing deadline",
-    "titulo_original": "Nvidia’s stock slides as report says the company may miss its 10-Q filing deadline",
-    "resumo": "The company has an opportunity to delay the filing under SEC rules, although doing so could increase scrutiny of its accounting, according to an expert.",
-    "fonte": "ALERTA TELEGRAM • MarketWatch.com - Top Stories",
-    "hora": "04/12 14:59"
   }
 ]
