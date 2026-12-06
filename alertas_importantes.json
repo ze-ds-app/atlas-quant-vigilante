@@ -1,5 +1,19 @@
 [
   {
+    "titulo": "[CORPORATE] Analysts see record S&P 500 earnings next year. But history shows they tend to overestimate growth.",
+    "titulo_original": "Analysts see record S&P 500 earnings next year. But history shows they tend to overestimate growth.",
+    "resumo": "Earnings are due from Adobe and Broadcom this week.",
+    "fonte": "ALERTA TELEGRAM • MarketWatch.com - Top Stories",
+    "hora": "06/12 12:00"
+  },
+  {
+    "titulo": "[MACRO] We're Witnessing the Stock Market Do Something for Only the 4th Time Since the Great Recession, and History Says It's Obvious What Comes Next for Stocks",
+    "titulo_original": "We're Witnessing the Stock Market Do Something for Only the 4th Time Since the Great Recession, and History Says It's Obvious What Comes Next for Stocks",
+    "resumo": "If things seem too good to be true on Wall Street, it’s officially time to worry.",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "06/12 11:56"
+  },
+  {
     "titulo": "[MACRO] A higher-stakes Fed meeting, chip earnings, and more Nvidia fallout: What to watch this week",
     "titulo_original": "A higher-stakes Fed meeting, chip earnings, and more Nvidia fallout: What to watch this week",
     "resumo": "Broadcom earnings and the Federal Reserve's December rate-setting decision will pull focus this week.",
@@ -194,19 +208,5 @@
     "resumo": "Transcript of closed-door hearing released moments after Nvidia acknowledged delay of a key filing.",
     "fonte": "ALERTA TELEGRAM • MarketWatch.com - Top Stories",
     "hora": "05/12 01:27"
-  },
-  {
-    "titulo": "[CORPORATE] Nvidia Says No Issues In Older Earnings Reports, Yet ‘Material Weaknesses’ Hold Up Q3 Filing",
-    "titulo_original": "Nvidia Says No Issues In Older Earnings Reports, Yet ‘Material Weaknesses’ Hold Up Q3 Filing",
-    "resumo": "The company said in a filing with the Securities and Exchange Commission on Friday that it will now be filing its report for the quarter ended October 25 within the five-calendar-day extension period.",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "05/12 00:37"
-  },
-  {
-    "titulo": "[CORPORATE] In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-    "titulo_original": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-    "resumo": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "05/12 01:29"
   }
 ]
