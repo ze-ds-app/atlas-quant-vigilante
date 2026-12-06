@@ -1,5 +1,19 @@
 [
   {
+    "titulo": "[MACRO] Trump calls for a 'giant' Fed rate cut this week",
+    "titulo_original": "Trump calls for a 'giant' Fed rate cut this week",
+    "resumo": "Trump calls for a 'giant' Fed rate cut this week",
+    "fonte": "ALERTA TELEGRAM • Breaking News on Seeking Alpha",
+    "hora": "06/12 16:29"
+  },
+  {
+    "titulo": "[CORPORATE] DOJ says it doesn't have any evidence of Nvidia crimes as chip export scrutiny grows",
+    "titulo_original": "DOJ says it doesn't have any evidence of Nvidia crimes as chip export scrutiny grows",
+    "resumo": "DOJ says it doesn't have any evidence of Nvidia crimes as chip export scrutiny grows",
+    "fonte": "ALERTA TELEGRAM • Breaking News on Seeking Alpha",
+    "hora": "06/12 16:29"
+  },
+  {
     "titulo": "[CORPORATE] NVIDIA (NVDA): Record Revenue, Leadership Turmoil, and a Falling Entry Price",
     "titulo_original": "NVIDIA (NVDA): Record Revenue, Leadership Turmoil, and a Falling Entry Price",
     "resumo": "We recently published the list, Forget Diversification: Dev Kantesaria Bets Billions on Just These 10 “Compounding Machines”, and NVIDIA Corporation ranked 7th. Most investors spread their bets. Dev Kantesaria makes fewer, but more meaningful, selections. The Valley Forge Capital Management founder has built his investing identity around a small group of companies that he believes […]",
@@ -194,19 +208,5 @@
     "resumo": "Key TakeawaysCerebras fell 18% on Dec. 4 after The Wall Street Journal reported that OpenAI’s revenue has stalled nearly 20% below its fourth-quarter target.",
     "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
     "hora": "05/12 14:05"
-  },
-  {
-    "titulo": "[CORPORATE] US rejects petition seeking recall of 2.2 million Tesla vehicles over acceleration claims",
-    "titulo_original": "US rejects petition seeking recall of 2.2 million Tesla vehicles over acceleration claims",
-    "resumo": "US rejects petition seeking recall of 2.2 million Tesla vehicles over acceleration claims",
-    "fonte": "ALERTA TELEGRAM • Stock Market News",
-    "hora": "05/12 12:36"
-  },
-  {
-    "titulo": "[CORPORATE] NHTSA closes Tesla unintended acceleration recall petition",
-    "titulo_original": "NHTSA closes Tesla unintended acceleration recall petition",
-    "resumo": "NHTSA closes Tesla unintended acceleration recall petition",
-    "fonte": "ALERTA TELEGRAM • Stock Market News",
-    "hora": "05/12 12:41"
   }
 ]
