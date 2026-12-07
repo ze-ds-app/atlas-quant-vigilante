@@ -1,5 +1,54 @@
 [
   {
+    "titulo": "[CORPORATE] Yext Q3 2027 Earnings Preview",
+    "titulo_original": "Yext Q3 2027 Earnings Preview",
+    "resumo": "Yext Q3 2027 Earnings Preview",
+    "fonte": "ALERTA TELEGRAM • Breaking News on Seeking Alpha",
+    "hora": "07/12 16:30"
+  },
+  {
+    "titulo": "[CORPORATE] Academy Sports and Outdoors Q3 2027 Earnings Preview",
+    "titulo_original": "Academy Sports and Outdoors Q3 2027 Earnings Preview",
+    "resumo": "Academy Sports and Outdoors Q3 2027 Earnings Preview",
+    "fonte": "ALERTA TELEGRAM • Breaking News on Seeking Alpha",
+    "hora": "07/12 16:32"
+  },
+  {
+    "titulo": "[CORPORATE] Koppers stock rises after $100M share buyback program approved",
+    "titulo_original": "Koppers stock rises after $100M share buyback program approved",
+    "resumo": "Koppers stock rises after $100M share buyback program approved",
+    "fonte": "ALERTA TELEGRAM • Stock Market News",
+    "hora": "07/12 15:59"
+  },
+  {
+    "titulo": "[MACRO] Buy any dip following the Fed meeting: The market has already done the central bank’s job, analyst says",
+    "titulo_original": "Buy any dip following the Fed meeting: The market has already done the central bank’s job, analyst says",
+    "resumo": "Financial conditions have already tightened ahead of the Federal Reserve’s next interest-rate decision, according to Morgan Stanley.",
+    "fonte": "ALERTA TELEGRAM • MarketWatch.com - Top Stories",
+    "hora": "07/12 15:51"
+  },
+  {
+    "titulo": "[MACRO] Accelerating Demand Across Enterprise AI Infrastructure Buildout Strengthens Microsoft Corp. (MSFT)",
+    "titulo_original": "Accelerating Demand Across Enterprise AI Infrastructure Buildout Strengthens Microsoft Corp. (MSFT)",
+    "resumo": "Gamco Investors, a leading American asset management firm, released its third-quarter 2026 investor letter. The letter can be downloaded here. Despite macroeconomic volatility and the 10-year Treasury yield reaching 5.3%, U.S. GDP growth accelerated from 2.2% in Q2 to 4.6% in Q3, supported by consumer spending and robust AI infrastructure investments. The S&amp;P 500 gained […]",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "07/12 16:17"
+  },
+  {
+    "titulo": "[MACRO] NVIDIA Corp. (NVDA): 70% FY2028 Revenue Growth Guidance Signals $700 Billion Target for Tech Leader",
+    "titulo_original": "NVIDIA Corp. (NVDA): 70% FY2028 Revenue Growth Guidance Signals $700 Billion Target for Tech Leader",
+    "resumo": "Gamco Investors, a leading American asset management firm, released its third-quarter 2026 investor letter. The letter can be downloaded here. Despite macroeconomic volatility and the 10-year Treasury yield reaching 5.3%, U.S. GDP growth accelerated from 2.2% in Q2 to 4.6% in Q3, supported by consumer spending and robust AI infrastructure investments. The S&amp;P 500 gained […]",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "07/12 16:21"
+  },
+  {
+    "titulo": "[MACRO] AI-Enhanced Ad Targeting Powers Revenue Acceleration for Meta Platforms (META)",
+    "titulo_original": "AI-Enhanced Ad Targeting Powers Revenue Acceleration for Meta Platforms (META)",
+    "resumo": "Gamco Investors, a leading American asset management firm, released its third-quarter 2026 investor letter. The letter can be downloaded here. Accelerating U.S. GDP growth (4.6% in Q3) and AI infrastructure investment buoyed markets, driving a 17% 1-year S&amp;P 500 return despite rising Treasury yields (5.3%) and weak consumer confidence. High-quality growth companies continue to benefit […]",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "07/12 16:29"
+  },
+  {
     "titulo": "[CORPORATE] Tesla loses 12% as SpaceX merger talks end over terms",
     "titulo_original": "Tesla loses 12% as SpaceX merger talks end over terms",
     "resumo": "Tesla loses 12% as SpaceX merger talks end over terms",
@@ -159,54 +208,5 @@
     "resumo": "AM Markets Need to Know: Trump demands Fed rate cuts, Blue Origin raises $10B, and more",
     "fonte": "ALERTA TELEGRAM • Breaking News on Seeking Alpha",
     "hora": "07/12 11:22"
-  },
-  {
-    "titulo": "[MACRO] Federal Reserve, Nvidia Pressure Wall Street Pre-Bell; Asia Off, Europe Flat",
-    "titulo_original": "Federal Reserve, Nvidia Pressure Wall Street Pre-Bell; Asia Off, Europe Flat",
-    "resumo": "Wall Street futures pointed moderately lower pre-bell Monday after chip giant Nvidia (NVDA) delayed",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "07/12 11:07"
-  },
-  {
-    "titulo": "[MACRO] Euro Area GDP grows 1.3% year-on-year in Q3",
-    "titulo_original": "Euro Area GDP grows 1.3% year-on-year in Q3",
-    "resumo": "Euro Area GDP grows 1.3% year-on-year in Q3",
-    "fonte": "ALERTA TELEGRAM • Breaking News on Seeking Alpha",
-    "hora": "07/12 10:02"
-  },
-  {
-    "titulo": "[CORPORATE] Nvidia shares fall amid delayed SEC filing",
-    "titulo_original": "Nvidia shares fall amid delayed SEC filing",
-    "resumo": "Nvidia shares fall amid delayed SEC filing",
-    "fonte": "ALERTA TELEGRAM • Breaking News on Seeking Alpha",
-    "hora": "07/12 10:38"
-  },
-  {
-    "titulo": "[CORPORATE] Nvidia falls 4% after DOJ investigates Alice Huang over alleged foreign agent ties",
-    "titulo_original": "Nvidia falls 4% after DOJ investigates Alice Huang over alleged foreign agent ties",
-    "resumo": "Nvidia falls 4% after DOJ investigates Alice Huang over alleged foreign agent ties",
-    "fonte": "ALERTA TELEGRAM • Stock Market News",
-    "hora": "07/12 10:41"
-  },
-  {
-    "titulo": "[CORPORATE] Goldman Sachs says the next big AI winners won’t be tech stocks. Look at these sectors instead.",
-    "titulo_original": "Goldman Sachs says the next big AI winners won’t be tech stocks. Look at these sectors instead.",
-    "resumo": "Goldman Sachs thinks $1 trillion dollar buyback years  will become the new norm for the S&amp;P 500 and investors will increasingly focus on those corporates with the robust cash flow to  conduct them",
-    "fonte": "ALERTA TELEGRAM • MarketWatch.com - Top Stories",
-    "hora": "07/12 10:38"
-  },
-  {
-    "titulo": "[MACRO] Buckle Up! Here's How Many Federal Reserve Rate Hikes Are Forecast for 2027.",
-    "titulo_original": "Buckle Up! Here's How Many Federal Reserve Rate Hikes Are Forecast for 2027.",
-    "resumo": "Kevin Warsh and the Federal Open Market Committee (FOMC) may get aggressive in the new year.",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "07/12 09:26"
-  },
-  {
-    "titulo": "[CORPORATE] Nvidia (NVDA) Stock Still Looks Discounted On Its 396% Five Year Run",
-    "titulo_original": "Nvidia (NVDA) Stock Still Looks Discounted On Its 396% Five Year Run",
-    "resumo": "NVIDIA has gone from sharp multi year gains to a much tougher few months, and with the stock now well below its highs, the real question is whether the current price still lines up with what its earnings can support. Recent headlines around governance, export controls and delayed filings add another layer, because they can affect how confidently investors treat those earnings in the first place. Over the past 5 years the share price has climbed about 395.8%, which puts a lot of accumulated...",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "07/12 10:13"
   }
 ]
