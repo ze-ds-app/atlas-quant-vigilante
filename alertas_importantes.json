@@ -1,5 +1,47 @@
 [
   {
+    "titulo": "[CORPORATE] Tesla loses 12% as SpaceX merger talks end over terms",
+    "titulo_original": "Tesla loses 12% as SpaceX merger talks end over terms",
+    "resumo": "Tesla loses 12% as SpaceX merger talks end over terms",
+    "fonte": "ALERTA TELEGRAM • Breaking News on Seeking Alpha",
+    "hora": "07/12 15:29"
+  },
+  {
+    "titulo": "[CORPORATE] Tesla and SpaceX Just Called Off Their Merger. Here's Why Tesla Investors Are Taking It So Hard.",
+    "titulo_original": "Tesla and SpaceX Just Called Off Their Merger. Here's Why Tesla Investors Are Taking It So Hard.",
+    "resumo": "Tesla's robot and robotaxi plans run on AI computing power, and a SpaceX deal would have put more of it under one roof.",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "07/12 15:21"
+  },
+  {
+    "titulo": "[CORPORATE] Tesla, SpaceX Call Off Negotiations For Elon Musk's Megamerger",
+    "titulo_original": "Tesla, SpaceX Call Off Negotiations For Elon Musk's Megamerger",
+    "resumo": "Tesla stock tanked more than 11% on the news, while SpaceX inched up about 1%, according to MarketSurge.",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "07/12 15:24"
+  },
+  {
+    "titulo": "[CORPORATE] Nvidia stock key levels to watch as DOJ probe extends the selloff",
+    "titulo_original": "Nvidia stock key levels to watch as DOJ probe extends the selloff",
+    "resumo": "Investing.com -- NVIDIA (NVDA) was trading near $128.94 (-7.11%) as of Dec 7, 9:52 AM EST. That is only about 3.6% above the Nov 20 low of $124.50. The stock is down 30.8% over a month and 43.9% over three months.",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "07/12 15:24"
+  },
+  {
+    "titulo": "[CORPORATE] Stock Market Today: Dow Dips, Nasdaq Falls As Tesla, SpaceX End Merger Talks; Nvidia Slides (Live Coverage)",
+    "titulo_original": "Stock Market Today: Dow Dips, Nasdaq Falls As Tesla, SpaceX End Merger Talks; Nvidia Slides (Live Coverage)",
+    "resumo": "The Nasdaq fell Monday as Elon Musk's Tesla and SpaceX ended merger talks. Nvidia dropped.",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "07/12 15:29"
+  },
+  {
+    "titulo": "[CORPORATE] Why OpenAI's growth rate is becoming Microsoft's problem",
+    "titulo_original": "Why OpenAI's growth rate is becoming Microsoft's problem",
+    "resumo": "Yahoo Finance Executive Editor Brian Sozzi examines how OpenAI's (OPAI.PVT) revenue slowdown is weighing on Microsoft (MSFT) stock, highlighting the tech giant's exposure to OpenAI through its roughly 24% ownership stake.",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "07/12 15:23"
+  },
+  {
     "titulo": "[CORPORATE] Tesla, SpaceX suddenly end mega-merger talks over valuation deadlock",
     "titulo_original": "Tesla, SpaceX suddenly end mega-merger talks over valuation deadlock",
     "resumo": "Tesla, SpaceX suddenly end mega-merger talks over valuation deadlock",
@@ -166,47 +208,5 @@
     "resumo": "NVIDIA has gone from sharp multi year gains to a much tougher few months, and with the stock now well below its highs, the real question is whether the current price still lines up with what its earnings can support. Recent headlines around governance, export controls and delayed filings add another layer, because they can affect how confidently investors treat those earnings in the first place. Over the past 5 years the share price has climbed about 395.8%, which puts a lot of accumulated...",
     "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
     "hora": "07/12 10:13"
-  },
-  {
-    "titulo": "[CORPORATE] ‘Senior Management Failed to Set an Appropriate Tone at the Top’: Jensen Huang’s Nvidia Just Sent Shareholders a Warning in Its Own Words. What It Means for a 62-Year-Old With $580,000 in the Stock Before Wednesday’s Deadline",
-    "titulo_original": "‘Senior Management Failed to Set an Appropriate Tone at the Top’: Jensen Huang’s Nvidia Just Sent Shareholders a Warning in Its Own Words. What It Means for a 62-Year-Old With $580,000 in the Stock Before Wednesday’s Deadline",
-    "resumo": "Nvidia told the SEC that \"senior management failed to set an appropriate tone at the top\" and that its assurances about internal controls in 3 filings \"should no longer be relied upon.\" The late quarterly report is due Wednesday, Dec. 9. Here is what the notice says, what it leaves standing, and what it means for a 62-year-old with about $580,000 in the stock.",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "07/12 10:43"
-  },
-  {
-    "titulo": "[CORPORATE] Every 911 Call Runs on Motorola—Now Shares Trade at 45x Earnings",
-    "titulo_original": "Every 911 Call Runs on Motorola—Now Shares Trade at 45x Earnings",
-    "resumo": "Every 911 Call Runs on Motorola—Now Shares Trade at 45x Earnings",
-    "fonte": "ALERTA TELEGRAM • Stock Market News",
-    "hora": "07/12 08:56"
-  },
-  {
-    "titulo": "[CORPORATE] Nvidia falls after DOJ investigates Alice Huang over alleged foreign agent ties",
-    "titulo_original": "Nvidia falls after DOJ investigates Alice Huang over alleged foreign agent ties",
-    "resumo": "Nvidia falls after DOJ investigates Alice Huang over alleged foreign agent ties",
-    "fonte": "ALERTA TELEGRAM • Stock Market News",
-    "hora": "07/12 09:12"
-  },
-  {
-    "titulo": "[CORPORATE] Jensen Huang Returns To Washington As Nvidia Risks Loom; Adobe And Broadcom Earnings To Keep Investors Clued In",
-    "titulo_original": "Jensen Huang Returns To Washington As Nvidia Risks Loom; Adobe And Broadcom Earnings To Keep Investors Clued In",
-    "resumo": "Nvidia continues to be at the center of tech news, with its CEO under scanner for risks related to China and a delayed quarterly filing.",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "07/12 08:07"
-  },
-  {
-    "titulo": "[MACRO] European shares slip as Nvidia jitters, central bank rate-hike week weigh",
-    "titulo_original": "European shares slip as Nvidia jitters, central bank rate-hike week weigh",
-    "resumo": "Investing.com - European shares kicked off the week on the back foot on Monday, as deepening anxiety over Nvidia’s accounting controls and circular artificial intelligence financing soured risk appetite ahead of a high-stakes week for global central banks.",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "07/12 08:35"
-  },
-  {
-    "titulo": "[CORPORATE] Here's What Tesla Shares Could Be Worth After a SpaceX Merger",
-    "titulo_original": "Here's What Tesla Shares Could Be Worth After a SpaceX Merger",
-    "resumo": "A premium on current shares sounds great, but an all-stock deal comes with a catch every Tesla investor needs to know.",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "07/12 09:10"
   }
 ]
