@@ -1,5 +1,19 @@
 [
   {
+    "titulo": "[CORPORATE] Tesla stock falls after SpaceX merger cancellation triggers downgrade",
+    "titulo_original": "Tesla stock falls after SpaceX merger cancellation triggers downgrade",
+    "resumo": "Tesla stock falls after SpaceX merger cancellation triggers downgrade",
+    "fonte": "ALERTA TELEGRAM • Stock Market News",
+    "hora": "08/12 11:45"
+  },
+  {
+    "titulo": "[CORPORATE] BofA lowers Renault to Sell on structural earnings decline; shares slide",
+    "titulo_original": "BofA lowers Renault to Sell on structural earnings decline; shares slide",
+    "resumo": "BofA lowers Renault to Sell on structural earnings decline; shares slide",
+    "fonte": "ALERTA TELEGRAM • Stock Market News",
+    "hora": "08/12 12:04"
+  },
+  {
     "titulo": "[MACRO] US Stock Futures Rise as Investors Monitor Nvidia Filing Uncertainty, Federal Reserve Decision and Falling Oil Prices: Dow Jones, S&P, Nasdaq, Wall Street",
     "titulo_original": "US Stock Futures Rise as Investors Monitor Nvidia Filing Uncertainty, Federal Reserve Decision and Falling Oil Prices: Dow Jones, S&P, Nasdaq, Wall Street",
     "resumo": "US stock index futures advanced on Tuesday, supported by a recovery in technology and semiconductor shares, although investors remained cautious ahead of Wednesday’s Federal Reserve interest rate decision. Market participants are also monitoring uncertainty surrounding Nvidia’s delayed quarterly financial report, reports of potential changes to US military support for Ukraine and declining crude oil prices despite continued attacks on commercial shipping in the Middle East.",
@@ -194,19 +208,5 @@
     "resumo": "Bonne Eggleston, a Tesla vice president, exited about a month ago, Bloomberg reported, citing people familiar with the matter.",
     "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
     "hora": "07/12 23:34"
-  },
-  {
-    "titulo": "[CORPORATE] Tesla’s $29,990 Cybercab “Only Moves With a $299-a-Month Subscription,” per Electrek. Problem for Consumers, Recurring Revenue for Tesla",
-    "titulo_original": "Tesla’s $29,990 Cybercab “Only Moves With a $299-a-Month Subscription,” per Electrek. Problem for Consumers, Recurring Revenue for Tesla",
-    "resumo": "Key TakeawaysTesla is selling its first Cybercabs to invited buyers at $29,990, and every one needs a $299-a-month autonomy subscription to move. For buyers, that’s a tough deal: the two-seater only drives inside Tesla’s service areas and can’t earn money as a robotaxi yet.",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "07/12 23:39"
-  },
-  {
-    "titulo": "[CORPORATE] Nvidia sinks 6% after DOJ investigates Alice Huang over alleged foreign agent ties",
-    "titulo_original": "Nvidia sinks 6% after DOJ investigates Alice Huang over alleged foreign agent ties",
-    "resumo": "Nvidia sinks 6% after DOJ investigates Alice Huang over alleged foreign agent ties",
-    "fonte": "ALERTA TELEGRAM • Stock Market News",
-    "hora": "07/12 22:34"
   }
 ]
