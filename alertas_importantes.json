@@ -1,5 +1,40 @@
 [
   {
+    "titulo": "[CORPORATE] Sunbelt raises fiscal 2027 outlook with 10.5%-12.5% revenue growth and $5.15B-$5.27B adjusted EBITDA",
+    "titulo_original": "Sunbelt raises fiscal 2027 outlook with 10.5%-12.5% revenue growth and $5.15B-$5.27B adjusted EBITDA",
+    "resumo": "Sunbelt raises fiscal 2027 outlook with 10.5%-12.5% revenue growth and $5.15B-$5.27B adjusted EBITDA",
+    "fonte": "ALERTA TELEGRAM • Breaking News on Seeking Alpha",
+    "hora": "08/12 19:56"
+  },
+  {
+    "titulo": "[CORPORATE] SailPoint outlines Q4 revenue of $353M while raising FY 2027 ARR guidance to $1.39B",
+    "titulo_original": "SailPoint outlines Q4 revenue of $353M while raising FY 2027 ARR guidance to $1.39B",
+    "resumo": "SailPoint outlines Q4 revenue of $353M while raising FY 2027 ARR guidance to $1.39B",
+    "fonte": "ALERTA TELEGRAM • Breaking News on Seeking Alpha",
+    "hora": "08/12 19:56"
+  },
+  {
+    "titulo": "[CORPORATE] Korn Ferry forecasts Q3 fee revenue of $885M-$915M while targeting at least $40M of AMS adjusted EBITDA synergies",
+    "titulo_original": "Korn Ferry forecasts Q3 fee revenue of $885M-$915M while targeting at least $40M of AMS adjusted EBITDA synergies",
+    "resumo": "Korn Ferry forecasts Q3 fee revenue of $885M-$915M while targeting at least $40M of AMS adjusted EBITDA synergies",
+    "fonte": "ALERTA TELEGRAM • Breaking News on Seeking Alpha",
+    "hora": "08/12 20:26"
+  },
+  {
+    "titulo": "[CORPORATE] Tesla Merger Talks With SpaceX Ending May Shift Investor Focus to Automaking, UBS Says",
+    "titulo_original": "Tesla Merger Talks With SpaceX Ending May Shift Investor Focus to Automaking, UBS Says",
+    "resumo": "Tesla (TSLA) ending business combination discussions with SpaceX (SPCX) may prompt investors to reas",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "08/12 20:04"
+  },
+  {
+    "titulo": "[CORPORATE] Tesla-SpaceX merger collapse catches investors off guard, UBS says",
+    "titulo_original": "Tesla-SpaceX merger collapse catches investors off guard, UBS says",
+    "resumo": "Tesla Inc (NASDAQ:TSLA) investors have been caught off guard by the collapse of merger discussions with SpaceX, analysts at UBS said Tuesday. In a filing on Monday, Tesla confirmed that the two companies had terminated discussions over a potential business combination after their respective...",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "08/12 20:15"
+  },
+  {
     "titulo": "[CORPORATE] Citigroup sees Q4 investment banking revenue down 10% Y/Y, lapping strong year",
     "titulo_original": "Citigroup sees Q4 investment banking revenue down 10% Y/Y, lapping strong year",
     "resumo": "Citigroup sees Q4 investment banking revenue down 10% Y/Y, lapping strong year",
@@ -173,40 +208,5 @@
     "resumo": "Tesla stock kept falling on Tuesday after news the company was no longer pursuing its blockbuster merger with SpaceX.",
     "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
     "hora": "08/12 13:12"
-  },
-  {
-    "titulo": "[CORPORATE] Corvex Adds New Venture-Backed AI Customer on NVIDIA H200 Capacity, Increasing Revenue on the Same Servers by 76%",
-    "titulo_original": "Corvex Adds New Venture-Backed AI Customer on NVIDIA H200 Capacity, Increasing Revenue on the Same Servers by 76%",
-    "resumo": "Corvex, Inc. (Nasdaq: MOVE), an engineering-led AI computing platform specializing in GPU-accelerated infrastructure for AI workloads, today announced a one-year take-or-pay agreement to provide NVIDIA H200 computing capacity to a new customer, a venture-backed AI company that fine-tunes models and runs them for enterprises.",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "08/12 13:30"
-  },
-  {
-    "titulo": "[CORPORATE] Why Anthropic's IPO Hasn't Lifted Amazon Stock",
-    "titulo_original": "Why Anthropic's IPO Hasn't Lifted Amazon Stock",
-    "resumo": "If you own Amazon.com and hope Anthropic's arrival on the stock market will lift your shares, it hasn't so far, and we think Anthropic's share price is the wrong thing to watch. What moves Amazon is Amazon Web Services (AWS), the cloud business that AI labs like Anthropic rent computing power from. AWS made close to 60% of Amazon's operating profit over the four quarters through September.",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "08/12 13:30"
-  },
-  {
-    "titulo": "[CORPORATE] Price Prediction: Nvidia Stock Will Hit $200 on This Date",
-    "titulo_original": "Price Prediction: Nvidia Stock Will Hit $200 on This Date",
-    "resumo": "Nvidia just doubled its revenue, yet the stock keeps sliding as a CEO exit and a shareholder lawsuit rattle investors. One model sets a timeline for the rebound, and the author thinks even that forecast is too cautious.",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "08/12 13:33"
-  },
-  {
-    "titulo": "[CORPORATE] Tesla stock falls after SpaceX merger cancellation triggers downgrade",
-    "titulo_original": "Tesla stock falls after SpaceX merger cancellation triggers downgrade",
-    "resumo": "Tesla stock falls after SpaceX merger cancellation triggers downgrade",
-    "fonte": "ALERTA TELEGRAM • Stock Market News",
-    "hora": "08/12 11:45"
-  },
-  {
-    "titulo": "[CORPORATE] BofA lowers Renault to Sell on structural earnings decline; shares slide",
-    "titulo_original": "BofA lowers Renault to Sell on structural earnings decline; shares slide",
-    "resumo": "BofA lowers Renault to Sell on structural earnings decline; shares slide",
-    "fonte": "ALERTA TELEGRAM • Stock Market News",
-    "hora": "08/12 12:04"
   }
 ]
