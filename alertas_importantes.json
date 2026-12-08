@@ -1,5 +1,33 @@
 [
   {
+    "titulo": "[CORPORATE] DOJ indicts Chinese executive who helped divert Nvidia chips to China",
+    "titulo_original": "DOJ indicts Chinese executive who helped divert Nvidia chips to China",
+    "resumo": "DOJ indicts Chinese executive who helped divert Nvidia chips to China",
+    "fonte": "ALERTA TELEGRAM • Breaking News on Seeking Alpha",
+    "hora": "08/12 22:21"
+  },
+  {
+    "titulo": "[MACRO] Investors are anxious ahead of the Federal Reserve’s interest-rate decision. These charts show why.",
+    "titulo_original": "Investors are anxious ahead of the Federal Reserve’s interest-rate decision. These charts show why.",
+    "resumo": "Stocks rose on Tuesday, but a look under the hood shows why this bounce looks so tentative.",
+    "fonte": "ALERTA TELEGRAM • MarketWatch.com - Top Stories",
+    "hora": "08/12 22:06"
+  },
+  {
+    "titulo": "[CORPORATE] Tesla-SpaceX Merger Fallout An Arithmetic Problem, Sequoia’s Maguire Says",
+    "titulo_original": "Tesla-SpaceX Merger Fallout An Arithmetic Problem, Sequoia’s Maguire Says",
+    "resumo": "Sequoia Capital’s Shaun Maguire said an impasse over share-conversion math, far more than China governance concerns, derailed merger talks between SpaceX and Tesla.",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "08/12 22:11"
+  },
+  {
+    "titulo": "[MACRO] Stock Market Today, Dec. 8: Nasdaq Rebounds as Microsoft Surges 4% and AI Stocks Find Their Footing",
+    "titulo_original": "Stock Market Today, Dec. 8: Nasdaq Rebounds as Microsoft Surges 4% and AI Stocks Find Their Footing",
+    "resumo": "Markets climbed higher Tuesday as Microsoft helped lift technology stocks and Charter Communications surged more than 11%, setting the stage for a closely watched Federal Reserve decision.",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "08/12 22:11"
+  },
+  {
     "titulo": "[MACRO] Earnings Snapshot: Lululemon Athletica Q3 sales top $2.34B as tariff refunds lift EPS",
     "titulo_original": "Earnings Snapshot: Lululemon Athletica Q3 sales top $2.34B as tariff refunds lift EPS",
     "resumo": "Earnings Snapshot: Lululemon Athletica Q3 sales top $2.34B as tariff refunds lift EPS",
@@ -180,33 +208,5 @@
     "resumo": "Nvidia (NVDA) technology was illegally diverted to China by three individuals, who were charged with",
     "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
     "hora": "08/12 17:37"
-  },
-  {
-    "titulo": "[CORPORATE] Justice Department indicts Chinese executive in Nvidia chip smuggling case",
-    "titulo_original": "Justice Department indicts Chinese executive in Nvidia chip smuggling case",
-    "resumo": "The DOJ has unsealed an indictment charging a Chinese executive with facilitating Nvidia chip smuggling to China.",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "08/12 17:45"
-  },
-  {
-    "titulo": "[CORPORATE] DOJ accuses Megaspeed associate of diverting Nvidia AI chips to China - AP",
-    "titulo_original": "DOJ accuses Megaspeed associate of diverting Nvidia AI chips to China - AP",
-    "resumo": "DOJ accuses Megaspeed associate of diverting Nvidia AI chips to China - AP",
-    "fonte": "ALERTA TELEGRAM • Stock Market News",
-    "hora": "08/12 16:20"
-  },
-  {
-    "titulo": "[CORPORATE] Micron is gearing up for a historic stock-buyback push, ‘but nobody believes it,’ analyst says",
-    "titulo_original": "Micron is gearing up for a historic stock-buyback push, ‘but nobody believes it,’ analyst says",
-    "resumo": "Micron could reach a higher valuation that could send shares up 80% in the next two years, according to Melius analyst Ben Reitzes.",
-    "fonte": "ALERTA TELEGRAM • MarketWatch.com - Top Stories",
-    "hora": "08/12 16:18"
-  },
-  {
-    "titulo": "[CORPORATE] $10,000 in Meta Stock vs. $10,000 in PLTR: Which Could Be Worth More by 2030?",
-    "titulo_original": "$10,000 in Meta Stock vs. $10,000 in PLTR: Which Could Be Worth More by 2030?",
-    "resumo": "One AI stock is growing revenue at nearly 96% but trades at a sky-high multiple. The other is burning cash on a massive spending spree. A five-year model sizes up what each $10,000 bet could become, and the gap may surprise you.",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "08/12 16:33"
   }
 ]
