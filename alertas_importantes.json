@@ -1,5 +1,54 @@
 [
   {
+    "titulo": "[CORPORATE] Mama's Creations tumbles 27% following Q3 earnings and revenue misses",
+    "titulo_original": "Mama's Creations tumbles 27% following Q3 earnings and revenue misses",
+    "resumo": "Mama's Creations tumbles 27% following Q3 earnings and revenue misses",
+    "fonte": "ALERTA TELEGRAM • Breaking News on Seeking Alpha",
+    "hora": "09/12 17:41"
+  },
+  {
+    "titulo": "[CORPORATE] Boeing says layoffs will not impact 737 MAX production",
+    "titulo_original": "Boeing says layoffs will not impact 737 MAX production",
+    "resumo": "Boeing says layoffs will not impact 737 MAX production",
+    "fonte": "ALERTA TELEGRAM • Stock Market News",
+    "hora": "09/12 17:50"
+  },
+  {
+    "titulo": "[MACRO] Planning to pay off debt and save more in 2027? Why Wednesday’s Fed decision is critical for your financial resolutions.",
+    "titulo_original": "Planning to pay off debt and save more in 2027? Why Wednesday’s Fed decision is critical for your financial resolutions.",
+    "resumo": "The Fed is expected to hike its benchmark interest rate for the second time in 2026, and experts think more hikes could follow next year.",
+    "fonte": "ALERTA TELEGRAM • MarketWatch.com - Top Stories",
+    "hora": "09/12 17:24"
+  },
+  {
+    "titulo": "[CORPORATE] Oracle’s $664 Billion Backlog Isn’t IOUs—$75 Billion Is Already Prepaid or Customer-Supplied",
+    "titulo_original": "Oracle’s $664 Billion Backlog Isn’t IOUs—$75 Billion Is Already Prepaid or Customer-Supplied",
+    "resumo": "Oracle's stock has lost nearly half its value while bears dismiss its giant backlog as vaporware. The filings reveal who is actually footing the bill for the AI buildout, and why one investor keeps buying despite record debt-insurance costs.",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "09/12 17:45"
+  },
+  {
+    "titulo": "[CORPORATE] Chewy Is Only 3% of This Online Retail ETF. It Drove Most of the Fund’s Gain Today",
+    "titulo_original": "Chewy Is Only 3% of This Online Retail ETF. It Drove Most of the Fund’s Gain Today",
+    "resumo": "Amazon towers over this 23-stock fund, yet it wasn't the name steering Wednesday's move. One small holding's earnings pop did the heavy lifting, and it exposes a blind spot for anyone who judges a fund by its top 10 list.",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "09/12 17:53"
+  },
+  {
+    "titulo": "[CORPORATE] Nvidia Stocks Rise 1.25% as Delayed 10-Q Deadline Arrives With Controls Under Review",
+    "titulo_original": "Nvidia Stocks Rise 1.25% as Delayed 10-Q Deadline Arrives With Controls Under Review",
+    "resumo": "The chipmaker told the SEC that three earlier control sign-offs can no longer be relied upon, while saying past financial statements were not misstated.",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "09/12 17:47"
+  },
+  {
+    "titulo": "[CORPORATE] Photronics, Inc. Q4 2026 Earnings Call Summary",
+    "titulo_original": "Photronics, Inc. Q4 2026 Earnings Call Summary",
+    "resumo": "Moby summary of Photronics, Inc.'s Q4 2026 earnings call",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "09/12 17:50"
+  },
+  {
     "titulo": "[CORPORATE] Midday Need to Know: Google expands Gemini enterprise, chip stocks rally on Micron’s buyback limits, & more",
     "titulo_original": "Midday Need to Know: Google expands Gemini enterprise, chip stocks rally on Micron’s buyback limits, & more",
     "resumo": "Midday Need to Know: Google expands Gemini enterprise, chip stocks rally on Micron’s buyback limits, & more",
@@ -159,54 +208,5 @@
     "resumo": "U.S. stock futures are sliding early Wednesday, led by a pullback in technology stocks, as Wall Street braces for the Federal Reserve’s final interest rate decision of 2026, Nvidia Corp.’s (NASDAQ:NVDA) deadline to file its delayed 10-Q, and quarterly results...",
     "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
     "hora": "09/12 05:58"
-  },
-  {
-    "titulo": "[MACRO] Asia stocks slip on tech losses ahead of Fed decision; RBNZ raises rates",
-    "titulo_original": "Asia stocks slip on tech losses ahead of Fed decision; RBNZ raises rates",
-    "resumo": "Investing.com-- Asian stocks fell on Wednesday as technology shares retreated amid persistent concerns over artificial intelligence investments and regulatory risks, while investors braced for a widely expected U.S. Federal Reserve rate hike.",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "09/12 03:25"
-  },
-  {
-    "titulo": "[CORPORATE] The SpaceX and Tesla Merger Is Dead. Here's Why SpaceX Is Better Off by Itself in 2027.",
-    "titulo_original": "The SpaceX and Tesla Merger Is Dead. Here's Why SpaceX Is Better Off by Itself in 2027.",
-    "resumo": "A SpaceX and Tesla merger would have upended the SpaceX investment thesis.",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "09/12 03:41"
-  },
-  {
-    "titulo": "[MACRO] Dow, S&P 500, Nasdaq Futures Slip Ahead Of Fed Rate Decision — Trump Demands ‘Lowest Interest Rate Of Any Country’",
-    "titulo_original": "Dow, S&P 500, Nasdaq Futures Slip Ahead Of Fed Rate Decision — Trump Demands ‘Lowest Interest Rate Of Any Country’",
-    "resumo": "The biggest catalyst this week for markets is the Federal Reserve’s policy decision, expected on Wednesday, as markets widely anticipate a 25 bps rate hike.",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "09/12 03:52"
-  },
-  {
-    "titulo": "[MACRO] Dow Jones Futures Fall; Trump Makes This Demand With Fed Rate Hike Ahead",
-    "titulo_original": "Dow Jones Futures Fall; Trump Makes This Demand With Fed Rate Hike Ahead",
-    "resumo": "The major indexes face key support and resistance. A Fed rate hike and, probably, Nvidia's 10-Q filing are on tap.",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "09/12 04:05"
-  },
-  {
-    "titulo": "[CORPORATE] Top 3 AI Stocks With Revenue Growth Up To 21%",
-    "titulo_original": "Top 3 AI Stocks With Revenue Growth Up To 21%",
-    "resumo": "Global debt has reached a record $372 trillion as governments and AI focused companies compete for funding, which is pushing investors to look harder for mispriced opportunities. Capital is scarce and selective. That creates an opening in AI related businesses that the market may have overlooked. This article walks through three undervalued AI stocks tied to chips, software and cloud tools that sit directly in the ChatGPT era build out. The three undervalued AI stocks highlighted below are...",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "09/12 01:41"
-  },
-  {
-    "titulo": "[CORPORATE] Navan projects fiscal 2028 revenue growth in the mid-30s range while expanding non-GAAP operating margins",
-    "titulo_original": "Navan projects fiscal 2028 revenue growth in the mid-30s range while expanding non-GAAP operating margins",
-    "resumo": "Navan projects fiscal 2028 revenue growth in the mid-30s range while expanding non-GAAP operating margins",
-    "fonte": "ALERTA TELEGRAM • Breaking News on Seeking Alpha",
-    "hora": "09/12 00:46"
-  },
-  {
-    "titulo": "[CORPORATE] Lululemon forecasts Q4 revenue of $3.03B-$3.13B while planning to exit footwear",
-    "titulo_original": "Lululemon forecasts Q4 revenue of $3.03B-$3.13B while planning to exit footwear",
-    "resumo": "Lululemon forecasts Q4 revenue of $3.03B-$3.13B while planning to exit footwear",
-    "fonte": "ALERTA TELEGRAM • Breaking News on Seeking Alpha",
-    "hora": "09/12 01:16"
   }
 ]
