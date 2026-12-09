@@ -1,5 +1,89 @@
 [
   {
+    "titulo": "[CORPORATE] Stitch Fix Q1 2027 Earnings Preview",
+    "titulo_original": "Stitch Fix Q1 2027 Earnings Preview",
+    "resumo": "Stitch Fix Q1 2027 Earnings Preview",
+    "fonte": "ALERTA TELEGRAM • Breaking News on Seeking Alpha",
+    "hora": "09/12 22:35"
+  },
+  {
+    "titulo": "[CORPORATE] RH Q3 2027 Earnings Preview",
+    "titulo_original": "RH Q3 2027 Earnings Preview",
+    "resumo": "RH Q3 2027 Earnings Preview",
+    "fonte": "ALERTA TELEGRAM • Breaking News on Seeking Alpha",
+    "hora": "09/12 22:35"
+  },
+  {
+    "titulo": "[CORPORATE] Lakeland Q3 2027 Earnings Preview",
+    "titulo_original": "Lakeland Q3 2027 Earnings Preview",
+    "resumo": "Lakeland Q3 2027 Earnings Preview",
+    "fonte": "ALERTA TELEGRAM • Breaking News on Seeking Alpha",
+    "hora": "09/12 22:35"
+  },
+  {
+    "titulo": "[CORPORATE] Planet Labs Q3 2027 Earnings Preview",
+    "titulo_original": "Planet Labs Q3 2027 Earnings Preview",
+    "resumo": "Planet Labs Q3 2027 Earnings Preview",
+    "fonte": "ALERTA TELEGRAM • Breaking News on Seeking Alpha",
+    "hora": "09/12 22:35"
+  },
+  {
+    "titulo": "[CORPORATE] Mitek Systems Q4 2026 Earnings Preview",
+    "titulo_original": "Mitek Systems Q4 2026 Earnings Preview",
+    "resumo": "Mitek Systems Q4 2026 Earnings Preview",
+    "fonte": "ALERTA TELEGRAM • Breaking News on Seeking Alpha",
+    "hora": "09/12 22:35"
+  },
+  {
+    "titulo": "[CORPORATE] Brilliant Earth stock jumps after $20M share buyback approval",
+    "titulo_original": "Brilliant Earth stock jumps after $20M share buyback approval",
+    "resumo": "Brilliant Earth stock jumps after $20M share buyback approval",
+    "fonte": "ALERTA TELEGRAM • Stock Market News",
+    "hora": "09/12 22:02"
+  },
+  {
+    "titulo": "[CORPORATE] Broadcom’s stock rises as the chip maker expects revenue to double",
+    "titulo_original": "Broadcom’s stock rises as the chip maker expects revenue to double",
+    "resumo": "Broadcom issues an upbeat forecast that comes on the heels of 245% growth in AI chip revenue for the latest quarter.",
+    "fonte": "ALERTA TELEGRAM • MarketWatch.com - Top Stories",
+    "hora": "09/12 21:48"
+  },
+  {
+    "titulo": "[CORPORATE] Adobe’s stock falls as weak outlook adds to the software sector’s gloom",
+    "titulo_original": "Adobe’s stock falls as weak outlook adds to the software sector’s gloom",
+    "resumo": "Software maker’s revenue projections, growth rate are red flags for investors.",
+    "fonte": "ALERTA TELEGRAM • MarketWatch.com - Top Stories",
+    "hora": "09/12 21:55"
+  },
+  {
+    "titulo": "[MACRO] Why stocks staged a late comeback, even after the Fed warned of more rate hikes",
+    "titulo_original": "Why stocks staged a late comeback, even after the Fed warned of more rate hikes",
+    "resumo": "The S&amp;P 500 mounted a late comeback Wednesday to close with a slight gain, even after the Federal Reserve said it could raise interest rates several more times in the coming months.",
+    "fonte": "ALERTA TELEGRAM • MarketWatch.com - Top Stories",
+    "hora": "09/12 22:10"
+  },
+  {
+    "titulo": "[MACRO] Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
+    "titulo_original": "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
+    "resumo": "The Federal Reserve on Wednesday delivered on a quarter-percentage-point rate increase",
+    "fonte": "ALERTA TELEGRAM • Finance",
+    "hora": "09/12 22:10"
+  },
+  {
+    "titulo": "[MACRO] Dow Jones Futures: Nvidia Files 10-Q, Broadcom Earnings Strong After Stocks Erase Fed Losses",
+    "titulo_original": "Dow Jones Futures: Nvidia Files 10-Q, Broadcom Earnings Strong After Stocks Erase Fed Losses",
+    "resumo": "The Fed signaled more rate hikes but stocks erased losses. Nvidia filed its 10-Q late and Broadcom reported earnings.",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "09/12 22:37"
+  },
+  {
+    "titulo": "[MACRO] The Fed's rate hike puts AI's debt-fueled boom under pressure",
+    "titulo_original": "The Fed's rate hike puts AI's debt-fueled boom under pressure",
+    "resumo": "The AI boom is getting more expensive. The Federal Reserve's latest quarter-point rate hike adds pressure to an industry increasingly reliant on borrowed money to fund its massive data center build-out. As credit costs rise and lenders grow more cautious, pressure is mounting on neocloud companies like Nscale, with potential consequences for Nvidia (NVDA) and AI leaders such as Anthropic (ANT). Deirdre Bosa breaks down why the cost of money could become one of the biggest challenges facing the AI trade.",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "09/12 22:05"
+  },
+  {
     "titulo": "[CORPORATE] Adobe falls after fiscal 2027 revenue guidance misses by $1B",
     "titulo_original": "Adobe falls after fiscal 2027 revenue guidance misses by $1B",
     "resumo": "Adobe falls after fiscal 2027 revenue guidance misses by $1B",
@@ -124,89 +208,5 @@
     "resumo": "Oracle's stock has lost nearly half its value while bears dismiss its giant backlog as vaporware. The filings reveal who is actually footing the bill for the AI buildout, and why one investor keeps buying despite record debt-insurance costs.",
     "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
     "hora": "09/12 17:45"
-  },
-  {
-    "titulo": "[CORPORATE] Chewy Is Only 3% of This Online Retail ETF. It Drove Most of the Fund’s Gain Today",
-    "titulo_original": "Chewy Is Only 3% of This Online Retail ETF. It Drove Most of the Fund’s Gain Today",
-    "resumo": "Amazon towers over this 23-stock fund, yet it wasn't the name steering Wednesday's move. One small holding's earnings pop did the heavy lifting, and it exposes a blind spot for anyone who judges a fund by its top 10 list.",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "09/12 17:53"
-  },
-  {
-    "titulo": "[CORPORATE] Nvidia Stocks Rise 1.25% as Delayed 10-Q Deadline Arrives With Controls Under Review",
-    "titulo_original": "Nvidia Stocks Rise 1.25% as Delayed 10-Q Deadline Arrives With Controls Under Review",
-    "resumo": "The chipmaker told the SEC that three earlier control sign-offs can no longer be relied upon, while saying past financial statements were not misstated.",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "09/12 17:47"
-  },
-  {
-    "titulo": "[CORPORATE] Photronics, Inc. Q4 2026 Earnings Call Summary",
-    "titulo_original": "Photronics, Inc. Q4 2026 Earnings Call Summary",
-    "resumo": "Moby summary of Photronics, Inc.'s Q4 2026 earnings call",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "09/12 17:50"
-  },
-  {
-    "titulo": "[CORPORATE] Midday Need to Know: Google expands Gemini enterprise, chip stocks rally on Micron’s buyback limits, & more",
-    "titulo_original": "Midday Need to Know: Google expands Gemini enterprise, chip stocks rally on Micron’s buyback limits, & more",
-    "resumo": "Midday Need to Know: Google expands Gemini enterprise, chip stocks rally on Micron’s buyback limits, & more",
-    "fonte": "ALERTA TELEGRAM • Breaking News on Seeking Alpha",
-    "hora": "09/12 16:48"
-  },
-  {
-    "titulo": "[CORPORATE] Meta draws UK antitrust scrutiny after curbing rival AI tools on WhatsApp",
-    "titulo_original": "Meta draws UK antitrust scrutiny after curbing rival AI tools on WhatsApp",
-    "resumo": "Meta draws UK antitrust scrutiny after curbing rival AI tools on WhatsApp",
-    "fonte": "ALERTA TELEGRAM • Stock Market News",
-    "hora": "09/12 16:20"
-  },
-  {
-    "titulo": "[CORPORATE] Why Amazon Stock Hinges On A $578 Billion Backlog",
-    "titulo_original": "Why Amazon Stock Hinges On A $578 Billion Backlog",
-    "resumo": "If you own Amazon and are hoping Anthropic's arrival on the stock market lifts your shares, the link worth watching runs through Amazon's cloud business. Amazon Web Services (AWS) rents computing power to other companies, and Anthropic has signed a deal with it for over $100 billion. All told, AWS customers have committed to $578 billion of future spending, about three years of AWS's current sales. How fast AWS turns that pile into revenue matters more to Amazon's stock, which closed at about $2",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "09/12 16:05"
-  },
-  {
-    "titulo": "[MACRO] How Can ETFs Cushion Amazon Risk After New EU Cloud Rules?",
-    "titulo_original": "How Can ETFs Cushion Amazon Risk After New EU Cloud Rules?",
-    "resumo": "Owning Amazon.com directly means your portfolio lives with every twist in its story, including what Simply Wall St flags as a high level of non cash earnings and live questions over supply chains and future tariffs. Holding Amazon.com inside a fund that spreads your money across many businesses dilutes how much those specific issues can move your overall results, and reduces how much Amazon.com alone can lift them. The European Union has put Amazon.com’s cloud arm under new Digital Markets...",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "09/12 16:11"
-  },
-  {
-    "titulo": "[CORPORATE] “80 Percent of It Is Tech”: The S&P 500’s 2027 Earnings Hinge on Nvidia and Micron",
-    "titulo_original": "“80 Percent of It Is Tech”: The S&P 500’s 2027 Earnings Hinge on Nvidia and Micron",
-    "resumo": "Key TakeawaysNvidia (NVDA) and Micron Technology (MU) account for nearly half of the S&amp;P 500’s expected earnings growth in 2027, based on figures from Charles Schwab. Microsoft (MSFT) is expected to grow its normalized EPS by 16% in fiscal 2027, while Meta Platforms (META) expects to spend up to $145 billion on capital expenditures in 2026.",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "09/12 16:31"
-  },
-  {
-    "titulo": "[CORPORATE] Tesla Stock Slides Again. The SpaceX Merger Dream Is Dead",
-    "titulo_original": "Tesla Stock Slides Again. The SpaceX Merger Dream Is Dead",
-    "resumo": "Tesla Shares Keep Falling. Wall Street Is Rethinking the Company Without SpaceX",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "09/12 16:34"
-  },
-  {
-    "titulo": "[CORPORATE] Without A SpaceX Merger, Tesla Faces Pressure From 'Immense Future Cash Burn'",
-    "titulo_original": "Without A SpaceX Merger, Tesla Faces Pressure From 'Immense Future Cash Burn'",
-    "resumo": "All the upside in Tesla stock was due to its seemingly imminent merger with SpaceX, according to BNP Paribas analysts.",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "09/12 14:41"
-  },
-  {
-    "titulo": "[CORPORATE] No Merger, No Problem: SpaceX Will Work With Tesla Even At 'Arm's Length,' CFO Says",
-    "titulo_original": "No Merger, No Problem: SpaceX Will Work With Tesla Even At 'Arm's Length,' CFO Says",
-    "resumo": "SpaceX CFO Bret Johnsen said it will keep working with Tesla even at \"arm's length.\" Wall Street believes merger talks could restart as soon as next year.",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "09/12 14:42"
-  },
-  {
-    "titulo": "[CORPORATE] Buyback surge offers a bridge for AI infrastructure stocks: UBS",
-    "titulo_original": "Buyback surge offers a bridge for AI infrastructure stocks: UBS",
-    "resumo": "Buyback surge offers a bridge for AI infrastructure stocks: UBS",
-    "fonte": "ALERTA TELEGRAM • Stock Market News",
-    "hora": "09/12 12:58"
   }
 ]
