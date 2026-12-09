@@ -1,5 +1,40 @@
 [
   {
+    "titulo": "[MACRO] ECB caps digital euro accounts at 3,000 euros per person",
+    "titulo_original": "ECB caps digital euro accounts at 3,000 euros per person",
+    "resumo": "ECB caps digital euro accounts at 3,000 euros per person",
+    "fonte": "ALERTA TELEGRAM • Stock Market News",
+    "hora": "09/12 09:53"
+  },
+  {
+    "titulo": "[MACRO] Trump reportedly emailed Fed board members — but there’s still one line he hasn’t crossed",
+    "titulo_original": "Trump reportedly emailed Fed board members — but there’s still one line he hasn’t crossed",
+    "resumo": "President Donald Trump reportedly took a new tack in his efforts to sway Federal Reserve interest-rate policy by directly emailing board members of his monetary-policy views.",
+    "fonte": "ALERTA TELEGRAM • MarketWatch.com - Top Stories",
+    "hora": "09/12 09:19"
+  },
+  {
+    "titulo": "[CORPORATE] Kalshi Trader Made Nearly $1 Million Betting on Jensen Huang’s Return — Now He Sees Tesla-SpaceX Merger Talks Resuming",
+    "titulo_original": "Kalshi Trader Made Nearly $1 Million Betting on Jensen Huang’s Return — Now He Sees Tesla-SpaceX Merger Talks Resuming",
+    "resumo": "Kalshi trader Edwin Dorsey, who earned $927,769 betting on Nvidia Corp. (NASDAQ:NVDA) CEO Jensen Huang’s return, has taken a position on Huang remaining CEO, saying the \"anti-Jensen wave\" could subside around Christmas. He also sees a potential revival of Tesla...",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "09/12 08:30"
+  },
+  {
+    "titulo": "[MACRO] London’s FTSE 100 edges up near record territory ahead of Fed",
+    "titulo_original": "London’s FTSE 100 edges up near record territory ahead of Fed",
+    "resumo": "Investing.com - London’s benchmark FTSE 100 climbed 0.4% on Wednesday, creeping back toward the record highs notched a day earlier as an upbeat Wall Street handover helped British blue chips shrug off lingering artificial intelligence jitters ahead of a pivotal U.S. Federal Reserve rate verdict.",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "09/12 08:56"
+  },
+  {
+    "titulo": "[MACRO] Nvidia 10-Q filing deadline; Fed decision ahead - what’s moving markets",
+    "titulo_original": "Nvidia 10-Q filing deadline; Fed decision ahead - what’s moving markets",
+    "resumo": "Investing.com - U.S. stock futures point lower on Wednesday following a short-lived revival in sentiment around the artificial intelligence trade, as investors keep an eye out for a delayed 10-Q filing from embattled chip giant Nvidia and prepare for a key Federal Reserve interest rate decision. Meanwhile, Nvidia peer Broadcom is slated to unveil its latest results that could offer more insight into the trajectory of the AI boom.",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "09/12 09:31"
+  },
+  {
     "titulo": "[MACRO] China's November CPI moderates to 0.6% Y/Y, PPI eases to 5.3%",
     "titulo_original": "China's November CPI moderates to 0.6% Y/Y, PPI eases to 5.3%",
     "resumo": "China's November CPI moderates to 0.6% Y/Y, PPI eases to 5.3%",
@@ -173,40 +208,5 @@
     "resumo": "Earnings Snapshot: Lululemon Athletica Q3 sales top $2.34B as tariff refunds lift EPS",
     "fonte": "ALERTA TELEGRAM • Breaking News on Seeking Alpha",
     "hora": "08/12 21:24"
-  },
-  {
-    "titulo": "[CORPORATE] Microsoft's Expanding AI Ecosystem to Drive Long-Term Growth, Tigress Says",
-    "titulo_original": "Microsoft's Expanding AI Ecosystem to Drive Long-Term Growth, Tigress Says",
-    "resumo": "Microsoft's (MSFT) expanding artificial intelligence ecosystem should drive long-term revenue growth",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "08/12 21:00"
-  },
-  {
-    "titulo": "[MACRO] Stocks Break Three-Day Losing Streak as Traders Shift Focus to Fed Rate Decision",
-    "titulo_original": "Stocks Break Three-Day Losing Streak as Traders Shift Focus to Fed Rate Decision",
-    "resumo": "A new survey showed that market figures expect the central bank to hike rates and do it once again in spring.",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "08/12 21:02"
-  },
-  {
-    "titulo": "[CORPORATE] Tesla-SpaceX Merger Talks Collapse – Dan Ives Still Expects a Deal at Some Point",
-    "titulo_original": "Tesla-SpaceX Merger Talks Collapse – Dan Ives Still Expects a Deal at Some Point",
-    "resumo": "Yorkville Ives analyst Daniel Ives still expects Tesla (TSLA) and SpaceX (SPCX) to merge at some point, despite the two companies ending talks over a potential deal. He believes the main hurdle is price, not a lack of interest. Ives also sees Tesla’s work in self-driving cars and robotics as a key asset for SpaceX as it looks to grow its cloud computing business. On December 7, SpaceX said in a filing that the two sides could not agree on price and other terms, ending discussions for now. Follow",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "08/12 21:08"
-  },
-  {
-    "titulo": "[CORPORATE] Why Tesla Stock Could Drop to $300 Now That a SpaceX Deal Is Dead",
-    "titulo_original": "Why Tesla Stock Could Drop to $300 Now That a SpaceX Deal Is Dead",
-    "resumo": "Tesla shares face a difficult couple of weeks now that a potential merger with SpaceX won’t happen anytime soon. One analyst says it’s time to sell the stock.",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "08/12 21:10"
-  },
-  {
-    "titulo": "[MACRO] Dow Jones Futures: Stocks Bounce But Watch These Levels With Fed Rate Hike, Nvidia 10-Q Ahead",
-    "titulo_original": "Dow Jones Futures: Stocks Bounce But Watch These Levels With Fed Rate Hike, Nvidia 10-Q Ahead",
-    "resumo": "The major indexes face key support and resistance. A Fed rate hike and, probably, Nvidia's 10-Q filing are on tap.",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "08/12 21:20"
   }
 ]
