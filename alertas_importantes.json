@@ -1,5 +1,19 @@
 [
   {
+    "titulo": "[CORPORATE] TSMC’s November revenue jumps 63.5% y/y on AI demand",
+    "titulo_original": "TSMC’s November revenue jumps 63.5% y/y on AI demand",
+    "resumo": "TSMC’s November revenue jumps 63.5% y/y on AI demand",
+    "fonte": "ALERTA TELEGRAM • Stock Market News",
+    "hora": "10/12 06:00"
+  },
+  {
+    "titulo": "[CORPORATE] Deutsche Bank sees a SpaceX stock win in the dead Tesla deal",
+    "titulo_original": "Deutsche Bank sees a SpaceX stock win in the dead Tesla deal",
+    "resumo": "SpaceX and Tesla abandoned their historic merger plans. Deutsche Bank sees a short-term boost for SpaceX stock despite 800 million shares unlocking.",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "10/12 05:03"
+  },
+  {
     "titulo": "[CORPORATE] Frequency Electronics signals $150m fiscal 2029 revenue target remains on track as it expects backlog to grow over the next year",
     "titulo_original": "Frequency Electronics signals $150m fiscal 2029 revenue target remains on track as it expects backlog to grow over the next year",
     "resumo": "Frequency Electronics signals $150m fiscal 2029 revenue target remains on track as it expects backlog to grow over the next year",
@@ -194,19 +208,5 @@
     "resumo": "Deirdre Bosa opens her show, Deirdre Bosa Live, by breaking down what the Fed's 25 basis point rate hike means for the AI trade going forward, and whether the market could be gearing up for an AI slowdown.",
     "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
     "hora": "09/12 21:24"
-  },
-  {
-    "titulo": "[CORPORATE] Boeing says layoffs will not affect 737 MAX production",
-    "titulo_original": "Boeing says layoffs will not affect 737 MAX production",
-    "resumo": "Boeing says layoffs will not affect 737 MAX production",
-    "fonte": "ALERTA TELEGRAM • Stock Market News",
-    "hora": "09/12 20:12"
-  },
-  {
-    "titulo": "[MACRO] Planning to pay off debt and save more in 2027? What more Fed rate hikes mean for your financial resolutions.",
-    "titulo_original": "Planning to pay off debt and save more in 2027? What more Fed rate hikes mean for your financial resolutions.",
-    "resumo": "The Fed hiked its benchmark interest rate for the second time in 2026, and signaled more rate increases for next year",
-    "fonte": "ALERTA TELEGRAM • MarketWatch.com - Top Stories",
-    "hora": "09/12 19:37"
   }
 ]
