@@ -1,5 +1,12 @@
 [
   {
+    "titulo": "[CORPORATE] Vera Bradley, Inc. Q3 2027 Earnings Call Summary",
+    "titulo_original": "Vera Bradley, Inc. Q3 2027 Earnings Call Summary",
+    "resumo": "Moby summary of Vera Bradley, Inc.'s Q3 2027 earnings call",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "10/12 22:00"
+  },
+  {
     "titulo": "[MACRO] The Fed's looming interest rate increase is the easy part. What comes next will be harder",
     "titulo_original": "The Fed's looming interest rate increase is the easy part. What comes next will be harder",
     "resumo": "Raising rates might be the easiest decision the Fed will have to make for a while.",
@@ -201,12 +208,5 @@
     "resumo": "Software maker’s revenue projections, growth rate are red flags for investors.",
     "fonte": "ALERTA TELEGRAM • MarketWatch.com - Top Stories",
     "hora": "10/12 10:02"
-  },
-  {
-    "titulo": "[MACRO] One more rate hike, two or three? Wall Street economists split after Kevin Warsh’s Fed press conference.",
-    "titulo_original": "One more rate hike, two or three? Wall Street economists split after Kevin Warsh’s Fed press conference.",
-    "resumo": "Leading Wall Street economists were divided Thursday in how to react to the press conference from Federal Reserve Chairman Kevin Warsh after the central bank hiked interest rates and pointed toward two more rate increases next year.",
-    "fonte": "ALERTA TELEGRAM • MarketWatch.com - Top Stories",
-    "hora": "10/12 10:09"
   }
 ]
