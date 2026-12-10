@@ -1,5 +1,33 @@
 [
   {
+    "titulo": "[MACRO] Gold prices mixed as Fed signals further rate hikes, investors await CPI data",
+    "titulo_original": "Gold prices mixed as Fed signals further rate hikes, investors await CPI data",
+    "resumo": "Gold prices mixed as Fed signals further rate hikes, investors await CPI data",
+    "fonte": "ALERTA TELEGRAM • Stock Market News",
+    "hora": "10/12 01:29"
+  },
+  {
+    "titulo": "[CORPORATE] Tesla Falls 4% as Morgan Stanley Says SpaceX Merger Revival May Need a “$1T Market Cap Gap”",
+    "titulo_original": "Tesla Falls 4% as Morgan Stanley Says SpaceX Merger Revival May Need a “$1T Market Cap Gap”",
+    "resumo": "Key TakeawaysTesla fell 4% today after Morgan Stanley’s Adam Jonas wrote that SpaceX may need to be worth as much as $1 trillion more than Tesla before merger talks restart. That gap was about $400 billion at the Dec.",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "10/12 01:05"
+  },
+  {
+    "titulo": "[CORPORATE] Meta Faces UK Antitrust Probe Over Alleged Restrictions on Rival AI Assistants in WhatsApp",
+    "titulo_original": "Meta Faces UK Antitrust Probe Over Alleged Restrictions on Rival AI Assistants in WhatsApp",
+    "resumo": "The UK is examining whether Meta blocked competing AI agents while giving its own Muse assistant prominent access to millions of WhatsApp users.",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "10/12 01:34"
+  },
+  {
+    "titulo": "[MACRO] Dow Jones Futures Fall; Nvidia Files 10-Q, Broadcom Earnings Strong After Stocks Erase Fed Losses",
+    "titulo_original": "Dow Jones Futures Fall; Nvidia Files 10-Q, Broadcom Earnings Strong After Stocks Erase Fed Losses",
+    "resumo": "The Fed signaled more rate hikes but stocks erased losses. Nvidia filed its 10-Q late and Broadcom reported earnings.",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "10/12 02:52"
+  },
+  {
     "titulo": "[CORPORATE] Broadcom raises fiscal 2027 AI revenue forecast on strong chip demand",
     "titulo_original": "Broadcom raises fiscal 2027 AI revenue forecast on strong chip demand",
     "resumo": "Broadcom raises fiscal 2027 AI revenue forecast on strong chip demand",
@@ -180,33 +208,5 @@
     "resumo": "Federal Reserve hikes again, with a hint of more to come",
     "fonte": "ALERTA TELEGRAM • Breaking News on Seeking Alpha",
     "hora": "09/12 19:00"
-  },
-  {
-    "titulo": "[MACRO] Fed sees two rate hikes in 2027 - December dot plot",
-    "titulo_original": "Fed sees two rate hikes in 2027 - December dot plot",
-    "resumo": "Fed sees two rate hikes in 2027 - December dot plot",
-    "fonte": "ALERTA TELEGRAM • Breaking News on Seeking Alpha",
-    "hora": "09/12 19:02"
-  },
-  {
-    "titulo": "[CORPORATE] Perma-Pipe outlines plan to exceed $0.5B annual revenue by 2029 as Ohio reaches targeted run rate in Q4",
-    "titulo_original": "Perma-Pipe outlines plan to exceed $0.5B annual revenue by 2029 as Ohio reaches targeted run rate in Q4",
-    "resumo": "Perma-Pipe outlines plan to exceed $0.5B annual revenue by 2029 as Ohio reaches targeted run rate in Q4",
-    "fonte": "ALERTA TELEGRAM • Breaking News on Seeking Alpha",
-    "hora": "09/12 19:06"
-  },
-  {
-    "titulo": "[CORPORATE] AVGO Stock Faces High Earnings Bar, Says Market Strategist Seeking Clarity On Google, Nvidia Impact",
-    "titulo_original": "AVGO Stock Faces High Earnings Bar, Says Market Strategist Seeking Clarity On Google, Nvidia Impact",
-    "resumo": "G Squared Private Wealth's CIO Victoria Greene told CNBC that the company needs to beat estimates and deliver a meaningful increase to its 2027 outlook to support its stock.",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "09/12 18:33"
-  },
-  {
-    "titulo": "[CORPORATE] Mama's Creations tumbles 27% following Q3 earnings and revenue misses",
-    "titulo_original": "Mama's Creations tumbles 27% following Q3 earnings and revenue misses",
-    "resumo": "Mama's Creations tumbles 27% following Q3 earnings and revenue misses",
-    "fonte": "ALERTA TELEGRAM • Breaking News on Seeking Alpha",
-    "hora": "09/12 17:41"
   }
 ]
