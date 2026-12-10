@@ -1,5 +1,47 @@
 [
   {
+    "titulo": "[CORPORATE] Cenntro announces 1-for-25 reverse stock split",
+    "titulo_original": "Cenntro announces 1-for-25 reverse stock split",
+    "resumo": "Cenntro announces 1-for-25 reverse stock split",
+    "fonte": "ALERTA TELEGRAM • Breaking News on Seeking Alpha",
+    "hora": "10/12 13:42"
+  },
+  {
+    "titulo": "[CORPORATE] Is AI finally catching up to Photoshop? Adobe’s weak 2027 revenue outlook sends the stock lower.",
+    "titulo_original": "Is AI finally catching up to Photoshop? Adobe’s weak 2027 revenue outlook sends the stock lower.",
+    "resumo": "Software maker’s revenue projections, growth rate are red flags for investors.",
+    "fonte": "ALERTA TELEGRAM • MarketWatch.com - Top Stories",
+    "hora": "10/12 12:47"
+  },
+  {
+    "titulo": "[CORPORATE] Broadcom’s stock rises as the chip maker projects doubling of revenue and analysts weigh in on mystery client",
+    "titulo_original": "Broadcom’s stock rises as the chip maker projects doubling of revenue and analysts weigh in on mystery client",
+    "resumo": "Broadcom issued an upbeat forecast that comes on the heels of 245% growth in its AI-chip revenue for the latest quarter.",
+    "fonte": "ALERTA TELEGRAM • MarketWatch.com - Top Stories",
+    "hora": "10/12 13:07"
+  },
+  {
+    "titulo": "[MACRO] Gold failed as a safe haven in 2026 — Morgan Stanley still calls it the top commodity pick for 2027",
+    "titulo_original": "Gold failed as a safe haven in 2026 — Morgan Stanley still calls it the top commodity pick for 2027",
+    "resumo": "Central bank buying, cleaner positioning and government debt concerns all favor gold, say Morgan Stanley commodity strategists.",
+    "fonte": "ALERTA TELEGRAM • MarketWatch.com - Top Stories",
+    "hora": "10/12 13:45"
+  },
+  {
+    "titulo": "[CORPORATE] Microsoft’s Spending Warning Has Wall Street Worried Again. Investors Have Seen This Pivot Before.",
+    "titulo_original": "Microsoft’s Spending Warning Has Wall Street Worried Again. Investors Have Seen This Pivot Before.",
+    "resumo": "Microsoft's stock is sliding as OpenAI stumbles and AI spending soars. A decade ago, investors bailed on Azure during another costly reinvention, and one upcoming earnings test could show whether history repeats.",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "10/12 13:19"
+  },
+  {
+    "titulo": "[MACRO] S&P 500 Today: NVIDIA-Backed Data Center Delay Rattles Markets",
+    "titulo_original": "S&P 500 Today: NVIDIA-Backed Data Center Delay Rattles Markets",
+    "resumo": "A stalled West Virginia construction site has put a question on Wall Street's mind: who actually pays for the AI buildout? With a hawkish Fed and a CPI report looming, every index fund owner has a stake in the answer.",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "10/12 13:20"
+  },
+  {
     "titulo": "[MACRO] Gold has plunged a third from its record high. Why Morgan Stanley and the World Gold Council still see potential for a rebound.",
     "titulo_original": "Gold has plunged a third from its record high. Why Morgan Stanley and the World Gold Council still see potential for a rebound.",
     "resumo": "Central bank buying, cleaner positioning and government debt concerns all favor gold, say Morgan Stanley commodity strategists.",
@@ -166,47 +208,5 @@
     "resumo": "SpaceX is growing revenue fast while Tesla pushes into robotaxis and energy storage. See how an equal stake in each could grow by the mid-2030s.",
     "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
     "hora": "10/12 00:25"
-  },
-  {
-    "titulo": "[CORPORATE] Broadcom Inc. Q4 2026 Earnings Call: Recap of $AVGO Earnings, Stock Forecast",
-    "titulo_original": "Broadcom Inc. Q4 2026 Earnings Call: Recap of $AVGO Earnings, Stock Forecast",
-    "resumo": "Broadcom’s XPU business is growing rapidly as investors diversify away from Nvidia, with high expectations for 2027 and 2028.",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "09/12 23:29"
-  },
-  {
-    "titulo": "[CORPORATE] Stitch Fix Q1 2027 Earnings Preview",
-    "titulo_original": "Stitch Fix Q1 2027 Earnings Preview",
-    "resumo": "Stitch Fix Q1 2027 Earnings Preview",
-    "fonte": "ALERTA TELEGRAM • Breaking News on Seeking Alpha",
-    "hora": "09/12 22:35"
-  },
-  {
-    "titulo": "[CORPORATE] RH Q3 2027 Earnings Preview",
-    "titulo_original": "RH Q3 2027 Earnings Preview",
-    "resumo": "RH Q3 2027 Earnings Preview",
-    "fonte": "ALERTA TELEGRAM • Breaking News on Seeking Alpha",
-    "hora": "09/12 22:35"
-  },
-  {
-    "titulo": "[CORPORATE] Lakeland Q3 2027 Earnings Preview",
-    "titulo_original": "Lakeland Q3 2027 Earnings Preview",
-    "resumo": "Lakeland Q3 2027 Earnings Preview",
-    "fonte": "ALERTA TELEGRAM • Breaking News on Seeking Alpha",
-    "hora": "09/12 22:35"
-  },
-  {
-    "titulo": "[CORPORATE] Planet Labs Q3 2027 Earnings Preview",
-    "titulo_original": "Planet Labs Q3 2027 Earnings Preview",
-    "resumo": "Planet Labs Q3 2027 Earnings Preview",
-    "fonte": "ALERTA TELEGRAM • Breaking News on Seeking Alpha",
-    "hora": "09/12 22:35"
-  },
-  {
-    "titulo": "[CORPORATE] Mitek Systems Q4 2026 Earnings Preview",
-    "titulo_original": "Mitek Systems Q4 2026 Earnings Preview",
-    "resumo": "Mitek Systems Q4 2026 Earnings Preview",
-    "fonte": "ALERTA TELEGRAM • Breaking News on Seeking Alpha",
-    "hora": "09/12 22:35"
   }
 ]
