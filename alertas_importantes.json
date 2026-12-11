@@ -1,5 +1,40 @@
 [
   {
+    "titulo": "[CORPORATE] Pinnacle Medicines seeks Nasdaq listing in all-stock merger with Artiva",
+    "titulo_original": "Pinnacle Medicines seeks Nasdaq listing in all-stock merger with Artiva",
+    "resumo": "Pinnacle Medicines seeks Nasdaq listing in all-stock merger with Artiva",
+    "fonte": "ALERTA TELEGRAM • Breaking News on Seeking Alpha",
+    "hora": "11/12 12:27"
+  },
+  {
+    "titulo": "[MACRO] TSX futures inch down amid oil price slump, central bank tightening worries",
+    "titulo_original": "TSX futures inch down amid oil price slump, central bank tightening worries",
+    "resumo": "TSX futures inch down amid oil price slump, central bank tightening worries",
+    "fonte": "ALERTA TELEGRAM • Stock Market News",
+    "hora": "11/12 12:16"
+  },
+  {
+    "titulo": "[MACRO] The stock market is sliding on a ‘buyers’ strike,’ and history says a 95% win rate could follow",
+    "titulo_original": "The stock market is sliding on a ‘buyers’ strike,’ and history says a 95% win rate could follow",
+    "resumo": "Fundstrat’s Tom Lee says investors are wary of buying stocks due to worries about AI financing, a hawkish Federal Reserve, cyberattacks and parallels with 2018.",
+    "fonte": "ALERTA TELEGRAM • MarketWatch.com - Top Stories",
+    "hora": "11/12 11:24"
+  },
+  {
+    "titulo": "[MACRO] Investors hiding in Walmart, Apple and Costco could be walking into a recession trap, Bank of America warns",
+    "titulo_original": "Investors hiding in Walmart, Apple and Costco could be walking into a recession trap, Bank of America warns",
+    "resumo": "Recession risks are still underpriced by the market — and a simple collection of nine stocks that has thrived as the broader stock market has tumbled since its October peak are ripe for faltering, said a team of Wall Street strategists on Friday.",
+    "fonte": "ALERTA TELEGRAM • MarketWatch.com - Top Stories",
+    "hora": "11/12 11:47"
+  },
+  {
+    "titulo": "[CORPORATE] Musk Calls Off SpaceX-Tesla Merger and SpaceX Unlocks $102B While Tesla Faces China Pressure",
+    "titulo_original": "Musk Calls Off SpaceX-Tesla Merger and SpaceX Unlocks $102B While Tesla Faces China Pressure",
+    "resumo": "With the merger dead, SpaceX and Tesla now live or die on their own numbers. One is cashing in on AI and Starlink, while the other waits on a regulator in Beijing. Which stock has the stronger hand?",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "11/12 12:15"
+  },
+  {
     "titulo": "[MACRO] Can the U.S. stock market withstand another two Fed rate hikes? UBS weighs in",
     "titulo_original": "Can the U.S. stock market withstand another two Fed rate hikes? UBS weighs in",
     "resumo": "Can the U.S. stock market withstand another two Fed rate hikes? UBS weighs in",
@@ -173,40 +208,5 @@
     "resumo": "With Tesla (NASDAQ:TSLA) and SpaceX (NASDAQ:SPCX) calling off merger talks, Elon Musk’s path to a $1 trillion Tesla payday looks considerably harder. Tesla shareholders approved a compensation package last year that rewards Musk for growing the company’s valuation and meeting...",
     "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
     "hora": "10/12 23:30"
-  },
-  {
-    "titulo": "[CORPORATE] Vera Bradley, Inc. Q3 2027 Earnings Call Summary",
-    "titulo_original": "Vera Bradley, Inc. Q3 2027 Earnings Call Summary",
-    "resumo": "Moby summary of Vera Bradley, Inc.'s Q3 2027 earnings call",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "10/12 22:00"
-  },
-  {
-    "titulo": "[MACRO] The Fed's looming interest rate increase is the easy part. What comes next will be harder",
-    "titulo_original": "The Fed's looming interest rate increase is the easy part. What comes next will be harder",
-    "resumo": "Raising rates might be the easiest decision the Fed will have to make for a while.",
-    "fonte": "ALERTA TELEGRAM • Finance",
-    "hora": "07/12 20:42"
-  },
-  {
-    "titulo": "[CORPORATE] Why Frequency Electronics Stock Jumped 27.5% Today",
-    "titulo_original": "Why Frequency Electronics Stock Jumped 27.5% Today",
-    "resumo": "A massive earnings beat and a $150 million long-term revenue target sent shares soaring today. As it turns out, AI systems are hungry for ultra-precise timing tools.",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "10/12 20:57"
-  },
-  {
-    "titulo": "[MACRO] 12-10-2026: Fed Hikes, AI Financing + Cyber Fears Drive 3% Weekly Slide",
-    "titulo_original": "12-10-2026: Fed Hikes, AI Financing + Cyber Fears Drive 3% Weekly Slide",
-    "resumo": "Michael Reinking, Senior Market Strategist at the NYSE, reviews a volatile week in which the S&amp;P 500 slid 3% and lost 7,200 support, pressured by AI financing worries and cyber headlines. The Fed delivered its expected rate hike, with officials split between two or three more in 2027. Nvidia's delayed 10-Q and Nscale's data center pause kept funding risks in focus, even as Broadcom's earnings lifted futures. An in-line CPI report left rate views intact, while the VIX returned to the mid-20s and the dollar hit new highs. Looking ahead, the Russell reconstitution and Triple Witch should bring heavy volumes, plus Trump-Xi talks and Oracle and Micron earnings.",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "10/12 20:38"
-  },
-  {
-    "titulo": "[MACRO] Fed rate hikes are flattening the yield curve again. Could a recession warning be next?",
-    "titulo_original": "Fed rate hikes are flattening the yield curve again. Could a recession warning be next?",
-    "resumo": "Weakening bank stocks may flashing a red light ahead of a potential yield-curve inversion",
-    "fonte": "ALERTA TELEGRAM • MarketWatch.com - Top Stories",
-    "hora": "10/12 19:03"
   }
 ]
