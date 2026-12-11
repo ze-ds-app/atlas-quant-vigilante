@@ -1,5 +1,40 @@
 [
   {
+    "titulo": "[CORPORATE] Lakeland reiterates high single-digit fiscal 2027 revenue growth while targeting $30M-$40M Watchmen services run rate over 2 years",
+    "titulo_original": "Lakeland reiterates high single-digit fiscal 2027 revenue growth while targeting $30M-$40M Watchmen services run rate over 2 years",
+    "resumo": "Lakeland reiterates high single-digit fiscal 2027 revenue growth while targeting $30M-$40M Watchmen services run rate over 2 years",
+    "fonte": "ALERTA TELEGRAM • Breaking News on Seeking Alpha",
+    "hora": "11/12 00:59"
+  },
+  {
+    "titulo": "[CORPORATE] Planet projects $430M-$435M FY2027 revenue while outlining Q4 $113M-$118M on EUR 450M contract momentum",
+    "titulo_original": "Planet projects $430M-$435M FY2027 revenue while outlining Q4 $113M-$118M on EUR 450M contract momentum",
+    "resumo": "Planet projects $430M-$435M FY2027 revenue while outlining Q4 $113M-$118M on EUR 450M contract momentum",
+    "fonte": "ALERTA TELEGRAM • Breaking News on Seeking Alpha",
+    "hora": "11/12 01:49"
+  },
+  {
+    "titulo": "[CORPORATE] Stitch Fix outlines Q2 revenue of $340M-$345M while maintaining FY 2027 adjusted EBITDA of $27M-$42M",
+    "titulo_original": "Stitch Fix outlines Q2 revenue of $340M-$345M while maintaining FY 2027 adjusted EBITDA of $27M-$42M",
+    "resumo": "Stitch Fix outlines Q2 revenue of $340M-$345M while maintaining FY 2027 adjusted EBITDA of $27M-$42M",
+    "fonte": "ALERTA TELEGRAM • Breaking News on Seeking Alpha",
+    "hora": "11/12 01:59"
+  },
+  {
+    "titulo": "[CORPORATE] 99% Upside for NVIDIA? Cantor Fitzgerald Thinks So, and Here’s How",
+    "titulo_original": "99% Upside for NVIDIA? Cantor Fitzgerald Thinks So, and Here’s How",
+    "resumo": "Key TakeawaysCantor Fitzgerald kept its Overweight rating and $250 target on NVIDIA today, 99% above the share price, with the stock 48% below its October high. Jensen Huang’s resignation, new export rules and a late 10-Q hit the stock, even as analysts kept raising their earnings estimates.",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "11/12 01:44"
+  },
+  {
+    "titulo": "[CORPORATE] Musk Says Tesla Is Worth “1,000 Times” Its IPO Value. With the SpaceX Deal Dead, Here’s What It Must Earn",
+    "titulo_original": "Musk Says Tesla Is Worth “1,000 Times” Its IPO Value. With the SpaceX Deal Dead, Here’s What It Must Earn",
+    "resumo": "Key TakeawaysTesla shares are down about 15% since Tesla and SpaceX ended their merger talks on Dec. 7.",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "11/12 01:47"
+  },
+  {
     "titulo": "[MACRO] S&P 500, Nasdaq Futures Dip As Risks Around AI Funding Emerge Amid Bets For More Rate Hikes — NVDA, AFRM, HIMS, CAT In Focus",
     "titulo_original": "S&P 500, Nasdaq Futures Dip As Risks Around AI Funding Emerge Amid Bets For More Rate Hikes — NVDA, AFRM, HIMS, CAT In Focus",
     "resumo": "Nvidia-backed Nscale paused construction on a data center linked to Anthropic.",
@@ -173,40 +208,5 @@
     "resumo": "Cenntro announces 1-for-25 reverse stock split",
     "fonte": "ALERTA TELEGRAM • Breaking News on Seeking Alpha",
     "hora": "10/12 13:42"
-  },
-  {
-    "titulo": "[CORPORATE] Is AI finally catching up to Photoshop? Adobe’s weak 2027 revenue outlook sends the stock lower.",
-    "titulo_original": "Is AI finally catching up to Photoshop? Adobe’s weak 2027 revenue outlook sends the stock lower.",
-    "resumo": "Software maker’s revenue projections, growth rate are red flags for investors.",
-    "fonte": "ALERTA TELEGRAM • MarketWatch.com - Top Stories",
-    "hora": "10/12 12:47"
-  },
-  {
-    "titulo": "[CORPORATE] Broadcom’s stock rises as the chip maker projects doubling of revenue and analysts weigh in on mystery client",
-    "titulo_original": "Broadcom’s stock rises as the chip maker projects doubling of revenue and analysts weigh in on mystery client",
-    "resumo": "Broadcom issued an upbeat forecast that comes on the heels of 245% growth in its AI-chip revenue for the latest quarter.",
-    "fonte": "ALERTA TELEGRAM • MarketWatch.com - Top Stories",
-    "hora": "10/12 13:07"
-  },
-  {
-    "titulo": "[MACRO] Gold failed as a safe haven in 2026 — Morgan Stanley still calls it the top commodity pick for 2027",
-    "titulo_original": "Gold failed as a safe haven in 2026 — Morgan Stanley still calls it the top commodity pick for 2027",
-    "resumo": "Central bank buying, cleaner positioning and government debt concerns all favor gold, say Morgan Stanley commodity strategists.",
-    "fonte": "ALERTA TELEGRAM • MarketWatch.com - Top Stories",
-    "hora": "10/12 13:45"
-  },
-  {
-    "titulo": "[CORPORATE] Microsoft’s Spending Warning Has Wall Street Worried Again. Investors Have Seen This Pivot Before.",
-    "titulo_original": "Microsoft’s Spending Warning Has Wall Street Worried Again. Investors Have Seen This Pivot Before.",
-    "resumo": "Microsoft's stock is sliding as OpenAI stumbles and AI spending soars. A decade ago, investors bailed on Azure during another costly reinvention, and one upcoming earnings test could show whether history repeats.",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "10/12 13:19"
-  },
-  {
-    "titulo": "[MACRO] S&P 500 Today: NVIDIA-Backed Data Center Delay Rattles Markets",
-    "titulo_original": "S&P 500 Today: NVIDIA-Backed Data Center Delay Rattles Markets",
-    "resumo": "A stalled West Virginia construction site has put a question on Wall Street's mind: who actually pays for the AI buildout? With a hawkish Fed and a CPI report looming, every index fund owner has a stake in the answer.",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "10/12 13:20"
   }
 ]
