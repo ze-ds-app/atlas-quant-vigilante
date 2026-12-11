@@ -1,5 +1,12 @@
 [
   {
+    "titulo": "[MACRO] S&P 500, Nasdaq Futures Dip As Risks Around AI Funding Emerge Amid Bets For More Rate Hikes — NVDA, AFRM, HIMS, CAT In Focus",
+    "titulo_original": "S&P 500, Nasdaq Futures Dip As Risks Around AI Funding Emerge Amid Bets For More Rate Hikes — NVDA, AFRM, HIMS, CAT In Focus",
+    "resumo": "Nvidia-backed Nscale paused construction on a data center linked to Anthropic.",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "11/12 00:12"
+  },
+  {
     "titulo": "[CORPORATE] Live Ventures details SEC matter resolved as fiscal 2026 operating loss includes $17.5M goodwill impairments",
     "titulo_original": "Live Ventures details SEC matter resolved as fiscal 2026 operating loss includes $17.5M goodwill impairments",
     "resumo": "Live Ventures details SEC matter resolved as fiscal 2026 operating loss includes $17.5M goodwill impairments",
@@ -201,12 +208,5 @@
     "resumo": "A stalled West Virginia construction site has put a question on Wall Street's mind: who actually pays for the AI buildout? With a hawkish Fed and a CPI report looming, every index fund owner has a stake in the answer.",
     "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
     "hora": "10/12 13:20"
-  },
-  {
-    "titulo": "[MACRO] Gold has plunged a third from its record high. Why Morgan Stanley and the World Gold Council still see potential for a rebound.",
-    "titulo_original": "Gold has plunged a third from its record high. Why Morgan Stanley and the World Gold Council still see potential for a rebound.",
-    "resumo": "Central bank buying, cleaner positioning and government debt concerns all favor gold, say Morgan Stanley commodity strategists.",
-    "fonte": "ALERTA TELEGRAM • MarketWatch.com - Top Stories",
-    "hora": "10/12 10:42"
   }
 ]
