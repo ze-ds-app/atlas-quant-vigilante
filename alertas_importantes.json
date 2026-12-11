@@ -1,5 +1,33 @@
 [
   {
+    "titulo": "[MACRO] OPEC monthly report among economic data due Monday",
+    "titulo_original": "OPEC monthly report among economic data due Monday",
+    "resumo": "OPEC monthly report among economic data due Monday",
+    "fonte": "ALERTA TELEGRAM • Stock Market News",
+    "hora": "11/12 19:00"
+  },
+  {
+    "titulo": "[CORPORATE] Chip Earnings Estimates Are “Just Too High for 2027,” per a Closing Bell Guest. Nvidia and AMD Have More Downside",
+    "titulo_original": "Chip Earnings Estimates Are “Just Too High for 2027,” per a Closing Bell Guest. Nvidia and AMD Have More Downside",
+    "resumo": "Key TakeawaysNewEdge Wealth’s Cameron Dawson said on CNBC’s Closing Bell that semiconductor earnings estimates are too high for 2027 and 2028. Analysts expect Nvidia’s normalized EPS to more than double by the year ending January 2029, and AMD’s to more than triple by 2028.",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "11/12 19:20"
+  },
+  {
+    "titulo": "[CORPORATE] Here's Where Wall Street Analysts Think QQQ Is Headed Next Year",
+    "titulo_original": "Here's Where Wall Street Analysts Think QQQ Is Headed Next Year",
+    "resumo": "Prices fell while earnings estimates kept climbing. That supports the upside Wall Street analysts see for QQQ.",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "11/12 19:22"
+  },
+  {
+    "titulo": "[CORPORATE] Tesla Has Given Back Its Entire Merger Speculation Run-Up. But 70% to 85% of Its Valuation Is Still at Risk.",
+    "titulo_original": "Tesla Has Given Back Its Entire Merger Speculation Run-Up. But 70% to 85% of Its Valuation Is Still at Risk.",
+    "resumo": "With the SpaceX deal off, Tesla has to stand on its own. A little math shows how much of its current market cap rests on businesses that barely exist yet.",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "11/12 19:53"
+  },
+  {
     "titulo": "[MACRO] Is tax-loss harvesting worth it as markets dip? Here’s when this tax play makes sense.",
     "titulo_original": "Is tax-loss harvesting worth it as markets dip? Here’s when this tax play makes sense.",
     "resumo": "As the year ends, stock investors are taking a tougher look at the artificial-intelligence buildout, bracing for higher interest rates — and hoping income-tax rules can soften 2026’s rocky finish.",
@@ -180,33 +208,5 @@
     "resumo": "SpaceX stock looks like the much better buy right now.",
     "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
     "hora": "11/12 03:21"
-  },
-  {
-    "titulo": "[CORPORATE] Tech’s Forward Earnings Estimates Topped 90% Growth, “Which We Have Just Never Seen Before,” Says Schwab’s Gordon. Can Nvidia Deliver?",
-    "titulo_original": "Tech’s Forward Earnings Estimates Topped 90% Growth, “Which We Have Just Never Seen Before,” Says Schwab’s Gordon. Can Nvidia Deliver?",
-    "resumo": "Key TakeawaysSchwab’s Kevin Gordon said tech’s blended 12-month forward earnings estimates had risen more than 90% year over year at one point, a pace he had never seen before. Analysts expect Nvidia (NVDA) to roughly double its normalized EPS this fiscal year before growing another 72% the following year.",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "11/12 03:40"
-  },
-  {
-    "titulo": "[CORPORATE] Lakeland reiterates high single-digit fiscal 2027 revenue growth while targeting $30M-$40M Watchmen services run rate over 2 years",
-    "titulo_original": "Lakeland reiterates high single-digit fiscal 2027 revenue growth while targeting $30M-$40M Watchmen services run rate over 2 years",
-    "resumo": "Lakeland reiterates high single-digit fiscal 2027 revenue growth while targeting $30M-$40M Watchmen services run rate over 2 years",
-    "fonte": "ALERTA TELEGRAM • Breaking News on Seeking Alpha",
-    "hora": "11/12 00:59"
-  },
-  {
-    "titulo": "[CORPORATE] Planet projects $430M-$435M FY2027 revenue while outlining Q4 $113M-$118M on EUR 450M contract momentum",
-    "titulo_original": "Planet projects $430M-$435M FY2027 revenue while outlining Q4 $113M-$118M on EUR 450M contract momentum",
-    "resumo": "Planet projects $430M-$435M FY2027 revenue while outlining Q4 $113M-$118M on EUR 450M contract momentum",
-    "fonte": "ALERTA TELEGRAM • Breaking News on Seeking Alpha",
-    "hora": "11/12 01:49"
-  },
-  {
-    "titulo": "[CORPORATE] Stitch Fix outlines Q2 revenue of $340M-$345M while maintaining FY 2027 adjusted EBITDA of $27M-$42M",
-    "titulo_original": "Stitch Fix outlines Q2 revenue of $340M-$345M while maintaining FY 2027 adjusted EBITDA of $27M-$42M",
-    "resumo": "Stitch Fix outlines Q2 revenue of $340M-$345M while maintaining FY 2027 adjusted EBITDA of $27M-$42M",
-    "fonte": "ALERTA TELEGRAM • Breaking News on Seeking Alpha",
-    "hora": "11/12 01:59"
   }
 ]
