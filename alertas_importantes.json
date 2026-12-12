@@ -1,5 +1,19 @@
 [
   {
+    "titulo": "[MACRO] The Fed's looming interest rate increase is the easy part. What comes next will be harder",
+    "titulo_original": "The Fed's looming interest rate increase is the easy part. What comes next will be harder",
+    "resumo": "Raising rates might be the easiest decision the Fed will have to make for a while.",
+    "fonte": "ALERTA TELEGRAM • Finance",
+    "hora": "07/12 20:42"
+  },
+  {
+    "titulo": "[CORPORATE] Forget Microsoft: AMD Has More to Lose if OpenAI Is “the WeWork of AI”",
+    "titulo_original": "Forget Microsoft: AMD Has More to Lose if OpenAI Is “the WeWork of AI”",
+    "resumo": "Key TakeawaysOpenAI’s enterprise revenue grew just 1% in November and its enterprise product ran 42% behind an internal fourth-quarter target, the Wall Street Journal reported. Coverage focused on Microsoft and Oracle, but AMD has more to lose because OpenAI’s 6-gigawatt GPU deal is central to its data center growth.",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "12/12 15:26"
+  },
+  {
     "titulo": "[MACRO] Congress avoided a government shutdown — but get ready for new budget battles next year",
     "titulo_original": "Congress avoided a government shutdown — but get ready for new budget battles next year",
     "resumo": "Budget battles are on deck next year as Democrats take over Congress and prepare to spar with President Donald Trump.",
@@ -194,19 +208,5 @@
     "resumo": "OPEC monthly report among economic data due Monday",
     "fonte": "ALERTA TELEGRAM • Stock Market News",
     "hora": "11/12 19:00"
-  },
-  {
-    "titulo": "[CORPORATE] Chip Earnings Estimates Are “Just Too High for 2027,” per a Closing Bell Guest. Nvidia and AMD Have More Downside",
-    "titulo_original": "Chip Earnings Estimates Are “Just Too High for 2027,” per a Closing Bell Guest. Nvidia and AMD Have More Downside",
-    "resumo": "Key TakeawaysNewEdge Wealth’s Cameron Dawson said on CNBC’s Closing Bell that semiconductor earnings estimates are too high for 2027 and 2028. Analysts expect Nvidia’s normalized EPS to more than double by the year ending January 2029, and AMD’s to more than triple by 2028.",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "11/12 19:20"
-  },
-  {
-    "titulo": "[CORPORATE] Here's Where Wall Street Analysts Think QQQ Is Headed Next Year",
-    "titulo_original": "Here's Where Wall Street Analysts Think QQQ Is Headed Next Year",
-    "resumo": "Prices fell while earnings estimates kept climbing. That supports the upside Wall Street analysts see for QQQ.",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "11/12 19:22"
   }
 ]
