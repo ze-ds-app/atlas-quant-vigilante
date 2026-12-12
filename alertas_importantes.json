@@ -1,5 +1,19 @@
 [
   {
+    "titulo": "[CORPORATE] Brad Gerstner Says Nvidia Is Trading at Under 10 Times Earnings After Its Latest Selloff",
+    "titulo_original": "Brad Gerstner Says Nvidia Is Trading at Under 10 Times Earnings After Its Latest Selloff",
+    "resumo": "A prominent investor says the chip giant's latest slide has made it far cheaper than anyone expected, even as federal probes and a leadership shake-up hang over it. Does the discount reflect a bargain or a risk the market has priced correctly?",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "12/12 00:07"
+  },
+  {
+    "titulo": "[CORPORATE] Zero To Sixty: Tesla And SpaceX Call Off Merger, Rivian Unveils Uber Robotaxi With Lost-Item Cameras And Lucid Details Sub-$50,000 Platform",
+    "titulo_original": "Zero To Sixty: Tesla And SpaceX Call Off Merger, Rivian Unveils Uber Robotaxi With Lost-Item Cameras And Lucid Details Sub-$50,000 Platform",
+    "resumo": "The week started off with Tesla saying it has terminated discussions on a potential combination with SpaceX after the special committees the two companies formed in October were unable to reach agreement on terms.",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "12/12 00:09"
+  },
+  {
     "titulo": "[CORPORATE] Hoyne Bancorp stock rises on $15M share buyback approval",
     "titulo_original": "Hoyne Bancorp stock rises on $15M share buyback approval",
     "resumo": "Hoyne Bancorp stock rises on $15M share buyback approval",
@@ -194,19 +208,5 @@
     "resumo": "Can the U.S. stock market withstand another two Fed rate hikes? UBS weighs in",
     "fonte": "ALERTA TELEGRAM • Stock Market News",
     "hora": "11/12 10:42"
-  },
-  {
-    "titulo": "[MACRO] Fed rate hike lands at the worst possible moment for the anxious AI trade",
-    "titulo_original": "Fed rate hike lands at the worst possible moment for the anxious AI trade",
-    "resumo": "Investors were questioning the debt financing and circular relationships of the AI ecosystem prior to the Fed's more hawkish turn.",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "11/12 11:00"
-  },
-  {
-    "titulo": "[MACRO] How Trump and Xi went from tariff war to trade truce",
-    "titulo_original": "How Trump and Xi went from tariff war to trade truce",
-    "resumo": "How Trump and Xi went from tariff war to trade truce",
-    "fonte": "ALERTA TELEGRAM • Stock Market News",
-    "hora": "11/12 08:54"
   }
 ]
