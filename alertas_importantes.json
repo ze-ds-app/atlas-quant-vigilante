@@ -1,5 +1,19 @@
 [
   {
+    "titulo": "[MACRO] Global top stories this week: Broadcom's AI boom, rate hike, AVGO in focus",
+    "titulo_original": "Global top stories this week: Broadcom's AI boom, rate hike, AVGO in focus",
+    "resumo": "Global top stories this week: Broadcom's AI boom, rate hike, AVGO in focus",
+    "fonte": "ALERTA TELEGRAM • Breaking News on Seeking Alpha",
+    "hora": "13/12 14:00"
+  },
+  {
+    "titulo": "[CORPORATE] Dow Jones Futures Due For Damaged Market With Oracle, Micron Earnings Ahead",
+    "titulo_original": "Dow Jones Futures Due For Damaged Market With Oracle, Micron Earnings Ahead",
+    "resumo": "Tech stocks bounced Friday but it was an ugly market week. Anthropic and Meta lead seven strong stocks. Oracle and Micron earnings loom.",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "13/12 13:32"
+  },
+  {
     "titulo": "[CORPORATE] Here's What a $12,000 Investment in Tesla Could Be Worth Now That SpaceX Is No Longer Acquiring the Company",
     "titulo_original": "Here's What a $12,000 Investment in Tesla Could Be Worth Now That SpaceX Is No Longer Acquiring the Company",
     "resumo": "SpaceX and Tesla recently abandoned merger talks, surprising the market.",
@@ -194,19 +208,5 @@
     "resumo": "Budget battles are on deck next year as Democrats take over Congress and prepare to spar with President Donald Trump.",
     "fonte": "ALERTA TELEGRAM • MarketWatch.com - Top Stories",
     "hora": "12/12 12:30"
-  },
-  {
-    "titulo": "[MACRO] MarketBeat Week in Review - 12/7 - 12/11",
-    "titulo_original": "MarketBeat Week in Review - 12/7 - 12/11",
-    "resumo": "Major indices headed for weekly losses after a hawkish Fed rate hike and an AI trade setback. MarketBeat's team rounds up the week's top stock stories, from NVIDIA to Rockwell Automation.",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "12/12 12:00"
-  },
-  {
-    "titulo": "[CORPORATE] Nvidia Stock Faces a New Headache From Washington Over Jensen Huang",
-    "titulo_original": "Nvidia Stock Faces a New Headache From Washington Over Jensen Huang",
-    "resumo": "A congresswoman wants the SEC to say whether anyone tipped the White House before Nvidia's board brought Jensen Huang back. The stock has already given up its rehiring bounce, and a Dec. 17 hearing could decide what comes next.",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "12/12 12:13"
   }
 ]
