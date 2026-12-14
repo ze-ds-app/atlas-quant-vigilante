@@ -1,5 +1,33 @@
 [
   {
+    "titulo": "[MACRO] Canadian yields fall as traders pick up bonds after better-than-expected CPI data",
+    "titulo_original": "Canadian yields fall as traders pick up bonds after better-than-expected CPI data",
+    "resumo": "Canadian yields fall as traders pick up bonds after better-than-expected CPI data",
+    "fonte": "ALERTA TELEGRAM • Stock Market News",
+    "hora": "14/12 19:53"
+  },
+  {
+    "titulo": "[CORPORATE] Tesla Soars 5% on FSD Expansion: Musk Says AI4 Cars Are “Capable of Being a Robotaxi”",
+    "titulo_original": "Tesla Soars 5% on FSD Expansion: Musk Says AI4 Cars Are “Capable of Being a Robotaxi”",
+    "resumo": "Key TakeawaysTesla rose 5% today after adding four Latin American countries to its FSD rollout and China to its list of FSD subscription markets. A shrinking car margin makes monthly software fees the revenue Tesla needs most.",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "14/12 19:46"
+  },
+  {
+    "titulo": "[MACRO] Cathie Wood’s ARK Bought $11 Million of AMD Last Week While Selling NVIDIA. AMD Stock Has Sunk 25% in a Month Despite a 94% Gain This Year",
+    "titulo_original": "Cathie Wood’s ARK Bought $11 Million of AMD Last Week While Selling NVIDIA. AMD Stock Has Sunk 25% in a Month Despite a 94% Gain This Year",
+    "resumo": "Cathie Wood's ARK made a pointed swap in AI chips just as the whole sector buckled. Was it a contrarian bet on AMD's Helios ramp, or a mistake the rate hikes and financing fears will punish?",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "14/12 19:57"
+  },
+  {
+    "titulo": "[CORPORATE] ‘Tesla Makes Great Cars,’ Says Elon Musk. The Stock Just Climbed 4%, but It’s Still Down 11% in a Week After the SpaceX Merger Talks Collapsed",
+    "titulo_original": "‘Tesla Makes Great Cars,’ Says Elon Musk. The Stock Just Climbed 4%, but It’s Still Down 11% in a Week After the SpaceX Merger Talks Collapsed",
+    "resumo": "Elon Musk is selling Tesla's quality while the stock fights to recover from a brutal week. With merger talks dead, a bearish valuation call looming, and rivals moving the other way, who is really driving this rebound?",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "14/12 20:02"
+  },
+  {
     "titulo": "[CORPORATE] A Small China Update Sends Tesla Stock 5% Higher After SpaceX Merger Collapse",
     "titulo_original": "A Small China Update Sends Tesla Stock 5% Higher After SpaceX Merger Collapse",
     "resumo": "Tesla stock rose after China joined its self-driving subscription list. See if Tuesday's EU vote can keep the rally alive.",
@@ -180,33 +208,5 @@
     "resumo": "The week will also feature testimony by Commerce Secretary Howard Lutnick as the Senate questions oversight of U.S. export controls.",
     "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
     "hora": "13/12 23:05"
-  },
-  {
-    "titulo": "[MACRO] “More Than One Percentage Point” of GDP Growth Comes From AI, per Torsten Slok. He Sees a Slowdown Next Year",
-    "titulo_original": "“More Than One Percentage Point” of GDP Growth Comes From AI, per Torsten Slok. He Sees a Slowdown Next Year",
-    "resumo": "Key TakeawaysThe Fed raised rates by a quarter point on Dec. 9, its second hike of the year, and Chair Kevin Warsh called the US economy strong.",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "14/12 00:05"
-  },
-  {
-    "titulo": "[CORPORATE] Abivax Q3 2026 Earnings Preview",
-    "titulo_original": "Abivax Q3 2026 Earnings Preview",
-    "resumo": "Abivax Q3 2026 Earnings Preview",
-    "fonte": "ALERTA TELEGRAM • Breaking News on Seeking Alpha",
-    "hora": "13/12 22:35"
-  },
-  {
-    "titulo": "[CORPORATE] Electrovaya Q4 2026 Earnings Preview",
-    "titulo_original": "Electrovaya Q4 2026 Earnings Preview",
-    "resumo": "Electrovaya Q4 2026 Earnings Preview",
-    "fonte": "ALERTA TELEGRAM • Breaking News on Seeking Alpha",
-    "hora": "13/12 22:35"
-  },
-  {
-    "titulo": "[CORPORATE] Dave & Buster's Q3 2026 Earnings Preview",
-    "titulo_original": "Dave & Buster's Q3 2026 Earnings Preview",
-    "resumo": "Dave & Buster's Q3 2026 Earnings Preview",
-    "fonte": "ALERTA TELEGRAM • Breaking News on Seeking Alpha",
-    "hora": "13/12 22:35"
   }
 ]
