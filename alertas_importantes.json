@@ -1,5 +1,33 @@
 [
   {
+    "titulo": "[CORPORATE] Tesla (TSLA) Stock Gets Fair Value Trim After SpaceX Merger Talks End",
+    "titulo_original": "Tesla (TSLA) Stock Gets Fair Value Trim After SpaceX Merger Talks End",
+    "resumo": "Tesla’s central fair value estimate has shifted slightly to US$408.23 per share, which sets a fresh reference point for how some analysts frame their price targets today. The change reflects a reset in expectations after the collapse of the proposed SpaceX merger and a stronger focus on Tesla’s own execution in areas such as AI, autonomy and energy storage. As you read on, you will see how those moving parts shape the evolving narrative and what to watch to stay on top of it. Stay updated as...",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "14/12 00:36"
+  },
+  {
+    "titulo": "[CORPORATE] TSLA, GME, NVDA, AVGO, LULU: Why Retail Traders Couldn’t Take Their Eyes Off These Stocks Last Week",
+    "titulo_original": "TSLA, GME, NVDA, AVGO, LULU: Why Retail Traders Couldn’t Take Their Eyes Off These Stocks Last Week",
+    "resumo": "Tesla lost its merger premium, Nvidia faced Congress, and GameStop reached for fresh cash in a bruising week for market favorites.",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "14/12 02:04"
+  },
+  {
+    "titulo": "[CORPORATE] Apple vs. Intel: Here's What Revenue Trends Tell Investors About These Tech Giants",
+    "titulo_original": "Apple vs. Intel: Here's What Revenue Trends Tell Investors About These Tech Giants",
+    "resumo": "Apple substantially out-earned Intel on total revenue over the last eight quarters, but Intel's own sales have been climbing.",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "14/12 02:06"
+  },
+  {
+    "titulo": "[CORPORATE] Did Jensen Huang's Bombshell Testimony in Front of Congress Lead SpaceX and Tesla to Call Off Their Merger?",
+    "titulo_original": "Did Jensen Huang's Bombshell Testimony in Front of Congress Lead SpaceX and Tesla to Call Off Their Merger?",
+    "resumo": "SpaceX and Tesla's decision to abandon merger talks caught investors off guard.",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "14/12 02:20"
+  },
+  {
     "titulo": "[CORPORATE] Stock Futures Are Rising Ahead of Oracle, Micron Earnings",
     "titulo_original": "Stock Futures Are Rising Ahead of Oracle, Micron Earnings",
     "resumo": "The week will also feature testimony by Commerce Secretary Howard Lutnick as the Senate questions oversight of U.S. export controls.",
@@ -180,33 +208,5 @@
     "resumo": "Key TakeawaysNvidia (NVDA) generated nearly 93% of its latest quarterly revenue from data centers, leaving it particularly exposed to AI infrastructure spending. Microsoft (MSFT) increased annual capital spending nearly fivefold in four years, whileMeta Platforms (META) increased spending 87% in 2025.",
     "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
     "hora": "13/12 08:36"
-  },
-  {
-    "titulo": "[CORPORATE] Musk: AI Has Been in “Recursive Self-Improvement for a While.” That Keeps Nvidia’s Biggest Customers Spending",
-    "titulo_original": "Musk: AI Has Been in “Recursive Self-Improvement for a While.” That Keeps Nvidia’s Biggest Customers Spending",
-    "resumo": "Key TakeawaysElon Musk told Tim Pool that AI has been improving itself for a while, and that each cycle now comes faster. A faster loop means more training experiments, and more demand for Nvidia’s chips.",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "13/12 00:50"
-  },
-  {
-    "titulo": "[CORPORATE] Tesla and SpaceX Already Work Together. Does the Failed Merger Really Matter?",
-    "titulo_original": "Tesla and SpaceX Already Work Together. Does the Failed Merger Really Matter?",
-    "resumo": "The failed Tesla-SpaceX deal mostly costs Elon Musk a shortcut to more control -- not Tesla investors their access to SpaceX.",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "13/12 01:20"
-  },
-  {
-    "titulo": "[CORPORATE] Billionaire Abigail Johnson’s Fidelity Reported a $2.3 Trillion 13F Portfolio, and Nvidia Alone Is 9.2% of It",
-    "titulo_original": "Billionaire Abigail Johnson’s Fidelity Reported a $2.3 Trillion 13F Portfolio, and Nvidia Alone Is 9.2% of It",
-    "resumo": "Fidelity trimmed its Nvidia stake even as the chip giant posted record earnings, then a CEO shake-up and a board probe rattled the stock. What does the filing reveal about the market's biggest bet, and what risks have surfaced since?",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "12/12 21:33"
-  },
-  {
-    "titulo": "[CORPORATE] OpenAI Looks “More and More Like the WeWork of AI,” Says Gary Marcus. That’s a Big Problem for Microsoft",
-    "titulo_original": "OpenAI Looks “More and More Like the WeWork of AI,” Says Gary Marcus. That’s a Big Problem for Microsoft",
-    "resumo": "Key TakeawaysOpenAI missed its fourth-quarter revenue targets in nearly every segment in November, The Wall Street Journal reported, as it reportedly aims to go public early in 2027. A weak IPO would put a lower public price on Microsoft’s roughly 24% stake, but Microsoft’s adjusted earnings already leave OpenAI out.",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "12/12 19:21"
   }
 ]
