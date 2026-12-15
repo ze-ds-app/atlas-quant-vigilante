@@ -1,5 +1,40 @@
 [
   {
+    "titulo": "[CORPORATE] Caesarstone shares plunge 61% on report of expected bankruptcy filing",
+    "titulo_original": "Caesarstone shares plunge 61% on report of expected bankruptcy filing",
+    "resumo": "Caesarstone shares plunge 61% on report of expected bankruptcy filing",
+    "fonte": "ALERTA TELEGRAM • Stock Market News",
+    "hora": "15/12 21:01"
+  },
+  {
+    "titulo": "[MACRO] Nasdaq-100 forms ‘death cross’ in worrying sign for tech stocks",
+    "titulo_original": "Nasdaq-100 forms ‘death cross’ in worrying sign for tech stocks",
+    "resumo": "The Nasdaq-100 has tallied its first “death cross” since the April 2025 tariff tantrum, as the stock market’s selloff intensifies.",
+    "fonte": "ALERTA TELEGRAM • MarketWatch.com - Top Stories",
+    "hora": "15/12 20:23"
+  },
+  {
+    "titulo": "[CORPORATE] Micron’s earnings will put a new memory-chip debate on display as downturn fears creep in",
+    "titulo_original": "Micron’s earnings will put a new memory-chip debate on display as downturn fears creep in",
+    "resumo": "Morgan Stanley is staying upbeat on Micron’s stock, though Wall Street’s attitude has soured.",
+    "fonte": "ALERTA TELEGRAM • MarketWatch.com - Top Stories",
+    "hora": "15/12 20:37"
+  },
+  {
+    "titulo": "[MACRO] Fear Keeps Gripping Markets. Stocks Fell Again and The Dow Wiped Its 2026 Gains.",
+    "titulo_original": "Fear Keeps Gripping Markets. Stocks Fell Again and The Dow Wiped Its 2026 Gains.",
+    "resumo": "U.S. stocks fell sharply Tuesday as Nvidia shares lost ground, analysts cut their price targets and hawkish Federal Reserve signals heightened concerns about future rate hikes.",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "15/12 21:03"
+  },
+  {
+    "titulo": "[CORPORATE] Is Tesla Stock a Smart Buy After Its Failed SpaceX Merger?",
+    "titulo_original": "Is Tesla Stock a Smart Buy After Its Failed SpaceX Merger?",
+    "resumo": "Is Tesla stronger as a standalone company?",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "15/12 21:15"
+  },
+  {
     "titulo": "[CORPORATE] Is Broadcom a Smarter AI Chip Bet Than Nvidia Right Now?",
     "titulo_original": "Is Broadcom a Smarter AI Chip Bet Than Nvidia Right Now?",
     "resumo": "Broadcom offers faster AI chip growth and a broader business, but at about twice Nvidia's price for each dollar of expected earnings.",
@@ -173,40 +208,5 @@
     "resumo": "Oracle’s second-quarter results showed investors that the company is executing quickly on building and bringing data centers online",
     "fonte": "ALERTA TELEGRAM • MarketWatch.com - Top Stories",
     "hora": "15/12 00:07"
-  },
-  {
-    "titulo": "[CORPORATE] Nvidia Trades at Just 12 Times Its Run Rate Earnings. Here's What the Market Is Afraid Of.",
-    "titulo_original": "Nvidia Trades at Just 12 Times Its Run Rate Earnings. Here's What the Market Is Afraid Of.",
-    "resumo": "At 12 times run rate earnings, investors are being paid to take on a lot of uncertainty.",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "15/12 00:24"
-  },
-  {
-    "titulo": "[CORPORATE] Cloudflare signs $8.6 billion AI deal, raises revenue forecasts",
-    "titulo_original": "Cloudflare signs $8.6 billion AI deal, raises revenue forecasts",
-    "resumo": "Cloudflare signs $8.6 billion AI deal, raises revenue forecasts",
-    "fonte": "ALERTA TELEGRAM • Stock Market News",
-    "hora": "14/12 22:36"
-  },
-  {
-    "titulo": "[CORPORATE] Electrovaya Inc (ELVA) Q4 2026 Earnings Call Highlights: Record $70. ...",
-    "titulo_original": "Electrovaya Inc (ELVA) Q4 2026 Earnings Call Highlights: Record $70. ...",
-    "resumo": "AI-generated: Electrovaya Inc (ELVA) posted record fiscal 2026 revenue of $70.5 million and 33% gross margin while unveiling a ~290 MW ElvaPulse bid pipeline and $26 million in Janus Electric orders, though Q4",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "14/12 23:20"
-  },
-  {
-    "titulo": "[CORPORATE] Nordson Q4 2026 Earnings Preview",
-    "titulo_original": "Nordson Q4 2026 Earnings Preview",
-    "resumo": "Nordson Q4 2026 Earnings Preview",
-    "fonte": "ALERTA TELEGRAM • Breaking News on Seeking Alpha",
-    "hora": "14/12 22:35"
-  },
-  {
-    "titulo": "[CORPORATE] Worthington Enterprises Q2 2027 Earnings Preview",
-    "titulo_original": "Worthington Enterprises Q2 2027 Earnings Preview",
-    "resumo": "Worthington Enterprises Q2 2027 Earnings Preview",
-    "fonte": "ALERTA TELEGRAM • Breaking News on Seeking Alpha",
-    "hora": "14/12 22:35"
   }
 ]
