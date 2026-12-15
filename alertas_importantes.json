@@ -1,5 +1,26 @@
 [
   {
+    "titulo": "[CORPORATE] MillerKnoll Q2 2027 Earnings Preview",
+    "titulo_original": "MillerKnoll Q2 2027 Earnings Preview",
+    "resumo": "MillerKnoll Q2 2027 Earnings Preview",
+    "fonte": "ALERTA TELEGRAM • Breaking News on Seeking Alpha",
+    "hora": "15/12 22:35"
+  },
+  {
+    "titulo": "[CORPORATE] Lennar Q4 2026 Earnings Preview",
+    "titulo_original": "Lennar Q4 2026 Earnings Preview",
+    "resumo": "Lennar Q4 2026 Earnings Preview",
+    "fonte": "ALERTA TELEGRAM • Breaking News on Seeking Alpha",
+    "hora": "15/12 22:35"
+  },
+  {
+    "titulo": "[CORPORATE] Nvidia stock hits lowest level since May 2025",
+    "titulo_original": "Nvidia stock hits lowest level since May 2025",
+    "resumo": "Yahoo Finance's Deirdre Bosa reports that Nvidia (NVDA) is reportedly behind the $15.7 billion in vendor financing disclosed by Oracle (ORCL) in its latest earnings, while its stock hits its lowest close since May 2025 and slips to fourth in market cap.",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "15/12 21:58"
+  },
+  {
     "titulo": "[CORPORATE] Caesarstone shares plunge 61% on report of expected bankruptcy filing",
     "titulo_original": "Caesarstone shares plunge 61% on report of expected bankruptcy filing",
     "resumo": "Caesarstone shares plunge 61% on report of expected bankruptcy filing",
@@ -187,26 +208,5 @@
     "resumo": "RCI Hospitality targets $75M in free cash flow and 7.5M shares by fiscal 2029 as it keeps 40%/60% capital allocation plan",
     "fonte": "ALERTA TELEGRAM • Breaking News on Seeking Alpha",
     "hora": "15/12 04:15"
-  },
-  {
-    "titulo": "[CORPORATE] Google and Meta Still Need Oracle’s GPUs: Oracle Co-CEO Says ‘Sharing That Kind of Buffer’ Beats Building for Peak Demand",
-    "titulo_original": "Google and Meta Still Need Oracle’s GPUs: Oracle Co-CEO Says ‘Sharing That Kind of Buffer’ Beats Building for Peak Demand",
-    "resumo": "View more earnings on ORCL Oracle Corp. (NYSE:ORCL) said Monday artificial intelligence demand is higher than it has ever seen, with Alphabet Inc.‘s (NASDAQ:GOOG) (NASDAQ:GOOGL) Google and Meta Platforms Inc. (NASDAQ:META) among key customers behind $42 billion of new cloud infrastructure contracts signed. Sharing the Buffer Asked on the second-quarter earnings call why Google and Meta keep signing large contracts with Oracle when both have capacity buildouts of their own, co-CEO Clay Magouyrk s",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "15/12 03:05"
-  },
-  {
-    "titulo": "[CORPORATE] Kestra targets $143M fiscal 2027 revenue as it plans FDA filing for ASSURE pacing capability",
-    "titulo_original": "Kestra targets $143M fiscal 2027 revenue as it plans FDA filing for ASSURE pacing capability",
-    "resumo": "Kestra targets $143M fiscal 2027 revenue as it plans FDA filing for ASSURE pacing capability",
-    "fonte": "ALERTA TELEGRAM • Breaking News on Seeking Alpha",
-    "hora": "15/12 02:05"
-  },
-  {
-    "titulo": "[CORPORATE] Why Oracle’s earnings beat could bring good news for the AI trade",
-    "titulo_original": "Why Oracle’s earnings beat could bring good news for the AI trade",
-    "resumo": "Oracle’s second-quarter results showed investors that the company is executing quickly on building and bringing data centers online",
-    "fonte": "ALERTA TELEGRAM • MarketWatch.com - Top Stories",
-    "hora": "15/12 00:07"
   }
 ]
