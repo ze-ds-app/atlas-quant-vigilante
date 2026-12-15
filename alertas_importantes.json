@@ -1,5 +1,33 @@
 [
   {
+    "titulo": "[MACRO] Europe indexes slip as investors brace for central bank interest rate decisions",
+    "titulo_original": "Europe indexes slip as investors brace for central bank interest rate decisions",
+    "resumo": "Europe indexes slip as investors brace for central bank interest rate decisions",
+    "fonte": "ALERTA TELEGRAM • Breaking News on Seeking Alpha",
+    "hora": "15/12 08:45"
+  },
+  {
+    "titulo": "[CORPORATE] Oracle stock jumps as Q2 earnings and revenue beat estimates",
+    "titulo_original": "Oracle stock jumps as Q2 earnings and revenue beat estimates",
+    "resumo": "Oracle stock jumps as Q2 earnings and revenue beat estimates",
+    "fonte": "ALERTA TELEGRAM • Stock Market News",
+    "hora": "15/12 09:24"
+  },
+  {
+    "titulo": "[CORPORATE] A winning European hedge fund shares its top five stock picks — and the high-flying pharma it’s betting against",
+    "titulo_original": "A winning European hedge fund shares its top five stock picks — and the high-flying pharma it’s betting against",
+    "resumo": "This fund manager will avoid sectors whose revenues are determined by externalities — and bet against the stocks his firm has researched on the long side.",
+    "fonte": "ALERTA TELEGRAM • MarketWatch.com - Top Stories",
+    "hora": "15/12 08:51"
+  },
+  {
+    "titulo": "[CORPORATE] Anthropic vs. Nvidia: Which Is the Better AI Stock to Own for the Next 5 Years?",
+    "titulo_original": "Anthropic vs. Nvidia: Which Is the Better AI Stock to Own for the Next 5 Years?",
+    "resumo": "Anthropic's IPO is off to a strong start, but its five-year case rests on more unknowns than Nvidia's.",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "15/12 09:20"
+  },
+  {
     "titulo": "[CORPORATE] DEFSEC Technologies reports Q4 results",
     "titulo_original": "DEFSEC Technologies reports Q4 results",
     "resumo": "DEFSEC Technologies reports Q4 results",
@@ -180,33 +208,5 @@
     "resumo": "Tesla stock rose after China joined its self-driving subscription list. See if Tuesday's EU vote can keep the rally alive.",
     "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
     "hora": "14/12 18:35"
-  },
-  {
-    "titulo": "[MACRO] TSX drops as tech rebound stifled, Fed rate fears overshadow soft Canadian CPI",
-    "titulo_original": "TSX drops as tech rebound stifled, Fed rate fears overshadow soft Canadian CPI",
-    "resumo": "TSX drops as tech rebound stifled, Fed rate fears overshadow soft Canadian CPI",
-    "fonte": "ALERTA TELEGRAM • Stock Market News",
-    "hora": "14/12 17:34"
-  },
-  {
-    "titulo": "[CORPORATE] Musk: “Access Your Grok Bots From Your Tesla!” The Merger Is Dead. So What Does Tesla Get Out of It?",
-    "titulo_original": "Musk: “Access Your Grok Bots From Your Tesla!” The Merger Is Dead. So What Does Tesla Get Out of It?",
-    "resumo": "Key TakeawaysTesla owners can now use SpaceX’s Grok Bots from their cars, a week after the two companies ended merger talks. With the merger dead, Tesla is opening its cars to a SpaceX product while owning less than 1% of SpaceX.",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "14/12 17:20"
-  },
-  {
-    "titulo": "[CORPORATE] Stock Market Midday, Dec. 14: Markets Edge Higher as Tech Steadies, Oracle Gains Ahead of Earnings",
-    "titulo_original": "Stock Market Midday, Dec. 14: Markets Edge Higher as Tech Steadies, Oracle Gains Ahead of Earnings",
-    "resumo": "On Dec. 14, 2026, there are signs of recovery for the S&amp;P 500 and Nasdaq, though caution prevails.",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "14/12 17:34"
-  },
-  {
-    "titulo": "[CORPORATE] ‘That Elon Guy Is Really Difficult to Deal With,’ Says Elon Musk. Tesla Just Gained 5% a Week After SpaceX Merger Talks Collapsed",
-    "titulo_original": "‘That Elon Guy Is Really Difficult to Deal With,’ Says Elon Musk. Tesla Just Gained 5% a Week After SpaceX Merger Talks Collapsed",
-    "resumo": "Musk joked about his own difficulty after the SpaceX talks died, yet Wall Street is suddenly buying Tesla anyway. What did investors lose with the merger premium, and what must the automaker now prove on its own?",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "14/12 15:53"
   }
 ]
