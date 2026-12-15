@@ -1,5 +1,19 @@
 [
   {
+    "titulo": "[MACRO] Stocks are in correction. A recession signal is close.",
+    "titulo_original": "Stocks are in correction. A recession signal is close.",
+    "resumo": "The rebound for stocks is on a slippery slope, plus Oracle results, why the Fed will look past cheaper oil and more.",
+    "fonte": "ALERTA TELEGRAM • MarketWatch.com - Top Stories",
+    "hora": "15/12 12:31"
+  },
+  {
+    "titulo": "[CORPORATE] Below $130 a Share, Nvidia Trades at “Less Than 10 Times Next Year’s” Earnings. What’s Priced In?",
+    "titulo_original": "Below $130 a Share, Nvidia Trades at “Less Than 10 Times Next Year’s” Earnings. What’s Priced In?",
+    "resumo": "Key TakeawaysAt about $124 a share, Nvidia trades under 9x the earnings analysts expect over the next 12 months, against a five-year average of 35x. Analysts still expect Nvidia’s earnings per share to rise 72% in the fiscal year ending January 2028, even as Evercore ISI and BofA Securities cut their price targets on Dec.",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "15/12 12:22"
+  },
+  {
     "titulo": "[MACRO] European shares fall on fresh AI headwinds from Oracle earnings; ECB awaited",
     "titulo_original": "European shares fall on fresh AI headwinds from Oracle earnings; ECB awaited",
     "resumo": "European shares fall on fresh AI headwinds from Oracle earnings; ECB awaited",
@@ -194,19 +208,5 @@
     "resumo": "Canadian yields fall as traders pick up bonds after better-than-expected CPI data",
     "fonte": "ALERTA TELEGRAM • Stock Market News",
     "hora": "14/12 19:53"
-  },
-  {
-    "titulo": "[CORPORATE] Tesla Soars 5% on FSD Expansion: Musk Says AI4 Cars Are “Capable of Being a Robotaxi”",
-    "titulo_original": "Tesla Soars 5% on FSD Expansion: Musk Says AI4 Cars Are “Capable of Being a Robotaxi”",
-    "resumo": "Key TakeawaysTesla rose 5% today after adding four Latin American countries to its FSD rollout and China to its list of FSD subscription markets. A shrinking car margin makes monthly software fees the revenue Tesla needs most.",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "14/12 19:46"
-  },
-  {
-    "titulo": "[MACRO] Cathie Wood’s ARK Bought $11 Million of AMD Last Week While Selling NVIDIA. AMD Stock Has Sunk 25% in a Month Despite a 94% Gain This Year",
-    "titulo_original": "Cathie Wood’s ARK Bought $11 Million of AMD Last Week While Selling NVIDIA. AMD Stock Has Sunk 25% in a Month Despite a 94% Gain This Year",
-    "resumo": "Cathie Wood's ARK made a pointed swap in AI chips just as the whole sector buckled. Was it a contrarian bet on AMD's Helios ramp, or a mistake the rate hikes and financing fears will punish?",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "14/12 19:57"
   }
 ]
