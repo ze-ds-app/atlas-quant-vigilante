@@ -1,5 +1,19 @@
 [
   {
+    "titulo": "[CORPORATE] OpenAI Is Reportedly Missing Its Q4 Targets. That’s a Bigger Problem for Cerebras Than for Nvidia",
+    "titulo_original": "OpenAI Is Reportedly Missing Its Q4 Targets. That’s a Bigger Problem for Cerebras Than for Nvidia",
+    "resumo": "Key TakeawaysOpenAI reportedly fell short of its fourth-quarter revenue targets in November, and its enterprise revenue grew just 1% from October. Cerebras has far more riding on OpenAI than Nvidia does: OpenAI made up 34% of its third-quarter revenue.",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "15/12 15:38"
+  },
+  {
+    "titulo": "[CORPORATE] Cathie Wood Keeps Selling Nvidia Stock -- The AI Chip Giant Is Near 52-Week Low",
+    "titulo_original": "Cathie Wood Keeps Selling Nvidia Stock -- The AI Chip Giant Is Near 52-Week Low",
+    "resumo": "Cathie Wood Dumps Another $5.26 Million in Nvidia Stock",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "15/12 15:50"
+  },
+  {
     "titulo": "[CORPORATE] NVIDIA’s Earnings Aren’t the Problem—It’s the Growing Cost of Lost Trust",
     "titulo_original": "NVIDIA’s Earnings Aren’t the Problem—It’s the Growing Cost of Lost Trust",
     "resumo": "NVIDIA filed a delayed 10-Q citing internal control weaknesses and possible export violations, even as Q3 revenue hit $115.8 billion. Analysts cut price targets amid governance concerns and export control risks.",
@@ -194,19 +208,5 @@
     "resumo": "Dow Jones Futures: The S&amp;P 500, Nasdaq and Nvidia stock sold off Monday, while Anthropic, SpaceX and Tesla rallied.",
     "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
     "hora": "14/12 22:06"
-  },
-  {
-    "titulo": "[CORPORATE] Stock Market Today, Dec. 14: S&P 500 Sinks 1% as Oracle Earnings Raise the Stakes for Micron and the AI Trade",
-    "titulo_original": "Stock Market Today, Dec. 14: S&P 500 Sinks 1% as Oracle Earnings Raise the Stakes for Micron and the AI Trade",
-    "resumo": "Wall Street faced renewed selling pressure Monday as investors assessed whether strong AI demand can support lofty valuations and continued infrastructure spending.",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "14/12 22:14"
-  },
-  {
-    "titulo": "[CORPORATE] Oracle forecasts third-quarter revenue above estimates on AI cloud demand",
-    "titulo_original": "Oracle forecasts third-quarter revenue above estimates on AI cloud demand",
-    "resumo": "Oracle forecasts third-quarter revenue above estimates on AI cloud demand",
-    "fonte": "ALERTA TELEGRAM • Stock Market News",
-    "hora": "14/12 21:13"
   }
 ]
