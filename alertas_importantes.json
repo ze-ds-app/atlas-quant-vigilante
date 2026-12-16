@@ -1,5 +1,40 @@
 [
   {
+    "titulo": "[CORPORATE] Carlsberg’s India unit draws SBI, Blackrock as investors in $119.7 million IPO anchor book",
+    "titulo_original": "Carlsberg’s India unit draws SBI, Blackrock as investors in $119.7 million IPO anchor book",
+    "resumo": "Carlsberg’s India unit draws SBI, Blackrock as investors in $119.7 million IPO anchor book",
+    "fonte": "ALERTA TELEGRAM • Stock Market News",
+    "hora": "16/12 17:55"
+  },
+  {
+    "titulo": "[CORPORATE] Jabil Inc. Q1 2027 Earnings Call Summary",
+    "titulo_original": "Jabil Inc. Q1 2027 Earnings Call Summary",
+    "resumo": "Moby summary of Jabil Inc.'s Q1 2027 earnings call",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "16/12 18:00"
+  },
+  {
+    "titulo": "[MACRO] Why Bitcoin Is Down Again",
+    "titulo_original": "Why Bitcoin Is Down Again",
+    "resumo": "Spot bitcoin ETFs for a fourth straight day, while the Fed keeps talking about more rate hikes.",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "16/12 18:11"
+  },
+  {
+    "titulo": "[CORPORATE] Why Apple's $8.5 Billion Deal Matters for Micron",
+    "titulo_original": "Why Apple's $8.5 Billion Deal Matters for Micron",
+    "resumo": "Micron reports earnings Thursday, and long-term customer agreements are what investors should listen for.",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "16/12 18:14"
+  },
+  {
+    "titulo": "[CORPORATE] Micron stock surges on expanded deal with Apple ahead of highly anticipated earnings",
+    "titulo_original": "Micron stock surges on expanded deal with Apple ahead of highly anticipated earnings",
+    "resumo": "Micron shares jumped ahead of tomorrow's earnings report as the memory chipmaker also announced a new deal with Apple.",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "16/12 18:06"
+  },
+  {
     "titulo": "[MACRO] Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry",
     "titulo_original": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry",
     "resumo": "Two bank ETFs fell for 12 straight sessions through Tuesday’s close as investors weighed a flattening Treasury yield curve and cybersecurity risks.",
@@ -173,40 +208,5 @@
     "resumo": "Morningstar cites wide competitive advantages, attractive valuations and earnings potential.",
     "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
     "hora": "16/12 06:03"
-  },
-  {
-    "titulo": "[CORPORATE] Home Bancorp sets new stock buyback plan",
-    "titulo_original": "Home Bancorp sets new stock buyback plan",
-    "resumo": "Home Bancorp sets new stock buyback plan",
-    "fonte": "ALERTA TELEGRAM • Breaking News on Seeking Alpha",
-    "hora": "16/12 06:01"
-  },
-  {
-    "titulo": "[CORPORATE] Merifund Capital Management Monitors NSA Post-Quantum Guidance",
-    "titulo_original": "Merifund Capital Management Monitors NSA Post-Quantum Guidance",
-    "resumo": "Eight leading technology companies back a National Security Agency push to accelerate post-quantum cryptography migration after artificial intelligence discoveries, leaving financial institutions facing quantum-safe deadlinesSINGAPORE, SG / ACCESS Newswire / December 16, 2026 / Eight of the world's foremost technology companies, including Amazon, Google, Anthropic and Microsoft, are urging organisations to accelerate the move to post-quantum cryptography. Their joint statement follows National S",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "16/12 05:40"
-  },
-  {
-    "titulo": "[CORPORATE] Japan Tobacco shares fall on report of Imperial Brands rejecting takeover bid",
-    "titulo_original": "Japan Tobacco shares fall on report of Imperial Brands rejecting takeover bid",
-    "resumo": "Japan Tobacco shares fall on report of Imperial Brands rejecting takeover bid",
-    "fonte": "ALERTA TELEGRAM • Stock Market News",
-    "hora": "16/12 04:54"
-  },
-  {
-    "titulo": "[MACRO] Dow, S&P 500, Nasdaq Futures Climb Overnight After Steep Market Loss On Oil Plunge — SPY, NVDA, QQQ, ANT In Focus",
-    "titulo_original": "Dow, S&P 500, Nasdaq Futures Climb Overnight After Steep Market Loss On Oil Plunge — SPY, NVDA, QQQ, ANT In Focus",
-    "resumo": "Broader concerns around technology names persisted early this week, even as Nvidia shares plunged to a 20-month low.",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "16/12 04:50"
-  },
-  {
-    "titulo": "[CORPORATE] U.S. Commerce Sec Lutnick defends Nvidia chips enforcement ahead of Senate hearing",
-    "titulo_original": "U.S. Commerce Sec Lutnick defends Nvidia chips enforcement ahead of Senate hearing",
-    "resumo": "U.S. Commerce Sec Lutnick defends Nvidia chips enforcement ahead of Senate hearing",
-    "fonte": "ALERTA TELEGRAM • Stock Market News",
-    "hora": "16/12 04:23"
   }
 ]
