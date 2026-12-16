@@ -1,5 +1,12 @@
 [
   {
+    "titulo": "[CORPORATE] Gerresheimer shares rise 5% on private equity takeover interest",
+    "titulo_original": "Gerresheimer shares rise 5% on private equity takeover interest",
+    "resumo": "Gerresheimer shares rise 5% on private equity takeover interest",
+    "fonte": "ALERTA TELEGRAM • Stock Market News",
+    "hora": "16/12 07:01"
+  },
+  {
     "titulo": "[CORPORATE] MSFT, GOOGL, CAT, MDLZ, BAC, SCHW: Analyst Says Wall Street Is Overlooking These 6 Discounted Blue-Chip Giants For 2027",
     "titulo_original": "MSFT, GOOGL, CAT, MDLZ, BAC, SCHW: Analyst Says Wall Street Is Overlooking These 6 Discounted Blue-Chip Giants For 2027",
     "resumo": "Morningstar cites wide competitive advantages, attractive valuations and earnings potential.",
@@ -201,12 +208,5 @@
     "resumo": "Cathie Wood Dumps Another $5.26 Million in Nvidia Stock",
     "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
     "hora": "15/12 15:50"
-  },
-  {
-    "titulo": "[CORPORATE] NVIDIA’s Earnings Aren’t the Problem—It’s the Growing Cost of Lost Trust",
-    "titulo_original": "NVIDIA’s Earnings Aren’t the Problem—It’s the Growing Cost of Lost Trust",
-    "resumo": "NVIDIA filed a delayed 10-Q citing internal control weaknesses and possible export violations, even as Q3 revenue hit $115.8 billion. Analysts cut price targets amid governance concerns and export control risks.",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "15/12 14:20"
   }
 ]
