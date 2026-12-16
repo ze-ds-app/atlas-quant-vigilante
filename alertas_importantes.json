@@ -1,5 +1,33 @@
 [
   {
+    "titulo": "[MACRO] Canadian yields rise amid elevated Fed rate hike odds, move into stocks",
+    "titulo_original": "Canadian yields rise amid elevated Fed rate hike odds, move into stocks",
+    "resumo": "Canadian yields rise amid elevated Fed rate hike odds, move into stocks",
+    "fonte": "ALERTA TELEGRAM • Stock Market News",
+    "hora": "16/12 19:37"
+  },
+  {
+    "titulo": "[CORPORATE] Novo Nordisk Shares Surge on New Obesity Drug Results",
+    "titulo_original": "Novo Nordisk Shares Surge on New Obesity Drug Results",
+    "resumo": "Novo Nordisk shares rose sharply after the Danish pharmaceutical giant said an experimental weight-loss shot helped patients lose 22% of their body weight in a clinical trial.",
+    "fonte": "ALERTA TELEGRAM • WSJ.com: US Business",
+    "hora": "24/01 16:52"
+  },
+  {
+    "titulo": "[CORPORATE] Musk: AI Builders With No Investment-Grade Rating or Other Income Have “Little Hope.” Alphabet’s Cash Flow Is a Moat",
+    "titulo_original": "Musk: AI Builders With No Investment-Grade Rating or Other Income Have “Little Hope.” Alphabet’s Cash Flow Is a Moat",
+    "resumo": "Key TakeawaysSocial Capital CEO Chamath Palihapitiya said on All-In that AI builders other than Meta and Google will “pay massively through their nose” as borrowing costs rise, summing up Elon Musk’s posts on X. Alphabet’s huge operating cash flow keeps its new debt cheap to carry, which puts it on the safe side of the AI debt squeeze.",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "16/12 19:40"
+  },
+  {
+    "titulo": "[CORPORATE] S&P Tech Is “Supposed to Grow 44%” in Earnings Next Year, per CNBC’s Closing Bell. Can Nvidia, Microsoft Deliver?",
+    "titulo_original": "S&P Tech Is “Supposed to Grow 44%” in Earnings Next Year, per CNBC’s Closing Bell. Can Nvidia, Microsoft Deliver?",
+    "resumo": "Key TakeawaysThe bottom-up consensus has S&amp;P 500 tech earnings growing 44% next year, a guest on CNBC’s Closing Bell said last week. Most of that growth has to come from Nvidia, whose consensus EPS rises 72% in its fiscal year ending January 2028.",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "16/12 19:47"
+  },
+  {
     "titulo": "[CORPORATE] Google agrees to $1B settlement with FTC over COPPA violation",
     "titulo_original": "Google agrees to $1B settlement with FTC over COPPA violation",
     "resumo": "Google agrees to $1B settlement with FTC over COPPA violation",
@@ -180,33 +208,5 @@
     "resumo": "European indexes retreat ahead of ECB policy decision",
     "fonte": "ALERTA TELEGRAM • Breaking News on Seeking Alpha",
     "hora": "16/12 09:09"
-  },
-  {
-    "titulo": "[CORPORATE] EU court sides with Nvidia in Run:ai antitrust challenge",
-    "titulo_original": "EU court sides with Nvidia in Run:ai antitrust challenge",
-    "resumo": "EU court sides with Nvidia in Run:ai antitrust challenge",
-    "fonte": "ALERTA TELEGRAM • Stock Market News",
-    "hora": "16/12 08:41"
-  },
-  {
-    "titulo": "[CORPORATE] Forvia lowers margin guidance on elevated German unit costs, shares tumble",
-    "titulo_original": "Forvia lowers margin guidance on elevated German unit costs, shares tumble",
-    "resumo": "Forvia lowers margin guidance on elevated German unit costs, shares tumble",
-    "fonte": "ALERTA TELEGRAM • Stock Market News",
-    "hora": "16/12 09:00"
-  },
-  {
-    "titulo": "[MACRO] Did New York Fed President John Williams just tip the central bank’s hand? Goldman Sachs thinks so.",
-    "titulo_original": "Did New York Fed President John Williams just tip the central bank’s hand? Goldman Sachs thinks so.",
-    "resumo": "The Goldman Sachs economics team stood nearly alone among its Wall Street rivals in insisting the Federal Reserve would raise interest rates just once more next year, even as the central bank’s own members projected two or possibly three more increases next year.",
-    "fonte": "ALERTA TELEGRAM • MarketWatch.com - Top Stories",
-    "hora": "16/12 09:23"
-  },
-  {
-    "titulo": "[CORPORATE] NVDA, AVGO, MU, AMD Jump Overnight: China Reportedly Says Trump Is Open To More Chip Exports — Nvidia Misses BofA’s Top 5 For 2027",
-    "titulo_original": "NVDA, AVGO, MU, AMD Jump Overnight: China Reportedly Says Trump Is Open To More Chip Exports — Nvidia Misses BofA’s Top 5 For 2027",
-    "resumo": "Micron made BofA’s top five alongside Marvell, Coherent and Synopsys despite a price target cut ahead of Thursday’s earnings.",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "16/12 07:44"
   }
 ]
