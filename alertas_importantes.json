@@ -1,5 +1,12 @@
 [
   {
+    "titulo": "[MACRO] 'Not crawl under your desk' situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb",
+    "titulo_original": "'Not crawl under your desk' situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb",
+    "resumo": "Janus Henderson Investors' Michael Contopoulos warns a dilemma may be unfolding for the Federal Reserve.",
+    "fonte": "ALERTA TELEGRAM • Finance",
+    "hora": "12/12 18:00"
+  },
+  {
     "titulo": "[MACRO] U.S. stock futures fall as rate hike fears, tech losses batter Wall St",
     "titulo_original": "U.S. stock futures fall as rate hike fears, tech losses batter Wall St",
     "resumo": "U.S. stock futures fall as rate hike fears, tech losses batter Wall St",
@@ -201,12 +208,5 @@
     "resumo": "Europe indexes slip as investors brace for central bank interest rate decisions",
     "fonte": "ALERTA TELEGRAM • Breaking News on Seeking Alpha",
     "hora": "15/12 08:45"
-  },
-  {
-    "titulo": "[CORPORATE] Oracle stock jumps as Q2 earnings and revenue beat estimates",
-    "titulo_original": "Oracle stock jumps as Q2 earnings and revenue beat estimates",
-    "resumo": "Oracle stock jumps as Q2 earnings and revenue beat estimates",
-    "fonte": "ALERTA TELEGRAM • Stock Market News",
-    "hora": "15/12 09:24"
   }
 ]
