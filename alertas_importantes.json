@@ -1,5 +1,26 @@
 [
   {
+    "titulo": "[MACRO] U.S. stock futures fall as rate hike fears, tech losses batter Wall St",
+    "titulo_original": "U.S. stock futures fall as rate hike fears, tech losses batter Wall St",
+    "resumo": "U.S. stock futures fall as rate hike fears, tech losses batter Wall St",
+    "fonte": "ALERTA TELEGRAM • Stock Market News",
+    "hora": "16/12 01:15"
+  },
+  {
+    "titulo": "[CORPORATE] Novo Nordisk Shares Surge on New Obesity Drug Results",
+    "titulo_original": "Novo Nordisk Shares Surge on New Obesity Drug Results",
+    "resumo": "Novo Nordisk shares rose sharply after the Danish pharmaceutical giant said an experimental weight-loss shot helped patients lose 22% of their body weight in a clinical trial.",
+    "fonte": "ALERTA TELEGRAM • WSJ.com: US Business",
+    "hora": "24/01 16:52"
+  },
+  {
+    "titulo": "[CORPORATE] The SpaceX and Tesla Merger Is No More. Which Is the Better Buy for 2027?",
+    "titulo_original": "The SpaceX and Tesla Merger Is No More. Which Is the Better Buy for 2027?",
+    "resumo": "The stock movement after the merger deal fell apart gives investors insight into which is the better buy.",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "16/12 01:11"
+  },
+  {
     "titulo": "[CORPORATE] LIS Technologies prices IPO at $6 per share on Nasdaq",
     "titulo_original": "LIS Technologies prices IPO at $6 per share on Nasdaq",
     "resumo": "LIS Technologies prices IPO at $6 per share on Nasdaq",
@@ -187,26 +208,5 @@
     "resumo": "Oracle stock jumps as Q2 earnings and revenue beat estimates",
     "fonte": "ALERTA TELEGRAM • Stock Market News",
     "hora": "15/12 09:24"
-  },
-  {
-    "titulo": "[CORPORATE] A winning European hedge fund shares its top five stock picks — and the high-flying pharma it’s betting against",
-    "titulo_original": "A winning European hedge fund shares its top five stock picks — and the high-flying pharma it’s betting against",
-    "resumo": "This fund manager will avoid sectors whose revenues are determined by externalities — and bet against the stocks his firm has researched on the long side.",
-    "fonte": "ALERTA TELEGRAM • MarketWatch.com - Top Stories",
-    "hora": "15/12 08:51"
-  },
-  {
-    "titulo": "[CORPORATE] Anthropic vs. Nvidia: Which Is the Better AI Stock to Own for the Next 5 Years?",
-    "titulo_original": "Anthropic vs. Nvidia: Which Is the Better AI Stock to Own for the Next 5 Years?",
-    "resumo": "Anthropic's IPO is off to a strong start, but its five-year case rests on more unknowns than Nvidia's.",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "15/12 09:20"
-  },
-  {
-    "titulo": "[CORPORATE] DEFSEC Technologies reports Q4 results",
-    "titulo_original": "DEFSEC Technologies reports Q4 results",
-    "resumo": "DEFSEC Technologies reports Q4 results",
-    "fonte": "ALERTA TELEGRAM • Breaking News on Seeking Alpha",
-    "hora": "15/12 07:21"
   }
 ]
