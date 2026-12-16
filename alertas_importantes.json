@@ -1,5 +1,12 @@
 [
   {
+    "titulo": "[CORPORATE] LIS Technologies prices IPO at $6 per share on Nasdaq",
+    "titulo_original": "LIS Technologies prices IPO at $6 per share on Nasdaq",
+    "resumo": "LIS Technologies prices IPO at $6 per share on Nasdaq",
+    "fonte": "ALERTA TELEGRAM • Stock Market News",
+    "hora": "16/12 00:31"
+  },
+  {
     "titulo": "[CORPORATE] Amazon, Meta and Netflix Are Mark Mahaney’s “Top Three Picks in Large Cap.” Time to Buy?",
     "titulo_original": "Amazon, Meta and Netflix Are Mark Mahaney’s “Top Three Picks in Large Cap.” Time to Buy?",
     "resumo": "Key TakeawaysEvercore ISI’s Mark Mahaney named Amazon, Meta and Netflix his top three large-cap picks for 2027, calling the setup the most attractive he’s seen since 2023. Alphabet didn’t make his list, even though the stock trades at 19x forward earnings.",
@@ -201,12 +208,5 @@
     "resumo": "DEFSEC Technologies reports Q4 results",
     "fonte": "ALERTA TELEGRAM • Breaking News on Seeking Alpha",
     "hora": "15/12 07:21"
-  },
-  {
-    "titulo": "[CORPORATE] Nscale Reportedly Eyes Arrangements With Google, Nvidia After Delaying IPO Amid Financing Strain",
-    "titulo_original": "Nscale Reportedly Eyes Arrangements With Google, Nvidia After Delaying IPO Amid Financing Strain",
-    "resumo": "Reuters reported that Nscale explored a reverse merger with Ionic Digital.",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "15/12 05:58"
   }
 ]
