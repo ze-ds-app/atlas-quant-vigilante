@@ -1,5 +1,33 @@
 [
   {
+    "titulo": "[CORPORATE] WF Holding announces 1-for-10 reverse stock split",
+    "titulo_original": "WF Holding announces 1-for-10 reverse stock split",
+    "resumo": "WF Holding announces 1-for-10 reverse stock split",
+    "fonte": "ALERTA TELEGRAM • Breaking News on Seeking Alpha",
+    "hora": "16/12 12:53"
+  },
+  {
+    "titulo": "[CORPORATE] Imperial shares rise as investors bet on higher takeover bid",
+    "titulo_original": "Imperial shares rise as investors bet on higher takeover bid",
+    "resumo": "Imperial shares rise as investors bet on higher takeover bid",
+    "fonte": "ALERTA TELEGRAM • Stock Market News",
+    "hora": "16/12 12:24"
+  },
+  {
+    "titulo": "[CORPORATE] Inside the artificial-intelligence money loop: 97% of chip-makers’ revenue is tied to circular deals, new calculations show",
+    "titulo_original": "Inside the artificial-intelligence money loop: 97% of chip-makers’ revenue is tied to circular deals, new calculations show",
+    "resumo": "One analyst has recalculated numbers to show just how cozy those relationship are.",
+    "fonte": "ALERTA TELEGRAM • MarketWatch.com - Top Stories",
+    "hora": "16/12 12:05"
+  },
+  {
+    "titulo": "[CORPORATE] Everyone Is Watching AI. Few Are Noticing How Cheap NVIDIA Has Become",
+    "titulo_original": "Everyone Is Watching AI. Few Are Noticing How Cheap NVIDIA Has Become",
+    "resumo": "Revenue doubled, earnings beat, and yet NVIDIA keeps sinking toward new lows after a CEO ouster, a reinstatement, and federal probes. One analyst model says the market is staring at the wrong thing, and the gap is wider than you might expect.",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "16/12 12:17"
+  },
+  {
     "titulo": "[CORPORATE] EU General Court Rules in Nvidia’s Favour Over Antitrust Review of Run:ai Acquisition",
     "titulo_original": "EU General Court Rules in Nvidia’s Favour Over Antitrust Review of Run:ai Acquisition",
     "resumo": "Nvidia (NASDAQ:NVDA) secured a favourable ruling from the European Union’s General Court on Wednesday in its legal challenge against the European Commission’s antitrust review of its acquisition of artificial intelligence startup Run:ai. The decision was issued by the Luxembourg-based General Court, the European Union’s second-highest court.",
@@ -180,33 +208,5 @@
     "resumo": "MillerKnoll Q2 2027 Earnings Preview",
     "fonte": "ALERTA TELEGRAM • Breaking News on Seeking Alpha",
     "hora": "15/12 22:35"
-  },
-  {
-    "titulo": "[CORPORATE] Lennar Q4 2026 Earnings Preview",
-    "titulo_original": "Lennar Q4 2026 Earnings Preview",
-    "resumo": "Lennar Q4 2026 Earnings Preview",
-    "fonte": "ALERTA TELEGRAM • Breaking News on Seeking Alpha",
-    "hora": "15/12 22:35"
-  },
-  {
-    "titulo": "[CORPORATE] Nvidia stock hits lowest level since May 2025",
-    "titulo_original": "Nvidia stock hits lowest level since May 2025",
-    "resumo": "Yahoo Finance's Deirdre Bosa reports that Nvidia (NVDA) is reportedly behind the $15.7 billion in vendor financing disclosed by Oracle (ORCL) in its latest earnings, while its stock hits its lowest close since May 2025 and slips to fourth in market cap.",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "15/12 21:58"
-  },
-  {
-    "titulo": "[CORPORATE] Caesarstone shares plunge 61% on report of expected bankruptcy filing",
-    "titulo_original": "Caesarstone shares plunge 61% on report of expected bankruptcy filing",
-    "resumo": "Caesarstone shares plunge 61% on report of expected bankruptcy filing",
-    "fonte": "ALERTA TELEGRAM • Stock Market News",
-    "hora": "15/12 21:01"
-  },
-  {
-    "titulo": "[MACRO] Nasdaq-100 forms ‘death cross’ in worrying sign for tech stocks",
-    "titulo_original": "Nasdaq-100 forms ‘death cross’ in worrying sign for tech stocks",
-    "resumo": "The Nasdaq-100 has tallied its first “death cross” since the April 2025 tariff tantrum, as the stock market’s selloff intensifies.",
-    "fonte": "ALERTA TELEGRAM • MarketWatch.com - Top Stories",
-    "hora": "15/12 20:23"
   }
 ]
