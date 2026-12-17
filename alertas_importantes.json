@@ -1,5 +1,82 @@
 [
   {
+    "titulo": "[CORPORATE] FuelCell Energy expects Q1 2027 revenue $20M-$24M while reevaluating Q4 2027 adjusted EBITDA target",
+    "titulo_original": "FuelCell Energy expects Q1 2027 revenue $20M-$24M while reevaluating Q4 2027 adjusted EBITDA target",
+    "resumo": "FuelCell Energy expects Q1 2027 revenue $20M-$24M while reevaluating Q4 2027 adjusted EBITDA target",
+    "fonte": "ALERTA TELEGRAM • Breaking News on Seeking Alpha",
+    "hora": "17/12 22:01"
+  },
+  {
+    "titulo": "[CORPORATE] Enghouse Systems Q4 GAAP EPS of $0.34, revenue of $112.58M",
+    "titulo_original": "Enghouse Systems Q4 GAAP EPS of $0.34, revenue of $112.58M",
+    "resumo": "Enghouse Systems Q4 GAAP EPS of $0.34, revenue of $112.58M",
+    "fonte": "ALERTA TELEGRAM • Breaking News on Seeking Alpha",
+    "hora": "17/12 22:04"
+  },
+  {
+    "titulo": "[CORPORATE] Altius Minerals increases share buyback authorization to 2.35M shares",
+    "titulo_original": "Altius Minerals increases share buyback authorization to 2.35M shares",
+    "resumo": "Altius Minerals increases share buyback authorization to 2.35M shares",
+    "fonte": "ALERTA TELEGRAM • Breaking News on Seeking Alpha",
+    "hora": "17/12 22:17"
+  },
+  {
+    "titulo": "[CORPORATE] Spinnova delays U.S. IPO and Nasdaq dual listing to early 2027",
+    "titulo_original": "Spinnova delays U.S. IPO and Nasdaq dual listing to early 2027",
+    "resumo": "Spinnova delays U.S. IPO and Nasdaq dual listing to early 2027",
+    "fonte": "ALERTA TELEGRAM • Stock Market News",
+    "hora": "17/12 22:11"
+  },
+  {
+    "titulo": "[CORPORATE] CarMax, Inc. Q3 2027 Earnings Call Summary",
+    "titulo_original": "CarMax, Inc. Q3 2027 Earnings Call Summary",
+    "resumo": "Moby summary of CarMax, Inc.'s Q3 2027 earnings call",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "17/12 21:55"
+  },
+  {
+    "titulo": "[CORPORATE] General Mills, Inc. Q2 2027 Earnings Call Summary",
+    "titulo_original": "General Mills, Inc. Q2 2027 Earnings Call Summary",
+    "resumo": "Moby summary of General Mills, Inc.'s Q2 2027 earnings call",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "17/12 21:55"
+  },
+  {
+    "titulo": "[CORPORATE] FactSet Research Systems Inc. Q1 2027 Earnings Call Summary",
+    "titulo_original": "FactSet Research Systems Inc. Q1 2027 Earnings Call Summary",
+    "resumo": "Moby summary of FactSet Research Systems Inc.'s Q1 2027 earnings call",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "17/12 21:56"
+  },
+  {
+    "titulo": "[CORPORATE] Optical Cable Corporation Q4 2026 Earnings Call Summary",
+    "titulo_original": "Optical Cable Corporation Q4 2026 Earnings Call Summary",
+    "resumo": "Moby summary of Optical Cable Corporation's Q4 2026 earnings call",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "17/12 21:56"
+  },
+  {
+    "titulo": "[CORPORATE] Warren Buffett Held American Express Stock for Decades. Is It a Buy at Its Lowest Price Since June 2025?",
+    "titulo_original": "Warren Buffett Held American Express Stock for Decades. Is It a Buy at Its Lowest Price Since June 2025?",
+    "resumo": "The dividend growth and buybacks Buffett wrote about are still intact after the stock's drop of about 25%.",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "17/12 21:57"
+  },
+  {
+    "titulo": "[CORPORATE] Stock Market Today, Dec. 17: Nvidia Jumps on Renewed AI-Chip Demand Ahead of Micron Earnings",
+    "titulo_original": "Stock Market Today, Dec. 17: Nvidia Jumps on Renewed AI-Chip Demand Ahead of Micron Earnings",
+    "resumo": "Today, Dec. 17, 2026, Nvidia's rally gathered steam as traders bet on sustained AI-chip buying amid reports of an Anthropic deal.",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "17/12 22:06"
+  },
+  {
+    "titulo": "[CORPORATE] Cisco's Jeetu Patel explains Nvidia's plan to rent chips abroad",
+    "titulo_original": "Cisco's Jeetu Patel explains Nvidia's plan to rent chips abroad",
+    "resumo": "Jeetu Patel, Cisco (CSCO) President and Chief Product Officer, joins Yahoo Finance's Deirdre Bosa to break down Nvidia's (NVDA) new revenue-sharing model, arguing it is a smart way to ease data center financing worries and avoid depressing compute prices.",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "17/12 22:10"
+  },
+  {
     "titulo": "[CORPORATE] Nike's China woes persist, but investors find a silver lining in EPS, reaffirmed guidance",
     "titulo_original": "Nike's China woes persist, but investors find a silver lining in EPS, reaffirmed guidance",
     "resumo": "Nike's China woes persist, but investors find a silver lining in EPS, reaffirmed guidance",
@@ -131,82 +208,5 @@
     "resumo": "Nvidia considers revenue sharing with cloud firms under its new GPU leasing plan: report",
     "fonte": "ALERTA TELEGRAM • Breaking News on Seeking Alpha",
     "hora": "17/12 19:09"
-  },
-  {
-    "titulo": "[CORPORATE] Market Chatter: Nvidia Proposing New Revenue-Sharing Model With Cloud Providers",
-    "titulo_original": "Market Chatter: Nvidia Proposing New Revenue-Sharing Model With Cloud Providers",
-    "resumo": "Nvidia (NVDA) has started proposing a new business model under which it will retain ownership of dat",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "17/12 18:53"
-  },
-  {
-    "titulo": "[CORPORATE] Cathie Wood Sells $1.4M in Nvidia Stock; Trims Meta, Palantir, and Amazon",
-    "titulo_original": "Cathie Wood Sells $1.4M in Nvidia Stock; Trims Meta, Palantir, and Amazon",
-    "resumo": "On Wednesday, Cathie Wood’s ARK Invest sold shares of Nvidia (NVDA), Meta Platforms (META), Palantir Technologies (PLTR) and Amazon.com (AMZN). The largest transaction of the day was on the buying side. According to ARK’s daily-trade disclosure, the fund bought 1,121,299 shares of biotech company Absci (ABSI), worth approximately $7.69 million. The shares were added through the ARK Innovation ETF (ARKK) and ARK Genomic Revolution ETF (ARKG). Wood Keeps Selling Nvidia Stock On December 16, ARK In",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "17/12 19:00"
-  },
-  {
-    "titulo": "[CORPORATE] Nvidia mulls rev-sharing for non-US data centers to avoid chip diversions",
-    "titulo_original": "Nvidia mulls rev-sharing for non-US data centers to avoid chip diversions",
-    "resumo": "Investing.com -- Nvidia has begun presenting pricing terms for a new business model in which it would retain ownership of data center servers outside the United States and share revenue with cloud computing companies, according to a Bloomberg report Thursday.",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "17/12 19:21"
-  },
-  {
-    "titulo": "[CORPORATE] Meta Has 55 Buy Ratings and Just One Sell, and It’s Up 10% in a Month. Here’s What Wall Street Expects",
-    "titulo_original": "Meta Has 55 Buy Ratings and Just One Sell, and It’s Up 10% in a Month. Here’s What Wall Street Expects",
-    "resumo": "A $9.89B legal settlement dragged down Meta's earnings, yet the ad business underneath kept accelerating. Free cash flow has turned negative, though, and the AI buildout keeps getting pricier. Can the ad engine keep paying the bills?",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "17/12 18:33"
-  },
-  {
-    "titulo": "[CORPORATE] Tesla Rises 4% as AI Rally Lifts Nasdaq Ahead of Micron Earnings",
-    "titulo_original": "Tesla Rises 4% as AI Rally Lifts Nasdaq Ahead of Micron Earnings",
-    "resumo": "Key TakeawaysTesla shares rose 4% this morning with no news from the company, as an AI rally lifted the Nasdaq ahead of Micron’s earnings after today’s close. Sandisk and Applied Digital rose with it, after a report that Anthropic is in talks to raise about $17 billion for Nvidia chips.",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "17/12 18:33"
-  },
-  {
-    "titulo": "[CORPORATE] Billionaire Patrick Drahi to lose control of Optimum Communications in bankruptcy",
-    "titulo_original": "Billionaire Patrick Drahi to lose control of Optimum Communications in bankruptcy",
-    "resumo": "Billionaire Patrick Drahi to lose control of Optimum Communications in bankruptcy",
-    "fonte": "ALERTA TELEGRAM • Stock Market News",
-    "hora": "17/12 18:00"
-  },
-  {
-    "titulo": "[CORPORATE] Warren Buffett's Berkshire Once Owned AbbVie, Bristol Myers Squibb, and UnitedHealth. Here's the One Most Worth Buying Today.",
-    "titulo_original": "Warren Buffett's Berkshire Once Owned AbbVie, Bristol Myers Squibb, and UnitedHealth. Here's the One Most Worth Buying Today.",
-    "resumo": "Among three of Berkshire's past healthcare holdings, this one stands out due to its strong earnings growth potential.",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "17/12 17:50"
-  },
-  {
-    "titulo": "[CORPORATE] Forget Oracle: IREN Has More to Lose If Microsoft Keeps Handing Back GPUs",
-    "titulo_original": "Forget Oracle: IREN Has More to Lose If Microsoft Keeps Handing Back GPUs",
-    "resumo": "Key TakeawaysOn its Dec. 14 earnings call, Oracle said Microsoft didn’t renew a GPU cluster, and Oracle resold it at a 12% premium.",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "17/12 17:53"
-  },
-  {
-    "titulo": "[CORPORATE] Meta Platforms Stocks Gain 3.4% as AI Spending Fears Ease",
-    "titulo_original": "Meta Platforms Stocks Gain 3.4% as AI Spending Fears Ease",
-    "resumo": "Shares climb with the AI group as investors weigh 26% revenue growth against a $35 billion quarterly capex bill.",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "17/12 17:55"
-  },
-  {
-    "titulo": "[MACRO] Is a Recession Coming in 2027? 3 Recession-Resistant Consumer Stocks to Own Either Way.",
-    "titulo_original": "Is a Recession Coming in 2027? 3 Recession-Resistant Consumer Stocks to Own Either Way.",
-    "resumo": "I can't tell you whether a recession is coming, but I can point to three consumer companies that gave me reasons to hold them either way.",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "17/12 18:05"
-  },
-  {
-    "titulo": "[CORPORATE] Broadcom vs. Dell Technologies: WhichTech Giant Is Seeing More Revenue Growth from AI?",
-    "titulo_original": "Broadcom vs. Dell Technologies: WhichTech Giant Is Seeing More Revenue Growth from AI?",
-    "resumo": "Broadcom's revenue peaked in the quarter ended Nov. 1, 2026, while Dell's recent launches include the PowerRack for networking and the Dell Creator Edition Desktop.",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "17/12 17:20"
   }
 ]
