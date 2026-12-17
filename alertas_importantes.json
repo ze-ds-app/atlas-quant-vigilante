@@ -1,5 +1,47 @@
 [
   {
+    "titulo": "[MACRO] European shares rebound on tech, commodities boost; ECB decision looms",
+    "titulo_original": "European shares rebound on tech, commodities boost; ECB decision looms",
+    "resumo": "European shares rebound on tech, commodities boost; ECB decision looms",
+    "fonte": "ALERTA TELEGRAM • Stock Market News",
+    "hora": "17/12 09:48"
+  },
+  {
+    "titulo": "[CORPORATE] EssilorLuxottica stock: Goldman Sachs cuts price target on weaker expected revenue growth",
+    "titulo_original": "EssilorLuxottica stock: Goldman Sachs cuts price target on weaker expected revenue growth",
+    "resumo": "EssilorLuxottica stock: Goldman Sachs cuts price target on weaker expected revenue growth",
+    "fonte": "ALERTA TELEGRAM • Stock Market News",
+    "hora": "17/12 09:53"
+  },
+  {
+    "titulo": "[MACRO] The stock market is pricing in almost double the recession risk that Wall Street economists see",
+    "titulo_original": "The stock market is pricing in almost double the recession risk that Wall Street economists see",
+    "resumo": "JPMorgan strategists led by Nikolaos Panigirtzoglou say the decline in bank and other cyclical stocks have raised questions about how much recession risk markets are currently pricing in.",
+    "fonte": "ALERTA TELEGRAM • MarketWatch.com - Top Stories",
+    "hora": "17/12 09:51"
+  },
+  {
+    "titulo": "[CORPORATE] Elon Musk Recalls Berkshire Legend Charlie Munger Calling Tesla A ‘Dumb Idea’ — And The BYD Bet He Never Mentioned",
+    "titulo_original": "Elon Musk Recalls Berkshire Legend Charlie Munger Calling Tesla A ‘Dumb Idea’ — And The BYD Bet He Never Mentioned",
+    "resumo": "Elon Musk revisited Charlie Munger’s Tesla “dumb idea” comment and BYD stake.",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "17/12 09:22"
+  },
+  {
+    "titulo": "[CORPORATE] Nvidia Trades for Less Than 8 Times Forward Earnings While Growing Revenue 103%. Is It the Bargain of the Decade?",
+    "titulo_original": "Nvidia Trades for Less Than 8 Times Forward Earnings While Growing Revenue 103%. Is It the Bargain of the Decade?",
+    "resumo": "Nvidia is growing like a startup but priced like a value stock. That rarely lasts.",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "17/12 09:26"
+  },
+  {
+    "titulo": "[CORPORATE] Stock market today: Dow, S&P 500, Nasdaq rise for second day with Lutnick hearing, Micron earnings on deck",
+    "titulo_original": "Stock market today: Dow, S&P 500, Nasdaq rise for second day with Lutnick hearing, Micron earnings on deck",
+    "resumo": "Tech stocks continued to attempt a comeback as the Dow remained slightly in the red for the year.",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "17/12 09:15"
+  },
+  {
     "titulo": "[CORPORATE] Landis+Gyr plans $300M multiyear share buyback, cancels 8.49% treasury shares",
     "titulo_original": "Landis+Gyr plans $300M multiyear share buyback, cancels 8.49% treasury shares",
     "resumo": "Landis+Gyr plans $300M multiyear share buyback, cancels 8.49% treasury shares",
@@ -166,47 +208,5 @@
     "resumo": "Lennar stock tumbles as soft housing market leads to weak Q4 earnings and guidance",
     "fonte": "ALERTA TELEGRAM • Breaking News on Seeking Alpha",
     "hora": "16/12 21:54"
-  },
-  {
-    "titulo": "[CORPORATE] Orchid Island Capital authorizes a new stock buyback after completing prior program",
-    "titulo_original": "Orchid Island Capital authorizes a new stock buyback after completing prior program",
-    "resumo": "Orchid Island Capital authorizes a new stock buyback after completing prior program",
-    "fonte": "ALERTA TELEGRAM • Breaking News on Seeking Alpha",
-    "hora": "16/12 22:02"
-  },
-  {
-    "titulo": "[CORPORATE] Micron’s earnings report is expected to show major growth — but Wall Street is jittery",
-    "titulo_original": "Micron’s earnings report is expected to show major growth — but Wall Street is jittery",
-    "resumo": "Micron investors will be looking past this quarter for signs of durability extending beyond the near term.",
-    "fonte": "ALERTA TELEGRAM • MarketWatch.com - Top Stories",
-    "hora": "16/12 21:54"
-  },
-  {
-    "titulo": "[CORPORATE] The Toro Company Q4 2026 Earnings Call Summary",
-    "titulo_original": "The Toro Company Q4 2026 Earnings Call Summary",
-    "resumo": "Moby summary of The Toro Company's Q4 2026 earnings call",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "16/12 21:50"
-  },
-  {
-    "titulo": "[CORPORATE] Dow Jones Futures: AI Leads Market Bounce With Micron Earnings, Lutnick Testimony Due; Tesla's Big California Move",
-    "titulo_original": "Dow Jones Futures: AI Leads Market Bounce With Micron Earnings, Lutnick Testimony Due; Tesla's Big California Move",
-    "resumo": "AI stocks fueled a market bounce with Micron earnings and Commerce Secretary Lutnick's testimony ahead. F5 Networks, 10X Genomics led new buys.",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "16/12 21:37"
-  },
-  {
-    "titulo": "[CORPORATE] Zeta Global authorizes $400M stock buyback program",
-    "titulo_original": "Zeta Global authorizes $400M stock buyback program",
-    "resumo": "Zeta Global authorizes $400M stock buyback program",
-    "fonte": "ALERTA TELEGRAM • Breaking News on Seeking Alpha",
-    "hora": "16/12 21:21"
-  },
-  {
-    "titulo": "[CORPORATE] QQQ Holders Start Owning Anthropic on Dec. 21, After the Stock Already Ran 62.2% Above Its $83 IPO Price",
-    "titulo_original": "QQQ Holders Start Owning Anthropic on Dec. 21, After the Stock Already Ran 62.2% Above Its $83 IPO Price",
-    "resumo": "Your retirement account's QQQ shares are about to take on a hot new AI name, and the timing may not be in your favor. Here is what index funds buy, when they buy it, and who already collected the gains.",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "16/12 20:33"
   }
 ]
