@@ -1,5 +1,12 @@
 [
   {
+    "titulo": "[CORPORATE] Apple Just Sent Micron Up 8% the Day Before Earnings. The Last 5 Times the Stock Rose Into a Report, It Fell the Next Day",
+    "titulo_original": "Apple Just Sent Micron Up 8% the Day Before Earnings. The Last 5 Times the Stock Rose Into a Report, It Fell the Next Day",
+    "resumo": "Micron rose 8% on an $8.5 billion Apple commitment the day before earnings. The last 5 rallies into a report ended with a drop the next day, and 4 were made back.",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "17/12 10:43"
+  },
+  {
     "titulo": "[CORPORATE] Apex Critical Metals Corp. GAAP EPS of -C$0.04",
     "titulo_original": "Apex Critical Metals Corp. GAAP EPS of -C$0.04",
     "resumo": "Apex Critical Metals Corp. GAAP EPS of -C$0.04",
@@ -201,12 +208,5 @@
     "resumo": "AutoZone to buyback $1.5B shares",
     "fonte": "ALERTA TELEGRAM • Breaking News on Seeking Alpha",
     "hora": "16/12 22:38"
-  },
-  {
-    "titulo": "[CORPORATE] Stock Market Today, Dec. 16: Nvidia Rises After Beijing Readout on Expanded Chip Exports",
-    "titulo_original": "Stock Market Today, Dec. 16: Nvidia Rises After Beijing Readout on Expanded Chip Exports",
-    "resumo": "On Dec. 16, 2026, Nvidia shares climbed as chipmakers rallied on renewed AI momentum, with investors now watching for upcoming earnings guidance.",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "16/12 22:16"
   }
 ]
