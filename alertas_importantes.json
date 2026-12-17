@@ -1,5 +1,26 @@
 [
   {
+    "titulo": "[CORPORATE] Allstate board authorizes $5B in stock buybacks",
+    "titulo_original": "Allstate board authorizes $5B in stock buybacks",
+    "resumo": "Allstate board authorizes $5B in stock buybacks",
+    "fonte": "ALERTA TELEGRAM • Breaking News on Seeking Alpha",
+    "hora": "17/12 14:19"
+  },
+  {
+    "titulo": "[CORPORATE] Forget OpenAI's IPO Date: Microsoft Investors Have a Bigger Catalyst to Watch",
+    "titulo_original": "Forget OpenAI's IPO Date: Microsoft Investors Have a Bigger Catalyst to Watch",
+    "resumo": "Microsoft stock has fallen over 24% since November amid OpenAI concerns, but Azure's growth and an eventual OpenAI S-1 filing may clarify how linked the two companies really are.",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "17/12 13:55"
+  },
+  {
+    "titulo": "[CORPORATE] OpenAI's $750 Billion Bill Could Become a $105 Billion Problem for Nvidia",
+    "titulo_original": "OpenAI's $750 Billion Bill Could Become a $105 Billion Problem for Nvidia",
+    "resumo": "OpenAI's revenue has stalled while it faces $750 billion in compute bills. Nvidia has guaranteed as much as $105 billion of its Ohio leases.",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "17/12 14:05"
+  },
+  {
     "titulo": "[CORPORATE] Prediction: Apple Stock Will Be Worth This Much by the End of 2027",
     "titulo_original": "Prediction: Apple Stock Will Be Worth This Much by the End of 2027",
     "resumo": "The iPhone maker is priced at a premium despite its slow revenue growth.",
@@ -187,26 +208,5 @@
     "resumo": "Two bank ETFs fell for 12 straight sessions through Tuesday’s close as investors weighed a flattening Treasury yield curve and cybersecurity risks.",
     "fonte": "ALERTA TELEGRAM • Finance",
     "hora": "16/12 22:44"
-  },
-  {
-    "titulo": "[MACRO] Australia’s November unemployment rate dips to 4.8%, below forecasts",
-    "titulo_original": "Australia’s November unemployment rate dips to 4.8%, below forecasts",
-    "resumo": "Australia’s November unemployment rate dips to 4.8%, below forecasts",
-    "fonte": "ALERTA TELEGRAM • Breaking News on Seeking Alpha",
-    "hora": "17/12 05:51"
-  },
-  {
-    "titulo": "[MACRO] Asia stocks rise on chipmaker gains; central bank decisions loom",
-    "titulo_original": "Asia stocks rise on chipmaker gains; central bank decisions loom",
-    "resumo": "Investing.com-- Asian shares rose on Thursday with semiconductor stocks tracking a technology-driven rally on Wall Street, although lingering doubts over artificial intelligence investment and a series of upcoming central bank meetings kept investors cautious.",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "17/12 03:52"
-  },
-  {
-    "titulo": "[CORPORATE] Micron Stock Jumps 8% on Apple Deal, but Will Earnings Extend Rally or Sink It?",
-    "titulo_original": "Micron Stock Jumps 8% on Apple Deal, but Will Earnings Extend Rally or Sink It?",
-    "resumo": "Micron stock jumped on an $8.5 billion Apple deal. Can Thursday's earnings report keep the rally going after a few green days?",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "17/12 02:11"
   }
 ]
