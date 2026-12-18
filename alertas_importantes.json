@@ -1,5 +1,19 @@
 [
   {
+    "titulo": "[CORPORATE] Royal Caribbean vs Carnival: cruise stock earnings outlook compared",
+    "titulo_original": "Royal Caribbean vs Carnival: cruise stock earnings outlook compared",
+    "resumo": "Royal Caribbean vs Carnival: cruise stock earnings outlook compared",
+    "fonte": "ALERTA TELEGRAM • Stock Market News",
+    "hora": "18/12 19:07"
+  },
+  {
+    "titulo": "[CORPORATE] Nvidia Eyes $5-an-Hour Revenue Share Under GPU Leasing Plan",
+    "titulo_original": "Nvidia Eyes $5-an-Hour Revenue Share Under GPU Leasing Plan",
+    "resumo": "The chipmaker is exploring a new business model that could generate recurring revenue from overseas AI infrastructure.",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "18/12 18:20"
+  },
+  {
     "titulo": "[MACRO] European stocks rise amid U.S. approval of Novo obesity shot, ECB decision",
     "titulo_original": "European stocks rise amid U.S. approval of Novo obesity shot, ECB decision",
     "resumo": "European stocks rise amid U.S. approval of Novo obesity shot, ECB decision",
@@ -194,19 +208,5 @@
     "resumo": "US stock index futures moved lower on Friday as investors assessed quarterly results and revenue guidance from semiconductor manufacturer Micron Technology, alongside the Bank of Japan’s latest interest rate increase and a potentially record options expiration event. At 07:59 GMT, Nasdaq 100 futures were down 219 points, or 0.",
     "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
     "hora": "18/12 09:59"
-  },
-  {
-    "titulo": "[MACRO] European stocks stable amid U.S. approval of Novo obesity shot, ECB decision",
-    "titulo_original": "European stocks stable amid U.S. approval of Novo obesity shot, ECB decision",
-    "resumo": "European stocks stable amid U.S. approval of Novo obesity shot, ECB decision",
-    "fonte": "ALERTA TELEGRAM • Stock Market News",
-    "hora": "18/12 09:45"
-  },
-  {
-    "titulo": "[CORPORATE] Micron guidance underwhelms; Bank of Japan lifts rates - what’s moving markets",
-    "titulo_original": "Micron guidance underwhelms; Bank of Japan lifts rates - what’s moving markets",
-    "resumo": "Investing.com - U.S. stock futures inch lower on Friday, after underwhelming -- albeit blowout -- earnings from chip giant Micron tempered resurgent enthusiasm for the artificial intelligence trade. Traders are monitoring the possibility of renewed market volatility ahead a potentially historic options expiration event, while the Bank of Japan lifts rates and Bitcoin slips.",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "18/12 09:34"
   }
 ]
