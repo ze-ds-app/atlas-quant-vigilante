@@ -1,5 +1,19 @@
 [
   {
+    "titulo": "[CORPORATE] Darden Restaurants, Inc. Q2 2027 Earnings Call Summary",
+    "titulo_original": "Darden Restaurants, Inc. Q2 2027 Earnings Call Summary",
+    "resumo": "Moby summary of Darden Restaurants, Inc.'s Q2 2027 earnings call",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "18/12 21:44"
+  },
+  {
+    "titulo": "[CORPORATE] TSLA Recovers Bulk Of Losses From SpaceX Merger Talk Collapse This Week: Seaport Still Sees Near 23% Upside",
+    "titulo_original": "TSLA Recovers Bulk Of Losses From SpaceX Merger Talk Collapse This Week: Seaport Still Sees Near 23% Upside",
+    "resumo": "Seaport Research raised its price target on TSLA to $483 from $475 while maintaining a ‘Buy’ rating on TSLA stock.",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "18/12 22:34"
+  },
+  {
     "titulo": "[CORPORATE] Diagonal Therapeutics files for Nasdaq IPO under symbol DIAG",
     "titulo_original": "Diagonal Therapeutics files for Nasdaq IPO under symbol DIAG",
     "resumo": "Diagonal Therapeutics files for Nasdaq IPO under symbol DIAG",
@@ -194,19 +208,5 @@
     "resumo": "The S&amp;P 500 Index slipped at Friday's open. The SPDR S&amp;P 500 ETF Trust (NYSEARCA:SPY), which tracks it, was down about 0.3% minutes into trading. The S&amp;P 500 is losing ground because of one report from last night. Wall Street's expectations were beaten by Micron Technology (NASDAQ:MU), but its guidance disappointed investors were already banking […]",
     "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
     "hora": "18/12 15:09"
-  },
-  {
-    "titulo": "[CORPORATE] Stock market mixed as Micron earnings disappoint investors",
-    "titulo_original": "Stock market mixed as Micron earnings disappoint investors",
-    "resumo": "Stock market mixed as Micron earnings disappoint investors",
-    "fonte": "ALERTA TELEGRAM • Breaking News on Seeking Alpha",
-    "hora": "18/12 14:31"
-  },
-  {
-    "titulo": "[CORPORATE] Nike tests Wall Street’s patience with a turnaround that’s taking years to manifest",
-    "titulo_original": "Nike tests Wall Street’s patience with a turnaround that’s taking years to manifest",
-    "resumo": "Revenue drops again, with particular weakness in Greater China.",
-    "fonte": "ALERTA TELEGRAM • MarketWatch.com - Top Stories",
-    "hora": "18/12 14:03"
   }
 ]
