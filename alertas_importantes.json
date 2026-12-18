@@ -1,5 +1,33 @@
 [
   {
+    "titulo": "[MACRO] The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
+    "titulo_original": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
+    "resumo": "The central bank's famous \"dot plot\" faces an uncertain future.",
+    "fonte": "ALERTA TELEGRAM • Finance",
+    "hora": "18/12 15:02"
+  },
+  {
+    "titulo": "[CORPORATE] Prediction: Microsoft’s AI Business Could Become a Major Earnings Driver by 2027",
+    "titulo_original": "Prediction: Microsoft’s AI Business Could Become a Major Earnings Driver by 2027",
+    "resumo": "Microsoft's AI business now outgrows some of its biggest franchises, yet the stock keeps sliding while Wall Street pounds the table. What would it take to turn a brutal selloff into one of the rare outsized years in the company's history?",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "18/12 14:47"
+  },
+  {
+    "titulo": "[MACRO] ‘A Win for Jensen and NVIDIA,’ Says Dan Ives of the Lutnick Hearing. NVDA Has Jumped 8% in a Week, but Social Capital’s Chamath Palihapitiya Warns of a ‘Downward Spiral’",
+    "titulo_original": "‘A Win for Jensen and NVIDIA,’ Says Dan Ives of the Lutnick Hearing. NVDA Has Jumped 8% in a Week, but Social Capital’s Chamath Palihapitiya Warns of a ‘Downward Spiral’",
+    "resumo": "A Senate hearing eased NVIDIA's legal fears and sparked a rally, yet one prominent investor sees recession warning signs in the AI boom. With senators still demanding answers, which side of the debate is reading the chips correctly?",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "18/12 14:49"
+  },
+  {
+    "titulo": "[CORPORATE] S&P 500 Today: What Investors Need to Know at the Stock Market’s Open",
+    "titulo_original": "S&P 500 Today: What Investors Need to Know at the Stock Market’s Open",
+    "resumo": "The S&amp;P 500 Index slipped at Friday's open. The SPDR S&amp;P 500 ETF Trust (NYSEARCA:SPY), which tracks it, was down about 0.3% minutes into trading. The S&amp;P 500 is losing ground because of one report from last night. Wall Street's expectations were beaten by Micron Technology (NASDAQ:MU), but its guidance disappointed investors were already banking […]",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "18/12 15:09"
+  },
+  {
     "titulo": "[CORPORATE] Stock market mixed as Micron earnings disappoint investors",
     "titulo_original": "Stock market mixed as Micron earnings disappoint investors",
     "resumo": "Stock market mixed as Micron earnings disappoint investors",
@@ -180,33 +208,5 @@
     "resumo": "Nvidia led a huge Nasdaq rally Thursday, with Palantir leading new buys. Micron earnings beat views, but shares fell late.",
     "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
     "hora": "18/12 03:18"
-  },
-  {
-    "titulo": "[CORPORATE] Nike tests Wall Street’s patience with a turnaround that’s taking years to manifest",
-    "titulo_original": "Nike tests Wall Street’s patience with a turnaround that’s taking years to manifest",
-    "resumo": "Revenue drops again, with particular weakness in Greater China.",
-    "fonte": "ALERTA TELEGRAM • MarketWatch.com - Top Stories",
-    "hora": "18/12 02:46"
-  },
-  {
-    "titulo": "[CORPORATE] Micron projects fiscal Q2 revenue of $68B as it outlines $25B Marcy packaging plan",
-    "titulo_original": "Micron projects fiscal Q2 revenue of $68B as it outlines $25B Marcy packaging plan",
-    "resumo": "Micron projects fiscal Q2 revenue of $68B as it outlines $25B Marcy packaging plan",
-    "fonte": "ALERTA TELEGRAM • Breaking News on Seeking Alpha",
-    "hora": "18/12 01:30"
-  },
-  {
-    "titulo": "[CORPORATE] U.S. stock futures fall; Micron slides past upbeat earnings",
-    "titulo_original": "U.S. stock futures fall; Micron slides past upbeat earnings",
-    "resumo": "U.S. stock futures fall; Micron slides past upbeat earnings",
-    "fonte": "ALERTA TELEGRAM • Stock Market News",
-    "hora": "18/12 00:42"
-  },
-  {
-    "titulo": "[CORPORATE] Fairmount Biotech SPAC prices $75M IPO on Nasdaq",
-    "titulo_original": "Fairmount Biotech SPAC prices $75M IPO on Nasdaq",
-    "resumo": "Fairmount Biotech SPAC prices $75M IPO on Nasdaq",
-    "fonte": "ALERTA TELEGRAM • Stock Market News",
-    "hora": "18/12 00:47"
   }
 ]
