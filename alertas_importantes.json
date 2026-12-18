@@ -1,5 +1,19 @@
 [
   {
+    "titulo": "[CORPORATE] Nasdaq futures fall as Micron earnings disappoint investors",
+    "titulo_original": "Nasdaq futures fall as Micron earnings disappoint investors",
+    "resumo": "Nasdaq futures fall as Micron earnings disappoint investors",
+    "fonte": "ALERTA TELEGRAM • Breaking News on Seeking Alpha",
+    "hora": "18/12 09:02"
+  },
+  {
+    "titulo": "[CORPORATE] Why Micron’s stock is dropping after earnings — and weighing down the broader AI trade",
+    "titulo_original": "Why Micron’s stock is dropping after earnings — and weighing down the broader AI trade",
+    "resumo": "Micron’s earnings report failed to quell Wall Street’s fears that the memory boom is peaking.",
+    "fonte": "ALERTA TELEGRAM • MarketWatch.com - Top Stories",
+    "hora": "18/12 09:07"
+  },
+  {
     "titulo": "[CORPORATE] German semiconductor stocks fall after Micron’s post-earnings slump",
     "titulo_original": "German semiconductor stocks fall after Micron’s post-earnings slump",
     "resumo": "German semiconductor stocks fall after Micron’s post-earnings slump",
@@ -194,19 +208,5 @@
     "resumo": "Moby summary of General Mills, Inc.'s Q2 2027 earnings call",
     "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
     "hora": "17/12 21:55"
-  },
-  {
-    "titulo": "[CORPORATE] FactSet Research Systems Inc. Q1 2027 Earnings Call Summary",
-    "titulo_original": "FactSet Research Systems Inc. Q1 2027 Earnings Call Summary",
-    "resumo": "Moby summary of FactSet Research Systems Inc.'s Q1 2027 earnings call",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "17/12 21:56"
-  },
-  {
-    "titulo": "[CORPORATE] Optical Cable Corporation Q4 2026 Earnings Call Summary",
-    "titulo_original": "Optical Cable Corporation Q4 2026 Earnings Call Summary",
-    "resumo": "Moby summary of Optical Cable Corporation's Q4 2026 earnings call",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "17/12 21:56"
   }
 ]
