@@ -1,5 +1,12 @@
 [
   {
+    "titulo": "[CORPORATE] Nike tests Wall Street’s patience with a turnaround that’s taking years to manifest",
+    "titulo_original": "Nike tests Wall Street’s patience with a turnaround that’s taking years to manifest",
+    "resumo": "Revenue drops again, with particular weakness in Greater China.",
+    "fonte": "ALERTA TELEGRAM • MarketWatch.com - Top Stories",
+    "hora": "18/12 02:46"
+  },
+  {
     "titulo": "[CORPORATE] Micron projects fiscal Q2 revenue of $68B as it outlines $25B Marcy packaging plan",
     "titulo_original": "Micron projects fiscal Q2 revenue of $68B as it outlines $25B Marcy packaging plan",
     "resumo": "Micron projects fiscal Q2 revenue of $68B as it outlines $25B Marcy packaging plan",
@@ -201,12 +208,5 @@
     "resumo": "Progress Software sees Q4 revenue of roughly $288M",
     "fonte": "ALERTA TELEGRAM • Breaking News on Seeking Alpha",
     "hora": "17/12 21:19"
-  },
-  {
-    "titulo": "[CORPORATE] LIS Technologies raises $18.6M in Nasdaq IPO at $6 per share",
-    "titulo_original": "LIS Technologies raises $18.6M in Nasdaq IPO at $6 per share",
-    "resumo": "LIS Technologies raises $18.6M in Nasdaq IPO at $6 per share",
-    "fonte": "ALERTA TELEGRAM • Stock Market News",
-    "hora": "17/12 21:12"
   }
 ]
