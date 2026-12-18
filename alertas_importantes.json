@@ -1,5 +1,33 @@
 [
   {
+    "titulo": "[CORPORATE] U.S. stock futures fall; Micron slides past upbeat earnings",
+    "titulo_original": "U.S. stock futures fall; Micron slides past upbeat earnings",
+    "resumo": "U.S. stock futures fall; Micron slides past upbeat earnings",
+    "fonte": "ALERTA TELEGRAM • Stock Market News",
+    "hora": "18/12 00:42"
+  },
+  {
+    "titulo": "[CORPORATE] Fairmount Biotech SPAC prices $75M IPO on Nasdaq",
+    "titulo_original": "Fairmount Biotech SPAC prices $75M IPO on Nasdaq",
+    "resumo": "Fairmount Biotech SPAC prices $75M IPO on Nasdaq",
+    "fonte": "ALERTA TELEGRAM • Stock Market News",
+    "hora": "18/12 00:47"
+  },
+  {
+    "titulo": "[CORPORATE] Micron’s days of blowout earnings forecasts may be in the past, and its stock is feeling the pressure",
+    "titulo_original": "Micron’s days of blowout earnings forecasts may be in the past, and its stock is feeling the pressure",
+    "resumo": "Micron’s outlook topped expectations by a narrow margin on Thursday, and this chart shows how the element of surprise has faded for the memory-chip-giant.",
+    "fonte": "ALERTA TELEGRAM • MarketWatch.com - Top Stories",
+    "hora": "18/12 01:07"
+  },
+  {
+    "titulo": "[CORPORATE] Nasdaq Futures Ease After Micron Earnings Fail To Impress Following Strong AI Bounce — NVDA, MU, MRNA, GOOG In Focus",
+    "titulo_original": "Nasdaq Futures Ease After Micron Earnings Fail To Impress Following Strong AI Bounce — NVDA, MU, MRNA, GOOG In Focus",
+    "resumo": "Micron Technologies’ revenue forecasts for the upcoming second quarter failed to meet the higher end of Wall Street expectations.",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "18/12 00:29"
+  },
+  {
     "titulo": "[CORPORATE] Is Nvidia Stock a Bargain or a Falling Knife?",
     "titulo_original": "Is Nvidia Stock a Bargain or a Falling Knife?",
     "resumo": "Nvidia's sell-off has pushed its valuation to remarkably low levels despite accelerating earnings growth.",
@@ -180,33 +208,5 @@
     "resumo": "Micron forecasts second-quarter revenue above estimates on steady memory chip demand",
     "fonte": "ALERTA TELEGRAM • Stock Market News",
     "hora": "17/12 21:12"
-  },
-  {
-    "titulo": "[CORPORATE] Sector Update: Tech Stocks Sharply Higher Late Afternoon",
-    "titulo_original": "Sector Update: Tech Stocks Sharply Higher Late Afternoon",
-    "resumo": "Tech stocks were sharply higher late Thursday afternoon, with the State Street Technology Select Sec",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "17/12 20:44"
-  },
-  {
-    "titulo": "[MACRO] 12-17-2026: AI Rebound, Central Bank Hikes + 2026 Year-End Reflections",
-    "titulo_original": "12-17-2026: AI Rebound, Central Bank Hikes + 2026 Year-End Reflections",
-    "resumo": "Michael Reinking, Senior Market Strategist at the NYSE, reviews an eventful week of two tapes in which the S&amp;P 500 retested its November low near 6,900 before rallying over 2% Thursday. The AI trade reclaimed leadership on strong model releases, upbeat earnings, and financing progress, lifting Nvidia roughly 10% off YTD lows. The ECB hiked 25bps, the Bank of England surprised by holding in a 5-4 vote, and the Bank of Japan was expected to hike. Friday brings Quad-Witch expiration and the S&amp;P rebalance, typically one of the year's heaviest volume days. Reflecting on 2026, he cites strong earnings and AI capex as constants, leaving him cautiously optimistic.",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "17/12 20:46"
-  },
-  {
-    "titulo": "[CORPORATE] Musk Promises 2027 “Will Be Even Wilder.” Tesla’s Robotaxi Now Has to Show Up in Its Revenue",
-    "titulo_original": "Musk Promises 2027 “Will Be Even Wilder.” Tesla’s Robotaxi Now Has to Show Up in Its Revenue",
-    "resumo": "Key TakeawaysElon Musk replied on X that “the world in 2027 will be even wilder” to a post that credited Tesla with Cybercab in commercial service, 15 million estimated autonomous miles and eight US cities. Robotaxi revenue is still small even at WeRide: WeRide’s robotaxi revenue passed RMB100 million for the first time.",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "17/12 21:03"
-  },
-  {
-    "titulo": "[MACRO] Berkshire (BRK.B) Could Be 2027’s Biggest Rate Hike Winner",
-    "titulo_original": "Berkshire (BRK.B) Could Be 2027’s Biggest Rate Hike Winner",
-    "resumo": "Heading into 2027, few companies stand to gain as much from the Fed’s latest rate hike as Berkshire Hathaway (BRK.B). According to Berkshire’s Q3 2026 financial report, the insurance and investment conglomerate holds most of its $352 billion cash pile in short-term Treasury bills, which I estimate could generate nearly $14 billion in annual pretax interest at current yields. Given how much Berkshire can earn simply by holding on to its cash, I find it particularly telling that CEO Greg Abel saw",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "17/12 21:05"
   }
 ]
