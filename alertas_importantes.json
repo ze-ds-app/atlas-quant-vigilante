@@ -1,5 +1,19 @@
 [
   {
+    "titulo": "[CORPORATE] U.S. chip stocks fall after Micron’s post-earnings slump",
+    "titulo_original": "U.S. chip stocks fall after Micron’s post-earnings slump",
+    "resumo": "U.S. chip stocks fall after Micron’s post-earnings slump",
+    "fonte": "ALERTA TELEGRAM • Stock Market News",
+    "hora": "18/12 10:09"
+  },
+  {
+    "titulo": "[MACRO] US Stock Futures Decline as Micron Revenue Guidance Falls Short of Some Estimates and Bank of Japan Raises Rates: Dow Jones, S&P, Nasdaq, Wall Street",
+    "titulo_original": "US Stock Futures Decline as Micron Revenue Guidance Falls Short of Some Estimates and Bank of Japan Raises Rates: Dow Jones, S&P, Nasdaq, Wall Street",
+    "resumo": "US stock index futures moved lower on Friday as investors assessed quarterly results and revenue guidance from semiconductor manufacturer Micron Technology, alongside the Bank of Japan’s latest interest rate increase and a potentially record options expiration event. At 07:59 GMT, Nasdaq 100 futures were down 219 points, or 0.",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "18/12 09:59"
+  },
+  {
     "titulo": "[MACRO] European stocks stable amid U.S. approval of Novo obesity shot, ECB decision",
     "titulo_original": "European stocks stable amid U.S. approval of Novo obesity shot, ECB decision",
     "resumo": "European stocks stable amid U.S. approval of Novo obesity shot, ECB decision",
@@ -194,19 +208,5 @@
     "resumo": "Enghouse Systems Q4 GAAP EPS of $0.34, revenue of $112.58M",
     "fonte": "ALERTA TELEGRAM • Breaking News on Seeking Alpha",
     "hora": "17/12 22:04"
-  },
-  {
-    "titulo": "[CORPORATE] Altius Minerals increases share buyback authorization to 2.35M shares",
-    "titulo_original": "Altius Minerals increases share buyback authorization to 2.35M shares",
-    "resumo": "Altius Minerals increases share buyback authorization to 2.35M shares",
-    "fonte": "ALERTA TELEGRAM • Breaking News on Seeking Alpha",
-    "hora": "17/12 22:17"
-  },
-  {
-    "titulo": "[CORPORATE] Spinnova delays U.S. IPO and Nasdaq dual listing to early 2027",
-    "titulo_original": "Spinnova delays U.S. IPO and Nasdaq dual listing to early 2027",
-    "resumo": "Spinnova delays U.S. IPO and Nasdaq dual listing to early 2027",
-    "fonte": "ALERTA TELEGRAM • Stock Market News",
-    "hora": "17/12 22:11"
   }
 ]
