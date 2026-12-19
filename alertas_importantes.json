@@ -1,5 +1,12 @@
 [
   {
+    "titulo": "[CORPORATE] SEC scraps decades-old stock trading rule in major market overhaul",
+    "titulo_original": "SEC scraps decades-old stock trading rule in major market overhaul",
+    "resumo": "SEC scraps decades-old stock trading rule in major market overhaul",
+    "fonte": "ALERTA TELEGRAM • Stock Market News",
+    "hora": "18/12 23:58"
+  },
+  {
     "titulo": "[MACRO] The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
     "titulo_original": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
     "resumo": "The central bank's famous \"dot plot\" faces an uncertain future.",
@@ -201,12 +208,5 @@
     "resumo": "The central bank's famous \"dot plot\" faces an uncertain future.",
     "fonte": "ALERTA TELEGRAM • Finance",
     "hora": "18/12 15:02"
-  },
-  {
-    "titulo": "[CORPORATE] Prediction: Microsoft’s AI Business Could Become a Major Earnings Driver by 2027",
-    "titulo_original": "Prediction: Microsoft’s AI Business Could Become a Major Earnings Driver by 2027",
-    "resumo": "Microsoft's AI business now outgrows some of its biggest franchises, yet the stock keeps sliding while Wall Street pounds the table. What would it take to turn a brutal selloff into one of the rare outsized years in the company's history?",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "18/12 14:47"
   }
 ]
