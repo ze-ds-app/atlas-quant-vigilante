@@ -1,5 +1,12 @@
 [
   {
+    "titulo": "[CORPORATE] The Street Has Lowballed AI Capex by “50% a Year,” per Goldman’s Tony Pasquarello. That’s Great News for Nvidia",
+    "titulo_original": "The Street Has Lowballed AI Capex by “50% a Year,” per Goldman’s Tony Pasquarello. That’s Great News for Nvidia",
+    "resumo": "Key TakeawaysGoldman Sachs’ Tony Pasquarello said the market underestimated AI capital spending by about 50% a year during the AI boom. Analysts expect Nvidia’s revenue growth to slow from 72% in fiscal 2028 to 26% in fiscal 2029, tracking forecasts for slower AI spending.",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "20/12 13:37"
+  },
+  {
     "titulo": "[CORPORATE] Bill Ackman Calls Stocks “Stupid Cheap” Yet Passed on Nvidia. So Are Its Margins Safe?",
     "titulo_original": "Bill Ackman Calls Stocks “Stupid Cheap” Yet Passed on Nvidia. So Are Its Margins Safe?",
     "resumo": "Key TakeawaysBill Ackman called the stocks he knows “stupid cheap” and named Microsoft and Netflix, but said Nvidia’s gross margin is too hard to predict. Custom chips are a real threat to that margin: Broadcom’s AI semiconductor revenue grew 245% last quarter, more than twice Nvidia’s data center growth.",
@@ -201,12 +208,5 @@
     "resumo": "US agrees to extend Trump tariff refunds for smaller importers",
     "fonte": "ALERTA TELEGRAM • Stock Market News",
     "hora": "18/12 20:24"
-  },
-  {
-    "titulo": "[CORPORATE] Musk Calls China “the Biggest and Toughest Market in the World.” Is Tesla’s Model Y Really No. 1?",
-    "titulo_original": "Musk Calls China “the Biggest and Toughest Market in the World.” Is Tesla’s Model Y Really No. 1?",
-    "resumo": "Key TakeawaysElon Musk called China “the biggest and toughest market in the world” after a post claimed that Tesla’s Model Y is China’s top-selling car by revenue and gross margin. By units, the Model Y ranked second in China from January through October, and its sales were down 8.",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "18/12 19:56"
   }
 ]
