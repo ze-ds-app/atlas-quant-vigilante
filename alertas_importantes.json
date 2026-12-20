@@ -1,5 +1,12 @@
 [
   {
+    "titulo": "[CORPORATE] Berkshire Hathaway makes another move on airline stock down 15%",
+    "titulo_original": "Berkshire Hathaway makes another move on airline stock down 15%",
+    "resumo": "A new SEC filing reveals Berkshire’s latest airline investment, adding to questions about its outlook.",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "20/12 19:17"
+  },
+  {
     "titulo": "[CORPORATE] Amazon and Google Now Own About $575 Billion of Anthropic Stock",
     "titulo_original": "Amazon and Google Now Own About $575 Billion of Anthropic Stock",
     "resumo": "Amazon's profit line is leaning on a stock it doesn't control, and the gains may be flattering more than its core business. Before the next earnings report, one number will show whether the strength is real or just paper.",
@@ -201,12 +208,5 @@
     "resumo": "Moby summary of Darden Restaurants, Inc.'s Q2 2027 earnings call",
     "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
     "hora": "18/12 21:44"
-  },
-  {
-    "titulo": "[CORPORATE] Here Group Limited Q1 2027 Earnings Call Summary",
-    "titulo_original": "Here Group Limited Q1 2027 Earnings Call Summary",
-    "resumo": "Moby summary of Here Group Limited's Q1 2027 earnings call",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "18/12 21:55"
   }
 ]
