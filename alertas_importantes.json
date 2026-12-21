@@ -1,5 +1,26 @@
 [
   {
+    "titulo": "[MACRO] Gold drops again as U.S. 10-year Treasury yields rise to near two-week high",
+    "titulo_original": "Gold drops again as U.S. 10-year Treasury yields rise to near two-week high",
+    "resumo": "Gold drops again as U.S. 10-year Treasury yields rise to near two-week high",
+    "fonte": "ALERTA TELEGRAM • Breaking News on Seeking Alpha",
+    "hora": "21/12 22:30"
+  },
+  {
+    "titulo": "[CORPORATE] US Senator Warren urges DOJ scrutiny of Nvidia’s $13 billion Hugging Face acquisition",
+    "titulo_original": "US Senator Warren urges DOJ scrutiny of Nvidia’s $13 billion Hugging Face acquisition",
+    "resumo": "US Senator Warren urges DOJ scrutiny of Nvidia’s $13 billion Hugging Face acquisition",
+    "fonte": "ALERTA TELEGRAM • Stock Market News",
+    "hora": "21/12 21:54"
+  },
+  {
+    "titulo": "[CORPORATE] Cloudflare Soars 6% as Microsoft CEO Warns AI Cyber Costs Could Be a “Permanent Tax”",
+    "titulo_original": "Cloudflare Soars 6% as Microsoft CEO Warns AI Cyber Costs Could Be a “Permanent Tax”",
+    "resumo": "Key TakeawaysCloudflare shares rose 6% today after Microsoft CEO Satya Nadella warned that AI could make cyber defense a “permanent tax” on businesses. CrowdStrike, Zscaler and Fortinet rose on the same warning, but Cloudflare’s 39% revenue growth is faster than any of theirs.",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "21/12 21:50"
+  },
+  {
     "titulo": "[CORPORATE] KLX Energy Services stock jumps after $10M share buyback approval",
     "titulo_original": "KLX Energy Services stock jumps after $10M share buyback approval",
     "resumo": "KLX Energy Services stock jumps after $10M share buyback approval",
@@ -187,26 +208,5 @@
     "resumo": "The bond market has worked out before the Federal Reserve that it’s probably tightened enough already. The lag between yields topping and stocks bottoming is exactly the same as 2018, Morgan Stanley says.",
     "fonte": "ALERTA TELEGRAM • MarketWatch.com - Top Stories",
     "hora": "21/12 10:21"
-  },
-  {
-    "titulo": "[CORPORATE] The Zacks Analyst Blog Highlights NVIDIA and Micron Technology",
-    "titulo_original": "The Zacks Analyst Blog Highlights NVIDIA and Micron Technology",
-    "resumo": "MU gains momentum on record results, robust AI memory demand and upbeat guidance, positioning the stock for a potential early Santa Claus rally.",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "21/12 09:12"
-  },
-  {
-    "titulo": "[CORPORATE] Verisure shares jump 3% on CVC takeover proposal",
-    "titulo_original": "Verisure shares jump 3% on CVC takeover proposal",
-    "resumo": "Verisure shares jump 3% on CVC takeover proposal",
-    "fonte": "ALERTA TELEGRAM • Stock Market News",
-    "hora": "21/12 09:09"
-  },
-  {
-    "titulo": "[CORPORATE] Zacks Investment Ideas feature highlights: Micro and Apple",
-    "titulo_original": "Zacks Investment Ideas feature highlights: Micro and Apple",
-    "resumo": "MU and AAPL take center stage as strong earnings, aggressive buybacks and a major memory supply deal strengthen Micron's growth outlook.",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "21/12 08:27"
   }
 ]
