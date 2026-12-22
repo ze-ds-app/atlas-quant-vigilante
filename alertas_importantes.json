@@ -1,5 +1,40 @@
 [
   {
+    "titulo": "[CORPORATE] FMC shares fall as co suspends dividend to save ~$50M/year, pulls FY26 free cash flow guidance",
+    "titulo_original": "FMC shares fall as co suspends dividend to save ~$50M/year, pulls FY26 free cash flow guidance",
+    "resumo": "FMC shares fall as co suspends dividend to save ~$50M/year, pulls FY26 free cash flow guidance",
+    "fonte": "ALERTA TELEGRAM • Breaking News on Seeking Alpha",
+    "hora": "22/12 05:16"
+  },
+  {
+    "titulo": "[MACRO] Asia equities mostly lower as investors weigh RBA minutes, China growth upgrade; US PCE eyed",
+    "titulo_original": "Asia equities mostly lower as investors weigh RBA minutes, China growth upgrade; US PCE eyed",
+    "resumo": "Asia equities mostly lower as investors weigh RBA minutes, China growth upgrade; US PCE eyed",
+    "fonte": "ALERTA TELEGRAM • Breaking News on Seeking Alpha",
+    "hora": "22/12 05:32"
+  },
+  {
+    "titulo": "[MACRO] Trump slaps 100% tariff on anthracite coal imports on national security grounds",
+    "titulo_original": "Trump slaps 100% tariff on anthracite coal imports on national security grounds",
+    "resumo": "Trump slaps 100% tariff on anthracite coal imports on national security grounds",
+    "fonte": "ALERTA TELEGRAM • Breaking News on Seeking Alpha",
+    "hora": "22/12 05:38"
+  },
+  {
+    "titulo": "[MACRO] The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
+    "titulo_original": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
+    "resumo": "The central bank's famous \"dot plot\" faces an uncertain future.",
+    "fonte": "ALERTA TELEGRAM • Finance",
+    "hora": "18/12 17:11"
+  },
+  {
+    "titulo": "[CORPORATE] Caught Out By NVIDIA's Fall? Here's What Bears Saw",
+    "titulo_original": "Caught Out By NVIDIA's Fall? Here's What Bears Saw",
+    "resumo": "On the surface, NVIDIA’s story over the period looked reassuring. Quarterly figures on record showed revenue at US$115.8b and net income at US$65.3b, with net margin slightly higher than a year earlier. Investors who held NVIDIA from the start of the year are down 24.8%, including dividends. If you were weighing a fresh investment on 1 January 2026, which signals already on file might have justified taking that risk? This theme extends beyond NVIDIA. See which of 54 AI infrastructure stocks...",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "22/12 05:10"
+  },
+  {
     "titulo": "[CORPORATE] Tamron shares plunge 17% after Sony scraps takeover proposal",
     "titulo_original": "Tamron shares plunge 17% after Sony scraps takeover proposal",
     "resumo": "Tamron shares plunge 17% after Sony scraps takeover proposal",
@@ -173,40 +208,5 @@
     "resumo": "Nvidia and Micron Technologies are expected to lead S&amp;P 500 earnings growth in 2027.",
     "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
     "hora": "21/12 13:56"
-  },
-  {
-    "titulo": "[MACRO] The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
-    "titulo_original": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
-    "resumo": "The central bank's famous \"dot plot\" faces an uncertain future.",
-    "fonte": "ALERTA TELEGRAM • Finance",
-    "hora": "18/12 17:11"
-  },
-  {
-    "titulo": "[CORPORATE] PDN Intelligence Targets First AI Computing Revenue in January 2027 as It Prepares to Launch GPU Services",
-    "titulo_original": "PDN Intelligence Targets First AI Computing Revenue in January 2027 as It Prepares to Launch GPU Services",
-    "resumo": "AMAX expects to ship both NVIDIA HGX B300 servers in December, setting the stage for PDN Intelligence’s planned first commercial deployment of 16 Blackwell Ultra GPUs.CHICAGO, Dec. 21, 2026 (GLOBE NEWSWIRE) -- PDN Intelligence, Inc. (“PDN Intelligence”), a wholly owned subsidiary of Professional Diversity Network, Inc. (Nasdaq: IPDN) (“PDN” or the “Company”), today announced that it is targeting January 2027 to launch commercial GPU computing services and generate its first revenue from this bus",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "21/12 12:18"
-  },
-  {
-    "titulo": "[CORPORATE] Are You Overpaying For AppLovin Stock Versus Its Rivals?",
-    "titulo_original": "Are You Overpaying For AppLovin Stock Versus Its Rivals?",
-    "resumo": "AppLovin is the most expensive stock on earnings in a group of four with Trade Desk, Magnite and Meta Platforms. It also grows faster and turns more of its sales into operating profit than any of them. So does that lead in the business justify paying the group's highest price.",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "21/12 11:40"
-  },
-  {
-    "titulo": "[CORPORATE] A $1.6 trillion retirement wave is coming for your S&P 500 index fund, Bank of America warns",
-    "titulo_original": "A $1.6 trillion retirement wave is coming for your S&P 500 index fund, Bank of America warns",
-    "resumo": "Slowing U.S. population growth, rising retirements and artificial-intelligence layoffs put a durable and simple investing strategy in peril, a new report warns.",
-    "fonte": "ALERTA TELEGRAM • MarketWatch.com - Top Stories",
-    "hora": "21/12 11:21"
-  },
-  {
-    "titulo": "[MACRO] 5 winners and 5 losers that helped or hurt your portfolio in 2026",
-    "titulo_original": "5 winners and 5 losers that helped or hurt your portfolio in 2026",
-    "resumo": "The federal government’s push to unleash investment and infrastructure development in Canada churned out some stock winners, while rising United States interest rates and higher borrowing costs made losers of currencies and commodities alike. Here’s a look at five winners and five losers that either helped or hurt your portfolio this year.",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "21/12 11:00"
   }
 ]
