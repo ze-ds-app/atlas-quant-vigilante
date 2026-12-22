@@ -1,5 +1,12 @@
 [
   {
+    "titulo": "[CORPORATE] Why Did General Motors Stock Move?",
+    "titulo_original": "Why Did General Motors Stock Move?",
+    "resumo": "General Motors stock rose 7.4% on Monday, December 21. The S&amp;P 500 gained 0.7% that day. The earnings calendar and S&amp;P index releases from December 16 to December 21 showed nothing for the company, and it filed nothing with the SEC on December 18 or December 21. Ford and Rivian rose sharply the same day, so the gain says more about the group than about General Motors alone.",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "22/12 16:50"
+  },
+  {
     "titulo": "[CORPORATE] Anthropic’s $17 Billion Nvidia Financing Talks Make the Stock a Risky Chase Above $135",
     "titulo_original": "Anthropic’s $17 Billion Nvidia Financing Talks Make the Stock a Risky Chase Above $135",
     "resumo": "Nvidia trades at a single-digit forward multiple on booming earnings, yet a reported Anthropic loan hints at a deeper problem. Who is really funding the AI chip boom, and what happens if the lenders blink?",
@@ -201,12 +208,5 @@
     "resumo": "Gold drops again as U.S. 10-year Treasury yields rise to near two-week high",
     "fonte": "ALERTA TELEGRAM • Breaking News on Seeking Alpha",
     "hora": "21/12 22:30"
-  },
-  {
-    "titulo": "[CORPORATE] US Senator Warren urges DOJ scrutiny of Nvidia’s $13 billion Hugging Face acquisition",
-    "titulo_original": "US Senator Warren urges DOJ scrutiny of Nvidia’s $13 billion Hugging Face acquisition",
-    "resumo": "US Senator Warren urges DOJ scrutiny of Nvidia’s $13 billion Hugging Face acquisition",
-    "fonte": "ALERTA TELEGRAM • Stock Market News",
-    "hora": "21/12 21:54"
   }
 ]
