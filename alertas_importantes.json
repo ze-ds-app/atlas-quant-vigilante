@@ -1,5 +1,19 @@
 [
   {
+    "titulo": "[MACRO] Raiffeisen Bank stock gains on ECB Addiko approval",
+    "titulo_original": "Raiffeisen Bank stock gains on ECB Addiko approval",
+    "resumo": "Raiffeisen Bank stock gains on ECB Addiko approval",
+    "fonte": "ALERTA TELEGRAM • Stock Market News",
+    "hora": "22/12 09:47"
+  },
+  {
+    "titulo": "[CORPORATE] Jefferies raises Askul stock rating on improved earnings outlook",
+    "titulo_original": "Jefferies raises Askul stock rating on improved earnings outlook",
+    "resumo": "Jefferies raises Askul stock rating on improved earnings outlook",
+    "fonte": "ALERTA TELEGRAM • Stock Market News",
+    "hora": "22/12 09:55"
+  },
+  {
     "titulo": "[MACRO] UK GDP growth revised lower to 0.6% in Q3",
     "titulo_original": "UK GDP growth revised lower to 0.6% in Q3",
     "resumo": "UK GDP growth revised lower to 0.6% in Q3",
@@ -194,19 +208,5 @@
     "resumo": "No one’s firmly predicting the future. But a bunch of investors are betting real money on the one they clearly think is compelling and plausible.",
     "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
     "hora": "21/12 16:09"
-  },
-  {
-    "titulo": "[CORPORATE] Anthropic’s stock heads for worst day since IPO as Nasdaq-100 inclusion fails to provide a lift",
-    "titulo_original": "Anthropic’s stock heads for worst day since IPO as Nasdaq-100 inclusion fails to provide a lift",
-    "resumo": "Anthropic is back below the $2 trillion market-cap threshold, just one session after hitting that milestone for the first time.",
-    "fonte": "ALERTA TELEGRAM • MarketWatch.com - Top Stories",
-    "hora": "21/12 15:33"
-  },
-  {
-    "titulo": "[CORPORATE] AI Sentiment Has “Never Been More Negative” Since HSBC Started Tracking It. Time to Buy Nvidia?",
-    "titulo_original": "AI Sentiment Has “Never Been More Negative” Since HSBC Started Tracking It. Time to Buy Nvidia?",
-    "resumo": "Key TakeawaysNvidia (NVDA) trades at an estimated 9. 8x forward earnings as AI sentiment reportedly reaches its most negative level since HSBC began tracking it in 2022.",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "21/12 15:06"
   }
 ]
