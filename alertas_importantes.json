@@ -1,5 +1,26 @@
 [
   {
+    "titulo": "[MACRO] FTSE 100: Stocks pare gains as miners drag; GDP revised down",
+    "titulo_original": "FTSE 100: Stocks pare gains as miners drag; GDP revised down",
+    "resumo": "FTSE 100: Stocks pare gains as miners drag; GDP revised down",
+    "fonte": "ALERTA TELEGRAM • Stock Market News",
+    "hora": "22/12 12:08"
+  },
+  {
+    "titulo": "[CORPORATE] Microsoft Investors Lost 10% in a Month. One Analyst Predicts a 57% Surge From Here",
+    "titulo_original": "Microsoft Investors Lost 10% in a Month. One Analyst Predicts a 57% Surge From Here",
+    "resumo": "Reports of an OpenAI revenue miss rattled Microsoft shares just as a record backlog and rising earnings estimates piled up. Is the market pricing in a real threat to Azure, or punishing the stock for someone else's problem?",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "22/12 12:07"
+  },
+  {
+    "titulo": "[CORPORATE] Michael Burry Dumped His Nvidia Calls in Under a Week and Is Shorting Palantir Again",
+    "titulo_original": "Michael Burry Dumped His Nvidia Calls in Under a Week and Is Shorting Palantir Again",
+    "resumo": "Michael Burry bought Nvidia protection on Tuesday and was out by Monday, then turned his sights on a stock whose revenue nearly doubled. What does he see in Palantir that the growth numbers hide?",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "22/12 12:32"
+  },
+  {
     "titulo": "[CORPORATE] Why Citi says stocks have room to breathe right now, yet are missing a crucial spark",
     "titulo_original": "Why Citi says stocks have room to breathe right now, yet are missing a crucial spark",
     "resumo": "Earnings revisions have slowed markedly in the last quarter of 2026, removing some of the impetus behind stocks. Good fourth-quarter numbers hitting the tape in January could fuel further gains.",
@@ -187,26 +208,5 @@
     "resumo": "Anthropic is back below the $2 trillion market-cap threshold, just one session after hitting that milestone for the first time.",
     "fonte": "ALERTA TELEGRAM • MarketWatch.com - Top Stories",
     "hora": "21/12 15:33"
-  },
-  {
-    "titulo": "[CORPORATE] ‘The Knives Are Going to Be Sharper,’ Says Dan Ives of NVIDIA’s Washington Fight. The Stock Is Up 11% in a Week. Here’s What It Means for a 65-Year-Old With $150,000 in NVDA",
-    "titulo_original": "‘The Knives Are Going to Be Sharper,’ Says Dan Ives of NVIDIA’s Washington Fight. The Stock Is Up 11% in a Week. Here’s What It Means for a 65-Year-Old With $150,000 in NVDA",
-    "resumo": "NVIDIA's rebound has calmed nerves, but a wave of subpoenas, unfinished probes and three export bills could arrive in January. For investors nearing retirement with a big NVDA stake, the real danger may not be what earnings show.",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "21/12 16:56"
-  },
-  {
-    "titulo": "[CORPORATE] Imperial Brands rejects sweetened $38 billion takeover proposal from Altria, Japan Tobacco",
-    "titulo_original": "Imperial Brands rejects sweetened $38 billion takeover proposal from Altria, Japan Tobacco",
-    "resumo": "Imperial Brands rejects sweetened $38 billion takeover proposal from Altria, Japan Tobacco",
-    "fonte": "ALERTA TELEGRAM • Stock Market News",
-    "hora": "21/12 16:00"
-  },
-  {
-    "titulo": "[CORPORATE] Own Nvidia? Watch The Investigations, Not China",
-    "titulo_original": "Own Nvidia? Watch The Investigations, Not China",
-    "resumo": "If you own Nvidia, more China news can feel like one more reason the stock keeps falling. It closed at about $141 on Friday, about 41% below its October high. China rules alone haven't kept Nvidia down for long in the past. Each time the U.S. government put new limits on its chip sales, the stock lagged other chip stocks at first, then was ahead of them about three months later. This year's China trouble is a different kind, because it is about Nvidia's own conduct, and those losses haven't fade",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "21/12 15:50"
   }
 ]
