@@ -1,5 +1,12 @@
 [
   {
+    "titulo": "[MACRO] FTSE 100: Stocks close up despite mining drag; GDP revised down",
+    "titulo_original": "FTSE 100: Stocks close up despite mining drag; GDP revised down",
+    "resumo": "FTSE 100: Stocks close up despite mining drag; GDP revised down",
+    "fonte": "ALERTA TELEGRAM • Stock Market News",
+    "hora": "22/12 17:25"
+  },
+  {
     "titulo": "[CORPORATE] Why Did General Motors Stock Move?",
     "titulo_original": "Why Did General Motors Stock Move?",
     "resumo": "General Motors stock rose 7.4% on Monday, December 21. The S&amp;P 500 gained 0.7% that day. The earnings calendar and S&amp;P index releases from December 16 to December 21 showed nothing for the company, and it filed nothing with the SEC on December 18 or December 21. Ford and Rivian rose sharply the same day, so the gain says more about the group than about General Motors alone.",
@@ -201,12 +208,5 @@
     "resumo": "Trump imposes 100% tariff on U.S. anthracite coal imports citing security risks",
     "fonte": "ALERTA TELEGRAM • Stock Market News",
     "hora": "21/12 22:26"
-  },
-  {
-    "titulo": "[MACRO] Gold drops again as U.S. 10-year Treasury yields rise to near two-week high",
-    "titulo_original": "Gold drops again as U.S. 10-year Treasury yields rise to near two-week high",
-    "resumo": "Gold drops again as U.S. 10-year Treasury yields rise to near two-week high",
-    "fonte": "ALERTA TELEGRAM • Breaking News on Seeking Alpha",
-    "hora": "21/12 22:30"
   }
 ]
