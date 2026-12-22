@@ -1,5 +1,26 @@
 [
   {
+    "titulo": "[MACRO] Stock market is pricing 4-5 interest rate hikes, totaling 100-125 bps – SMBC’s Joe Lavorgna",
+    "titulo_original": "Stock market is pricing 4-5 interest rate hikes, totaling 100-125 bps – SMBC’s Joe Lavorgna",
+    "resumo": "Stock market is pricing 4-5 interest rate hikes, totaling 100-125 bps – SMBC’s Joe Lavorgna",
+    "fonte": "ALERTA TELEGRAM • Breaking News on Seeking Alpha",
+    "hora": "22/12 19:00"
+  },
+  {
+    "titulo": "[MACRO] GDP, jobless claims, and PCE among key data due Wednesday",
+    "titulo_original": "GDP, jobless claims, and PCE among key data due Wednesday",
+    "resumo": "GDP, jobless claims, and PCE among key data due Wednesday",
+    "fonte": "ALERTA TELEGRAM • Stock Market News",
+    "hora": "22/12 19:01"
+  },
+  {
+    "titulo": "[CORPORATE] Nvidia Falls 4% as Congress Passes Chip Export Curbs: Schumer Warns of “The First Step of Many”",
+    "titulo_original": "Nvidia Falls 4% as Congress Passes Chip Export Curbs: Schumer Warns of “The First Step of Many”",
+    "resumo": "Key TakeawaysNvidia fell 4%, with two toolmakers lower, after the House passed a chip export-control package 331-0. The China AI-chip ban takes little from Nvidia, whose outlook already assumes no China data center compute revenue.",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "22/12 18:40"
+  },
+  {
     "titulo": "[CORPORATE] 3 undervalued dividend stocks where mergers or spinoffs could pay off for investors",
     "titulo_original": "3 undervalued dividend stocks where mergers or spinoffs could pay off for investors",
     "resumo": "Thomas Browne of Gabelli tells MarketWatch he often finds value in companies going through transformations.",
@@ -187,26 +208,5 @@
     "resumo": "The central bank's famous \"dot plot\" faces an uncertain future.",
     "fonte": "ALERTA TELEGRAM • Finance",
     "hora": "18/12 17:11"
-  },
-  {
-    "titulo": "[CORPORATE] Caught Out By NVIDIA's Fall? Here's What Bears Saw",
-    "titulo_original": "Caught Out By NVIDIA's Fall? Here's What Bears Saw",
-    "resumo": "On the surface, NVIDIA’s story over the period looked reassuring. Quarterly figures on record showed revenue at US$115.8b and net income at US$65.3b, with net margin slightly higher than a year earlier. Investors who held NVIDIA from the start of the year are down 24.8%, including dividends. If you were weighing a fresh investment on 1 January 2026, which signals already on file might have justified taking that risk? This theme extends beyond NVIDIA. See which of 54 AI infrastructure stocks...",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "22/12 05:10"
-  },
-  {
-    "titulo": "[CORPORATE] Tamron shares plunge 17% after Sony scraps takeover proposal",
-    "titulo_original": "Tamron shares plunge 17% after Sony scraps takeover proposal",
-    "resumo": "Tamron shares plunge 17% after Sony scraps takeover proposal",
-    "fonte": "ALERTA TELEGRAM • Stock Market News",
-    "hora": "22/12 02:14"
-  },
-  {
-    "titulo": "[CORPORATE] The SpaceX/Tesla Merger Is Off (For Now) and Microsoft Wants More AI Safety",
-    "titulo_original": "The SpaceX/Tesla Merger Is Off (For Now) and Microsoft Wants More AI Safety",
-    "resumo": "The special committees of the respective companies could not come to a comprehensive agreement.",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "22/12 00:05"
   }
 ]
