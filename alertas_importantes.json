@@ -1,5 +1,26 @@
 [
   {
+    "titulo": "[CORPORATE] Schwab neutral on stocks for 2027 as earnings growth slows, volatility persists",
+    "titulo_original": "Schwab neutral on stocks for 2027 as earnings growth slows, volatility persists",
+    "resumo": "Schwab neutral on stocks for 2027 as earnings growth slows, volatility persists",
+    "fonte": "ALERTA TELEGRAM • Stock Market News",
+    "hora": "23/12 18:18"
+  },
+  {
+    "titulo": "[MACRO] Why Higher Interest Rates Threaten The AI Financing Boom",
+    "titulo_original": "Why Higher Interest Rates Threaten The AI Financing Boom",
+    "resumo": "Mark Malek of Siebert Financial still favors artificial intelligence stocks, but lower prices alone haven't convinced him to buy every pullback.",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "23/12 18:34"
+  },
+  {
+    "titulo": "[CORPORATE] ‘I Remain Long-Term Bearish on the Company’s Earnings,’ Says Michael Burry. NVIDIA Just Rose 3% as Tigress Still Sees 160% Upside",
+    "titulo_original": "‘I Remain Long-Term Bearish on the Company’s Earnings,’ Says Michael Burry. NVIDIA Just Rose 3% as Tigress Still Sees 160% Upside",
+    "resumo": "Michael Burry bought NVIDIA calls, dumped them five days later, and says he still distrusts the earnings. Now a credit downgrade, a leadership shake-up, and a bullish analyst are pulling investors in opposite directions.",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "23/12 18:54"
+  },
+  {
     "titulo": "[CORPORATE] Arista Networks Soars 19% in a Week on Jabil’s AI Outlook and Nvidia’s Rebound. Take Profits, or Buy More?",
     "titulo_original": "Arista Networks Soars 19% in a Week on Jabil’s AI Outlook and Nvidia’s Rebound. Take Profits, or Buy More?",
     "resumo": "Key TakeawaysArista Networks rose 19% in the past week as Jabil’s AI outlook and Nvidia’s rebound lifted AI networking stocks, Cisco included. Arista had no news of its own, but its 2027 plan still calls for 38% to 40% revenue growth.",
@@ -187,26 +208,5 @@
     "resumo": "U.S. stock futures dip after Wall St falls on AI chip export curbs; PCE data looms",
     "fonte": "ALERTA TELEGRAM • Stock Market News",
     "hora": "23/12 06:07"
-  },
-  {
-    "titulo": "[CORPORATE] Is Palantir Stock a Buy as It Nears a Record High?",
-    "titulo_original": "Is Palantir Stock a Buy as It Nears a Record High?",
-    "resumo": "The software company's earnings are growing considerably faster than its revenue, but how long can this last?",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "23/12 07:05"
-  },
-  {
-    "titulo": "[CORPORATE] Jensen Huang Strikes Bullish Tone On Nvidia Heading Into 2027 — Says Chip Rental Pivot Could Be ‘Fantastic’ For Shareholders",
-    "titulo_original": "Jensen Huang Strikes Bullish Tone On Nvidia Heading Into 2027 — Says Chip Rental Pivot Could Be ‘Fantastic’ For Shareholders",
-    "resumo": "Huang said he hopes to build one of the world’s largest recurring revenue businesses through Nvidia’s rental model.",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "23/12 05:03"
-  },
-  {
-    "titulo": "[MACRO] S&P 500, Nasdaq Drop On Chip Export Jitters, While Futures Gain Ahead Of PCE Data — NVDA, SPCX, BAC, INFQ, COHR In Focus",
-    "titulo_original": "S&P 500, Nasdaq Drop On Chip Export Jitters, While Futures Gain Ahead Of PCE Data — NVDA, SPCX, BAC, INFQ, COHR In Focus",
-    "resumo": "S&amp;P downgraded Nvidia’s credit rating to AA-, and cautioned that additional rating cuts may follow over the next two years.",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "23/12 00:30"
   }
 ]
