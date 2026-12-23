@@ -1,5 +1,47 @@
 [
   {
+    "titulo": "[CORPORATE] Oxford Square Capital launches 1-for-10 reverse stock split",
+    "titulo_original": "Oxford Square Capital launches 1-for-10 reverse stock split",
+    "resumo": "Oxford Square Capital launches 1-for-10 reverse stock split",
+    "fonte": "ALERTA TELEGRAM • Breaking News on Seeking Alpha",
+    "hora": "23/12 13:14"
+  },
+  {
+    "titulo": "[CORPORATE] Stratum Holdings shares slip as it launches 1-for-20 reverse stock split",
+    "titulo_original": "Stratum Holdings shares slip as it launches 1-for-20 reverse stock split",
+    "resumo": "Stratum Holdings shares slip as it launches 1-for-20 reverse stock split",
+    "fonte": "ALERTA TELEGRAM • Breaking News on Seeking Alpha",
+    "hora": "23/12 13:20"
+  },
+  {
+    "titulo": "[MACRO] Core PCE Price Index rises 3.4% Y/Y in November, as expected",
+    "titulo_original": "Core PCE Price Index rises 3.4% Y/Y in November, as expected",
+    "resumo": "Core PCE Price Index rises 3.4% Y/Y in November, as expected",
+    "fonte": "ALERTA TELEGRAM • Breaking News on Seeking Alpha",
+    "hora": "23/12 13:33"
+  },
+  {
+    "titulo": "[CORPORATE] Amazon's Cloud Business Is Booming—But Is AI Growth Coming at a Cost?",
+    "titulo_original": "Amazon's Cloud Business Is Booming—But Is AI Growth Coming at a Cost?",
+    "resumo": "Bernstein warns AWS's record revenue growth may mask slowing traditional cloud demand and margin pressure from AI, even as Amazon stock holds near its 52-week high and analysts stay bullish.",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "23/12 13:10"
+  },
+  {
+    "titulo": "[CORPORATE] What is driving the bullish outlook on Apple heading into 2027",
+    "titulo_original": "What is driving the bullish outlook on Apple heading into 2027",
+    "resumo": "Investing.com -- Yorkville Ives reiterated its Outperform rating and $400 price target on Apple heading into 2027, citing strong iPhone demand and the potential for Siri AI to lift Services revenue.",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "23/12 13:10"
+  },
+  {
+    "titulo": "[CORPORATE] Apple’s iPhone sales and AI prospects keep Yorkville at $400",
+    "titulo_original": "Apple’s iPhone sales and AI prospects keep Yorkville at $400",
+    "resumo": "Apple Inc (NASDAQ:AAPL, XETRA:APC) strong iPhone demand and prospects for generating revenue from Siri AI prompted Yorkville to reaffirm its ‘outperform’ rating and $400 price target heading into 2027. The target represents roughly 42.5 times the broker’s earnings forecast of $9.42 per share...",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "23/12 13:30"
+  },
+  {
     "titulo": "[CORPORATE] Elon Musk’s SpaceX is reportedly buying $250 billion of Nvidia chips. Wall Street isn’t celebrating yet.",
     "titulo_original": "Elon Musk’s SpaceX is reportedly buying $250 billion of Nvidia chips. Wall Street isn’t celebrating yet.",
     "resumo": "With exports to Asia  of Nvidia’s industry-leading chips under the spotlight, reshoring a significant portion of revenue to the U.S.  is good news for the California-headquartered chip designer.",
@@ -166,47 +208,5 @@
     "resumo": "Paychex signals fiscal 2027 adjusted EPS growth of 8%-9% as PEO and insurance revenue growth guide rises to 8.5%-9.5%",
     "fonte": "ALERTA TELEGRAM • Breaking News on Seeking Alpha",
     "hora": "22/12 20:30"
-  },
-  {
-    "titulo": "[CORPORATE] CrowdStrike’s $43.9B all-stock acquisition of Zscaler: deal math, synergies and risks",
-    "titulo_original": "CrowdStrike’s $43.9B all-stock acquisition of Zscaler: deal math, synergies and risks",
-    "resumo": "CrowdStrike’s $43.9B all-stock acquisition of Zscaler: deal math, synergies and risks",
-    "fonte": "ALERTA TELEGRAM • Stock Market News",
-    "hora": "22/12 20:21"
-  },
-  {
-    "titulo": "[CORPORATE] Tesla’s $8 Billion Chip Gamble: What Do Shareholders Get?",
-    "titulo_original": "Tesla’s $8 Billion Chip Gamble: What Do Shareholders Get?",
-    "resumo": "Musk's chip fab keeps getting pricier while Tesla's free cash flow shrinks. Meanwhile, three companies he could have pursued are quietly turning AI silicon into real revenue. Which path actually rewards the people holding the stock?",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "22/12 20:16"
-  },
-  {
-    "titulo": "[CORPORATE] Nvidia Already Left China AI Chips Out of Its $130 Billion Forecast",
-    "titulo_original": "Nvidia Already Left China AI Chips Out of Its $130 Billion Forecast",
-    "resumo": "Shares fell 4.04% after Congress sent a chip export bill to the White House, but 9.5% of quarterly revenue still traces to China.",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "22/12 20:17"
-  },
-  {
-    "titulo": "[CORPORATE] Meta Faces Fresh Antitrust Heat Over WhatsApp AI Ban",
-    "titulo_original": "Meta Faces Fresh Antitrust Heat Over WhatsApp AI Ban",
-    "resumo": "India Targets Meta as WhatsApp AI Fight Erupts",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "22/12 20:19"
-  },
-  {
-    "titulo": "[CORPORATE] BofA Raises Vistra Stock Target Twice in Two Days to $215",
-    "titulo_original": "BofA Raises Vistra Stock Target Twice in Two Days to $215",
-    "resumo": "The bank added Amazon's 20-year nuclear contract to its earnings estimates",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "22/12 20:19"
-  },
-  {
-    "titulo": "[CORPORATE] Is Nvidia Stock A Buy Right Now?",
-    "titulo_original": "Is Nvidia Stock A Buy Right Now?",
-    "resumo": "Nvidia stock has lost about 41% of its value since its highest close in early October, and at Monday's close it cost about 15 times the company's earnings over the past year. That is a low price for a business whose sales are still growing very fast, so the price appears to doubt that today's sales and margins can last. If you want to own Nvidia, the question is whether buying now is early.",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "22/12 19:17"
   }
 ]
