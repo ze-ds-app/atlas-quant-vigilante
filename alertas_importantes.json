@@ -1,5 +1,26 @@
 [
   {
+    "titulo": "[CORPORATE] TomTom launches €15 mln share buyback program; shares jump 5%",
+    "titulo_original": "TomTom launches €15 mln share buyback program; shares jump 5%",
+    "resumo": "TomTom launches €15 mln share buyback program; shares jump 5%",
+    "fonte": "ALERTA TELEGRAM • Stock Market News",
+    "hora": "23/12 11:12"
+  },
+  {
+    "titulo": "[MACRO] Excluding Fed decision days, the S&P 500 would be 55% lower — and that’s just one of Goldman Sachs’s wildest market stats",
+    "titulo_original": "Excluding Fed decision days, the S&P 500 would be 55% lower — and that’s just one of Goldman Sachs’s wildest market stats",
+    "resumo": "A wild stat courtesy of Goldman Sachs: The S&amp;P 500 would be trading at 3,290 — 55% below current levels — if the returns from Federal Reserve interest-rate decision days and the trading day before were removed.",
+    "fonte": "ALERTA TELEGRAM • MarketWatch.com - Top Stories",
+    "hora": "23/12 11:16"
+  },
+  {
+    "titulo": "[CORPORATE] Novo Nordisk Shares Surge on New Obesity Drug Results",
+    "titulo_original": "Novo Nordisk Shares Surge on New Obesity Drug Results",
+    "resumo": "Novo Nordisk shares rose sharply after the Danish pharmaceutical giant said an experimental weight-loss shot helped patients lose 22% of their body weight in a clinical trial.",
+    "fonte": "ALERTA TELEGRAM • WSJ.com: US Business",
+    "hora": "24/01 16:52"
+  },
+  {
     "titulo": "[MACRO] Trump warns a unanimous chip-export bill could spark a ‘large-scale trade war.’ Here’s how he could still derail it.",
     "titulo_original": "Trump warns a unanimous chip-export bill could spark a ‘large-scale trade war.’ Here’s how he could still derail it.",
     "resumo": "",
@@ -187,26 +208,5 @@
     "resumo": "Stock market is pricing 4-5 interest rate hikes, totaling 100-125 bps – SMBC’s Joe Lavorgna",
     "fonte": "ALERTA TELEGRAM • Breaking News on Seeking Alpha",
     "hora": "22/12 19:00"
-  },
-  {
-    "titulo": "[MACRO] GDP, jobless claims, and PCE among key data due Wednesday",
-    "titulo_original": "GDP, jobless claims, and PCE among key data due Wednesday",
-    "resumo": "GDP, jobless claims, and PCE among key data due Wednesday",
-    "fonte": "ALERTA TELEGRAM • Stock Market News",
-    "hora": "22/12 19:01"
-  },
-  {
-    "titulo": "[CORPORATE] Nvidia Falls 4% as Congress Passes Chip Export Curbs: Schumer Warns of “The First Step of Many”",
-    "titulo_original": "Nvidia Falls 4% as Congress Passes Chip Export Curbs: Schumer Warns of “The First Step of Many”",
-    "resumo": "Key TakeawaysNvidia fell 4%, with two toolmakers lower, after the House passed a chip export-control package 331-0. The China AI-chip ban takes little from Nvidia, whose outlook already assumes no China data center compute revenue.",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "22/12 18:40"
-  },
-  {
-    "titulo": "[CORPORATE] 3 undervalued dividend stocks where mergers or spinoffs could pay off for investors",
-    "titulo_original": "3 undervalued dividend stocks where mergers or spinoffs could pay off for investors",
-    "resumo": "Thomas Browne of Gabelli tells MarketWatch he often finds value in companies going through transformations.",
-    "fonte": "ALERTA TELEGRAM • MarketWatch.com - Top Stories",
-    "hora": "22/12 18:21"
   }
 ]
