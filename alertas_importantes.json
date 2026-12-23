@@ -1,5 +1,19 @@
 [
   {
+    "titulo": "[MACRO] U.S. stock futures dip after Wall St falls on AI chip export curbs; PCE data looms",
+    "titulo_original": "U.S. stock futures dip after Wall St falls on AI chip export curbs; PCE data looms",
+    "resumo": "U.S. stock futures dip after Wall St falls on AI chip export curbs; PCE data looms",
+    "fonte": "ALERTA TELEGRAM • Stock Market News",
+    "hora": "23/12 06:07"
+  },
+  {
+    "titulo": "[CORPORATE] Is Palantir Stock a Buy as It Nears a Record High?",
+    "titulo_original": "Is Palantir Stock a Buy as It Nears a Record High?",
+    "resumo": "The software company's earnings are growing considerably faster than its revenue, but how long can this last?",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "23/12 07:05"
+  },
+  {
     "titulo": "[CORPORATE] Jensen Huang Strikes Bullish Tone On Nvidia Heading Into 2027 — Says Chip Rental Pivot Could Be ‘Fantastic’ For Shareholders",
     "titulo_original": "Jensen Huang Strikes Bullish Tone On Nvidia Heading Into 2027 — Says Chip Rental Pivot Could Be ‘Fantastic’ For Shareholders",
     "resumo": "Huang said he hopes to build one of the world’s largest recurring revenue businesses through Nvidia’s rental model.",
@@ -194,19 +208,5 @@
     "resumo": "Earnings risks and contrarian picks among mid-cap chip stocks",
     "fonte": "ALERTA TELEGRAM • Stock Market News",
     "hora": "22/12 12:57"
-  },
-  {
-    "titulo": "[CORPORATE] US FDA approves Gilead’s CAR-T therapy from $7.8 billion Arcellx buyout",
-    "titulo_original": "US FDA approves Gilead’s CAR-T therapy from $7.8 billion Arcellx buyout",
-    "resumo": "US FDA approves Gilead’s CAR-T therapy from $7.8 billion Arcellx buyout",
-    "fonte": "ALERTA TELEGRAM • Stock Market News",
-    "hora": "22/12 13:42"
-  },
-  {
-    "titulo": "[CORPORATE] Brad Gerstner Still Owns 10 Million Nvidia Shares After a 23% Drop. A Raymond James Analyst Sees 150% Upside",
-    "titulo_original": "Brad Gerstner Still Owns 10 Million Nvidia Shares After a 23% Drop. A Raymond James Analyst Sees 150% Upside",
-    "resumo": "Revenue doubled, guidance keeps climbing, and the stock still trades at a bargain multiple. So why did Nvidia's shares sink while its rivals soared, and what does one bullish analyst see that most of Wall Street refuses to?",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "22/12 13:27"
   }
 ]
