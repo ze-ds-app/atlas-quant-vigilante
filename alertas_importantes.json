@@ -1,5 +1,26 @@
 [
   {
+    "titulo": "[CORPORATE] SEGG drops 18% after announcing a 1-for-6 reverse stock split",
+    "titulo_original": "SEGG drops 18% after announcing a 1-for-6 reverse stock split",
+    "resumo": "SEGG drops 18% after announcing a 1-for-6 reverse stock split",
+    "fonte": "ALERTA TELEGRAM • Breaking News on Seeking Alpha",
+    "hora": "24/12 17:37"
+  },
+  {
+    "titulo": "[CORPORATE] Elon Musk Delivers on Major Tesla Promise Before 2027",
+    "titulo_original": "Elon Musk Delivers on Major Tesla Promise Before 2027",
+    "resumo": "Tesla's latest breakthrough could reshape its long-term revenue model.",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "24/12 17:38"
+  },
+  {
+    "titulo": "[CORPORATE] ‘We Could See Deal Talks Resume After the New Year,’ Says The Future Fund’s Gary Black of a SpaceX Merger. Tesla Is Up 9% in a Week",
+    "titulo_original": "‘We Could See Deal Talks Resume After the New Year,’ Says The Future Fund’s Gary Black of a SpaceX Merger. Tesla Is Up 9% in a Week",
+    "resumo": "Speculation that Tesla (NASDAQ:TSLA) could restart merger talks with its sister rocket company is lifting the stock into the holiday. Tesla stock is up 9% over the past week to $394.87. The shares are up 0.2% in afternoon trading, a small move that leaves the weekly gain intact. The latest push came from a well-known […]",
+    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
+    "hora": "24/12 17:55"
+  },
+  {
     "titulo": "[CORPORATE] SpaceX Could Spend $250 Billion on Nvidia Chips in 2027, More Than Nvidia’s Entire Revenue Last Year",
     "titulo_original": "SpaceX Could Spend $250 Billion on Nvidia Chips in 2027, More Than Nvidia’s Entire Revenue Last Year",
     "resumo": "One customer may account for a third of NVIDIA's 2027 sales, yet SpaceX burns cash, leans on an Apollo lease, and nobody has confirmed a single purchase order. Who is really funding this AI buildout, and can it last?",
@@ -187,26 +208,5 @@
     "resumo": "Wolfspeed shares tick up after Micron formalizes 9.6% stake via SEC filing",
     "fonte": "ALERTA TELEGRAM • Stock Market News",
     "hora": "23/12 22:40"
-  },
-  {
-    "titulo": "[CORPORATE] Did Tesla Really Sell 75% of Its Bitcoin?",
-    "titulo_original": "Did Tesla Really Sell 75% of Its Bitcoin?",
-    "resumo": "Tesla's Bitcoin dump made headlines years ago, yet the story keeps resurfacing every earnings season. Filings reveal what the company still holds today, and whether those leftover coins carry any real weight for the crypto market.",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "23/12 22:39"
-  },
-  {
-    "titulo": "[CORPORATE] Faraday Future announces 1-for-80 reverse stock split",
-    "titulo_original": "Faraday Future announces 1-for-80 reverse stock split",
-    "resumo": "Faraday Future announces 1-for-80 reverse stock split",
-    "fonte": "ALERTA TELEGRAM • Breaking News on Seeking Alpha",
-    "hora": "23/12 22:12"
-  },
-  {
-    "titulo": "[CORPORATE] ‘Big Short’ Investor Michael Burry Goes Long AVGO After Quick NVDA Exit: Says Broadcom Is ‘A Natural Winner’ As Nvidia Reign Fades",
-    "titulo_original": "‘Big Short’ Investor Michael Burry Goes Long AVGO After Quick NVDA Exit: Says Broadcom Is ‘A Natural Winner’ As Nvidia Reign Fades",
-    "resumo": "The investor noted that Broadcom “is entering a revenue hypergrowth phase” and that he owns both common stock and long-term equity anticipation securities (LEAP) “in decent size, not yet a full position.”",
-    "fonte": "ALERTA TELEGRAM • Yahoo! Finance: SPY QQQ AAPL MSFT NVDA TSLA AMZN META GOOGL BRK-B News",
-    "hora": "23/12 21:51"
   }
 ]
